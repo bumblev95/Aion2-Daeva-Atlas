@@ -1,0 +1,93 @@
+import json
+import unittest
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+ARTICLE = "6b0f20382f6f863e479f6cef"
+HASH = "fef1cc654de5bc8a304b235a042cf8f403bb7a778a6c8543e9d405f04745199c"
+
+
+class December2UpdateTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.feed = json.loads((ROOT / "data/news.json").read_text())
+        cls.reviews = json.loads((ROOT / "data/patch-reviews.json").read_text())
+        cls.snapshot = json.loads((ROOT / "data/skill-snapshot.json").read_text())
+        cls.audit = json.loads((ROOT / "data/coverage-audit.json").read_text())
+
+    def test_patch_is_hash_bound_and_covers_every_kr_class(self):
+        item = next(
+            item
+            for source in self.feed["sources"]
+            for item in source["items"]
+            if item["id"] == ARTICLE
+        )
+        review = self.reviews[ARTICLE]
+        self.assertEqual(item["contentHash"], HASH)
+        self.assertEqual(review["contentHash"], HASH)
+        self.assertEqual(item["reviewState"], "reviewed")
+        self.assertEqual(review["detail"]["coverage"], "highlights")
+        self.assertEqual(
+            {row["classId"] for row in review["changes"]},
+            {
+                "all",
+                "gladiator",
+                "templar",
+                "assassin",
+                "brawler",
+                "chanter",
+                "ranger",
+                "sorcerer",
+                "spiritmaster",
+                "cleric",
+            },
+        )
+        self.assertNotEqual(review["reviewedAt"], item["publishedAt"])
+
+    def test_exact_inputs_stay_kr_scoped(self):
+        override = next(
+            row for row in self.snapshot["officialOverrides"] if row["sourceHash"] == HASH
+        )
+        self.assertEqual(override["region"], "KR")
+        self.assertEqual(override["effectiveAt"], "2026-12-02")
+        self.assertEqual(
+            override["skills"]["ruinous-blow"]["specialization3ChargeSeconds"],
+            [40, 20],
+        )
+        self.assertEqual(
+            override["skills"]["evasion-contract"][
+                "specialization1ProjectileImmunityChancePercent"
+            ],
+            25,
+        )
+        self.assertEqual(
+            override["skills"]["radiant-benediction"][
+                "selfAllElementDamageAmplificationPercentAtLevel1"
+            ],
+            0.3,
+        )
+        self.assertIn("not applied", override["calculationState"])
+
+    def test_qualitative_fixes_do_not_invent_damage_values(self):
+        fixes = [row for row in self.reviews[ARTICLE]["changes"] if row["type"] == "fix"]
+        self.assertGreaterEqual(len(fixes), 3)
+        self.assertTrue(all("before" not in row and "after" not in row for row in fixes))
+        self.assertTrue(
+            any("피해율" in row["impact"]["ko"] for row in fixes),
+            "At least one fix should explicitly explain why no damage percentage was added.",
+        )
+
+    def test_direct_verification_gap_is_recorded(self):
+        row = next(
+            item
+            for item in self.audit["items"]
+            if item["id"] == "kr-20261202-classes-ludra-pvp"
+        )
+        self.assertEqual(row["status"], "needs-evidence")
+        self.assertEqual(row["sources"][0]["contentHash"], HASH)
+        self.assertIn("최종 티어", row["finding"]["ko"])
+
+
+if __name__ == "__main__":
+    unittest.main()

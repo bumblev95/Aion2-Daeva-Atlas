@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-11-25T20:21:05Z",
+  "reviewedAt": "2026-12-01T20:29:38Z",
   "region": "Global",
   "scope": "Global base-1 tooltips plus source-bound NA and KR official overrides; not a final build snapshot",
   "source": "https://metabot.gg/en/aion-2/skills",
@@ -740,7 +740,190 @@
           "stackable": false
         }
       }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-12-02",
+      "reviewedAt": "2026-12-01T20:29:38Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b0f20382f6f863e479f6cef",
+      "sourceUpdatedAt": "2026-12-01T20:07:12.724Z",
+      "sourceHash": "fef1cc654de5bc8a304b235a042cf8f403bb7a778a6c8543e9d405f04745199c",
+      "calculationState": "KR December 2 exact inputs recorded separately; not applied to the incompatible Global base, NA PvE, historical observations, rankings or final tiers",
+      "skills": {
+        "ruinous-blow": {
+          "specialization3BeforeChargeSeconds": [
+            40,
+            40
+          ],
+          "specialization3ChargeSeconds": [
+            40,
+            20
+          ]
+        },
+        "overhead-slam": {
+          "specialization5FrenzyTwoStackEnmityChangePercent": 50
+        },
+        "blade-toss": {
+          "lifeAbsorptionReductionPercent": 37.5,
+          "specialization1AdditionalLifeAbsorptionReductionPercent": 12.5
+        },
+        "punishment": {
+          "specialization3BeforeSkillSpeedPercent": 30,
+          "specialization3MultiHitOnHitPercent": 50
+        },
+        "judgment": {
+          "pvpDamageChangePercent": 10,
+          "beforeConsecutiveInputSeconds": 1.5,
+          "consecutiveInputSeconds": 3,
+          "salvationCooldownResetIssueFixed": true
+        },
+        "debilitating-smash": {
+          "specialization3LifeAbsorptionReductionPercent": 37.5
+        },
+        "evasion-contract": {
+          "specialization1BeforeProjectileImmunityChancePercent": 50,
+          "specialization1ProjectileImmunityChancePercent": 25
+        },
+        "apply-poison": {
+          "lifeAbsorptionReductionPercentAtLevel1": 12.5,
+          "lifeAbsorptionReductionPercentPerLevel": 1
+        },
+        "dark-crush": {
+          "pveDamageChangePercent": 5
+        },
+        "incandescent-blow": {
+          "pveDamageChangePercent": 10
+        },
+        "spinning-strike": {
+          "pveDamageChangePercent": 10
+        },
+        "winds-promise": {
+          "pveDamageChangePercent": 20
+        },
+        "barrier-spell": {
+          "beforeMinimumHpPercent": 10,
+          "minimumHpPercent": 40
+        },
+        "recuperation": {
+          "immediateCancelAndUse": true,
+          "specialization5BeforeCooldownReductionSeconds": 3,
+          "specialization5CooldownReductionSeconds": 4
+        },
+        "undefeated-mantra": {
+          "specialization3BeforeMoveSpeedPercent": 10,
+          "specialization3MoveSpeedPercent": 15
+        },
+        "marchutans-wrath": {
+          "specialization3LifeAbsorptionReductionPercent": 50
+        },
+        "mother-natures-breath": {
+          "beforeDurationSeconds": 6,
+          "durationSeconds": 10,
+          "beforeNatureHealingPercent": 25,
+          "natureHealingPercent": 35
+        },
+        "drill-dart": {
+          "lifeAbsorptionReductionPercent": 37.5
+        },
+        "hellfire": {
+          "beforeFireEnergyDurationSeconds": 5,
+          "fireEnergyDurationSeconds": 7
+        },
+        "glacial-smite": {
+          "frozenTargetAdditionalDamagePercent": 150
+        },
+        "winters-shackles": {
+          "frozenTargetAdditionalDamagePercent": 150
+        },
+        "ice-chain": {
+          "specialization4BeforeCooldownReductionSkill": "freezing-explosion",
+          "specialization4CooldownReductionSkill": "winters-shackles",
+          "cooldownReductionSeconds": 1
+        },
+        "firestorm": {
+          "specialization3LifeAbsorptionReductionPercent": 37.5
+        },
+        "cold-snap": {
+          "additionalActivationCondition": "Frostbite",
+          "coldFreezeResistanceReductionPercentPerStack": 3,
+          "coldMaxStacks": 5
+        },
+        "dimensional-control": {
+          "beforeSlowDurationSeconds": 3,
+          "slowDurationSeconds": 10,
+          "specialization2Before": "Delayed extra damage after 3s",
+          "specialization2DurationIncreaseSeconds": 2,
+          "specialization3BeforeMultiHitPercent": 50,
+          "specialization3SkillAccuracy": 300,
+          "specialization5Before": "30% chance of 3s Root",
+          "specialization5": "30% chance of 3s Seal",
+          "intermittentBuffIssueFixed": true
+        },
+        "summon-water-spirit": {
+          "beforeMpRecovery": 20,
+          "mpRecovery": 40
+        },
+        "jointstrike-curse": {
+          "lifeAbsorptionReductionPercent": 37.5
+        },
+        "spirit-revitalization": {
+          "summonAncientSpiritBeforeCooldownReductionBaseChancePercent": 11,
+          "summonAncientSpiritCooldownReductionBaseChancePercent": 21
+        },
+        "radiant-recovery": {
+          "immediateCancelAndUse": true,
+          "specialization3BeforeCooldownReductionSeconds": 3,
+          "specialization3CooldownReductionSeconds": 4
+        },
+        "healing-light": {
+          "immediateCancelAndUse": true
+        },
+        "radiant-benediction": {
+          "selfAllElementDamageAmplificationDurationSeconds": 10,
+          "selfAllElementDamageAmplificationPercentAtLevel1": 0.3,
+          "selfAllElementDamageAmplificationPercentPerLevel": 0.3
+        },
+        "voice-of-doom": {
+          "lifeAbsorptionReductionPercent": 50
+        },
+        "heal-block": {
+          "lifeAbsorptionReductionPercentAtLevel1": 26,
+          "lifeAbsorptionReductionPercentPerLevel": 1
+        }
+      },
+      "unmatchedSkillInputs": {
+        "gladiator-upward-strike": {
+          "officialNameKo": "올려 치기",
+          "specialization5FrenzyTwoStackEnmityChangePercent": 50,
+          "reason": "The chain child has no independent compatible ID in the current Global base snapshot."
+        },
+        "brawler-december-2": {
+          "officialNamesKo": [
+            "저지 불가",
+            "지면 강타",
+            "전력",
+            "혈류 차단",
+            "거대한 분노",
+            "집중 막기",
+            "회전각",
+            "승천타",
+            "폭렬권"
+          ],
+          "reason": "Brawler is KR-only in the current catalog, so exact values remain in the hash-bound patch review without guessed Global IDs."
+        },
+        "chanter-chain-children": {
+          "officialNamesKo": [
+            "관통쇄",
+            "파열격"
+          ],
+          "pveDamageChangePercent": {
+            "관통쇄": 5,
+            "파열격": 10
+          },
+          "reason": "These chain children have no independent compatible IDs in the current Global base snapshot."
+        }
+      }
     }
   ],
-  "lastOfficialOverrideReviewedAt": "2026-11-25T20:21:05Z"
+  "lastOfficialOverrideReviewedAt": "2026-12-01T20:29:38Z"
 }
