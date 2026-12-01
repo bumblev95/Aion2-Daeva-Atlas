@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-30T21:19:33Z",
+  "checkedAt": "2026-12-01T08:50:24Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-11-30T21:19:33Z",
-      "lastSuccessAt": "2026-11-30T21:19:33Z",
+      "checkedAt": "2026-12-01T08:50:24Z",
+      "lastSuccessAt": "2026-12-01T08:50:24Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -9079,20 +9079,20 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-11-30T21:19:33Z",
-      "lastSuccessAt": "2026-11-30T21:19:33Z",
+      "checkedAt": "2026-12-01T08:50:24Z",
+      "lastSuccessAt": "2026-12-01T08:50:24Z",
       "error": null,
       "fromCache": false,
       "items": [
         {
           "id": "6b0d5280aeebab965ff06a8e",
-          "title": "[안내] 2026년 12월 일반 신용카드 무이자 할부 이벤트",
+          "title": "[안내] 2026년 12월 일반 신용카드 무이자 할부 이벤트 (퍼플-PC)(수정 12/1 17:48)",
           "region": "KR",
           "kind": "news",
           "source": "kr-notice",
           "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b0d5280aeebab965ff06a8e",
           "publishedAt": "2026-11-30T10:40:00.280Z",
-          "sourceUpdatedAt": "2026-11-30T10:40:06.732Z",
+          "sourceUpdatedAt": "2026-12-01T08:49:00.221Z",
           "contentHash": null,
           "bodyState": "not-required",
           "reviewState": "official",
@@ -9948,8 +9948,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-11-30T21:19:33Z",
-      "lastSuccessAt": "2026-11-30T21:19:33Z",
+      "checkedAt": "2026-12-01T08:50:24Z",
+      "lastSuccessAt": "2026-12-01T08:50:24Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -12338,8 +12338,8 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-11-30T21:19:33Z",
-      "lastSuccessAt": "2026-11-30T21:19:33Z",
+      "checkedAt": "2026-12-01T08:50:24Z",
+      "lastSuccessAt": "2026-12-01T08:50:24Z",
       "error": null,
       "fromCache": false,
       "items": [
