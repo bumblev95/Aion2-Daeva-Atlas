@@ -11605,5 +11605,475 @@
       ]
     },
     "followups": []
+  },
+  "6b0f20382f6f863e479f6cef": {
+    "contentHash": "fef1cc654de5bc8a304b235a042cf8f403bb7a778a6c8543e9d405f04745199c",
+    "reviewedAt": "2026-12-01T20:29:38Z",
+    "classScopeReviewed": true,
+    "sourceUrl": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b0f20382f6f863e479f6cef",
+    "title": {
+      "en": "December 2 · Korea",
+      "ko": "12월 2일 한국 패치"
+    },
+    "summary": {
+      "en": "KR revises Arena/Abyss healing and life absorption, changes every class including KR-only Brawler, and opens Ludra Challenge at level 55 / 1.2M combat power. Explicit KR values are source-bound for research, while NA PvE, historical combat records and final class tiers remain unchanged.",
+      "ko": "한국은 투기장·어비스 치유와 생명력 흡수를 조정하고 한국 전용 권성을 포함한 전 직업을 변경하며 55레벨·전투력 1.2M의 루드라 챌린지를 엽니다. 명시된 한국 수치는 원문 해시에 묶어 연구 입력으로 기록하고 북미 PvE·과거 전투 기록·최종 직업 티어는 유지합니다."
+    },
+    "changes": [
+      {
+        "classId": "all",
+        "type": "adjustment",
+        "subject": {
+          "en": "Arena/Abyss healing and life absorption",
+          "ko": "투기장·어비스 치유·생명력 흡수"
+        },
+        "description": {
+          "en": "The received-healing reduction in Arena and Abyss changes from 50% to 30%, while a 15% life-absorption reduction is added. Listed anti-heal skills also gain life-absorption reduction effects.",
+          "ko": "투기장·어비스의 받는 치유량 감소가 50%에서 30%로 완화되고 생명력 흡수량 15% 감소가 추가됩니다. 공지에 열거된 회복 차단 스킬에도 생명력 흡수 감소가 붙습니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: direct healing becomes more effective while attack-based self-healing is constrained. Verify the mode modifier, stacking order, listed skills and actual healing/absorption before changing a PvP build.",
+          "ko": "P1 해석: 직접 회복은 강해지고 공격 기반 자가 회복은 제한됩니다. PvP 빌드 수정 전 모드 보정·중첩 순서·대상 스킬·실제 치유/흡수를 확인해야 합니다."
+        },
+        "before": {
+          "en": "Received healing −50%; no announced mode-wide life-absorption modifier",
+          "ko": "받는 치유량 −50%·모드 공통 생명력 흡수 보정 미발표"
+        },
+        "after": {
+          "en": "Received healing −30%; life absorption −15%",
+          "ko": "받는 치유량 −30%·생명력 흡수 −15%"
+        }
+      },
+      {
+        "classId": "gladiator",
+        "type": "buff",
+        "subject": {
+          "en": "Ruinous Blow specialization 3 charge",
+          "ko": "파멸의 맹타 3번 특화 충전"
+        },
+        "description": {
+          "en": "The two specialization-3 charge times change from 40s/40s to 40s/20s.",
+          "ko": "3번 특화의 두 충전 시간이 40초/40초에서 40초/20초로 바뀝니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: the second charge becomes available sooner in KR. Reproduce both charge states, consumption, refresh and a full rotation before estimating eDPS.",
+          "ko": "P1 해석: 한국에서 두 번째 충전 대기가 짧아집니다. eDPS 추정 전 두 충전 상태·소모·회복·전체 로테이션을 재현해야 합니다."
+        },
+        "before": {
+          "en": "40s / 40s",
+          "ko": "40초 / 40초"
+        },
+        "after": {
+          "en": "40s / 20s",
+          "ko": "40초 / 20초"
+        }
+      },
+      {
+        "classId": "gladiator",
+        "type": "buff",
+        "subject": {
+          "en": "Frenzy enmity and Blade Toss",
+          "ko": "광분 적대치·칼날 날리기"
+        },
+        "description": {
+          "en": "Overhead Slam and Upward Strike gain 50% more enmity from their specialization-5 Frenzy ×2 bonus. Blade Toss gains 37.5% base life-absorption reduction plus 12.5% from specialization 1.",
+          "ko": "내려찍기·올려치기의 5번 특화 광분 2중첩 추가 피해 적대치가 50% 오릅니다. 칼날 날리기는 기본 37.5%와 1번 특화 12.5%의 생명력 흡수 감소를 얻습니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: KR tank stability and anti-sustain improve, but neither value is a class-wide damage increase. Verify enmity under matched party conditions and anti-heal stacking.",
+          "ko": "P1 해석: 한국 탱킹 안정성과 회복 견제가 좋아지지만 직업 전체 피해 증가 수치는 아닙니다. 같은 파티 조건의 적대치와 회복 차단 중첩을 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "templar",
+        "type": "adjustment",
+        "subject": {
+          "en": "Punishment specialization 3",
+          "ko": "징벌 3번 특화"
+        },
+        "description": {
+          "en": "Punishment specialization 3 changes from 30% skill-speed increase to 50% Multi-Hit on hit.",
+          "ko": "징벌 3번 특화가 스킬 속도 30% 증가에서 적중 시 다단 히트 50% 증가로 바뀝니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: the specialization trades execution speed for hit behavior. Verify animation time, hit count, proc rules and rotation output before assigning a DPS direction.",
+          "ko": "P1 해석: 실행 속도 대신 타격 판정을 얻는 특화 교체입니다. DPS 방향을 정하기 전 동작 시간·타수·발동 규칙·로테이션 결과를 확인해야 합니다."
+        },
+        "before": {
+          "en": "Skill speed +30%",
+          "ko": "스킬 속도 +30%"
+        },
+        "after": {
+          "en": "Multi-Hit +50% on hit",
+          "ko": "적중 시 다단 히트 +50%"
+        }
+      },
+      {
+        "classId": "templar",
+        "type": "buff",
+        "subject": {
+          "en": "Judgment PvP and consecutive input window",
+          "ko": "심판 PvP·연속 시전 판정"
+        },
+        "description": {
+          "en": "Judgment PvP damage increases by 10% and its consecutive-input window changes from 1.5s to 3s.",
+          "ko": "심판의 PvP 피해량이 10% 오르고 연속 시전 판정 시간이 1.5초에서 3초로 늘어납니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: KR PvP follow-up timing becomes more forgiving. Verify the live tooltip, stage transitions, conditions and full combo; do not apply the value to NA PvE.",
+          "ko": "P1 해석: 한국 PvP 후속 입력 여유가 커집니다. 실제 툴팁·단계 전환·조건·전체 콤보를 확인하며 북미 PvE에는 적용하지 않습니다."
+        },
+        "before": {
+          "en": "PvP damage baseline; 1.5s input window",
+          "ko": "기존 PvP 피해·입력 판정 1.5초"
+        },
+        "after": {
+          "en": "PvP damage +10%; 3s input window",
+          "ko": "PvP 피해 +10%·입력 판정 3초"
+        }
+      },
+      {
+        "classId": "templar",
+        "type": "fix",
+        "subject": {
+          "en": "Judgment reset in Salvation",
+          "ko": "구원 상태 심판 초기화"
+        },
+        "description": {
+          "en": "Fixes Judgment failing to reset while Salvation is active.",
+          "ko": "구원 상태에서 심판 초기화 효과가 적용되지 않던 문제를 수정합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: a missing cooldown reset is restored. The notice gives no resulting DPS percentage; verify trigger, cooldown state and repeated sequences.",
+          "ko": "P1 해석: 누락된 쿨다운 초기화가 복구됩니다. 결과 피해율은 공지되지 않았으므로 발동·쿨다운 상태·반복 연계를 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "assassin",
+        "type": "nerf",
+        "subject": {
+          "en": "Evasion Contract projectile immunity",
+          "ko": "회피의 계약 발사체 면역"
+        },
+        "description": {
+          "en": "Specialization 1 projectile-immunity chance changes from 50% to 25%.",
+          "ko": "1번 특화의 발사체 면역 확률이 50%에서 25%로 낮아집니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: ranged defense becomes less reliable in KR. Verify eligible projectile types, proc display and repeated trials before revising survivability guidance.",
+          "ko": "P1 해석: 한국에서 원거리 방어 신뢰도가 낮아집니다. 생존 공략 수정 전 적용 발사체·발동 표시·반복 표본을 확인해야 합니다."
+        },
+        "before": {
+          "en": "50%",
+          "ko": "50%"
+        },
+        "after": {
+          "en": "25%",
+          "ko": "25%"
+        }
+      },
+      {
+        "classId": "assassin",
+        "type": "buff",
+        "subject": {
+          "en": "Apply Poison anti-absorption",
+          "ko": "독 바르기 생명력 흡수 감소"
+        },
+        "description": {
+          "en": "Apply Poison gains life-absorption reduction starting at 12.5% at level 1 and increasing by 1 percentage point per level.",
+          "ko": "독 바르기에 1레벨 12.5%, 레벨당 1%포인트 증가하는 생명력 흡수 감소가 추가됩니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: KR anti-sustain scales with skill level. Verify the tooltip level, duration, stacking and dispel behavior before entering a PvP model.",
+          "ko": "P1 해석: 한국 회복 견제가 스킬 레벨에 따라 강해집니다. PvP 모델 입력 전 툴팁 레벨·지속·중첩·해제를 확인해야 합니다."
+        },
+        "after": {
+          "en": "Level 1: 12.5%; +1 percentage point per level",
+          "ko": "1레벨 12.5%·레벨당 +1%p"
+        }
+      },
+      {
+        "classId": "brawler",
+        "type": "buff",
+        "subject": {
+          "en": "Brawler survival and Rage routing",
+          "ko": "권성 생존·분노 연계"
+        },
+        "description": {
+          "en": "Unstoppable prevents HP from falling below 40% instead of 10%; Ground Slam gains 5% life absorption; Full Power can reduce Ascension Strike and Explosive Fist cooldowns by up to 100% based on Rage spent; Huge Rage gains out-of-combat Rage recovery.",
+          "ko": "저지 불가는 생명력 하한이 10%에서 40%로 바뀌고 지면 강타에 생명력 흡수 5%가 추가됩니다. 전력은 소모 분노에 따라 승천타·폭렬권 재시전을 최대 100% 줄이며 거대한 분노는 비전투 분노 회복을 얻습니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: the KR-only class gains a stronger safety floor and a new cooldown route. Verify exact Rage scaling, cooldown floor, absorption basis and full combo; no Global/NA skill ID is guessed.",
+          "ko": "P1 해석: 한국 전용 직업의 생존 하한과 쿨다운 연계가 강화됩니다. 정확한 분노 비례식·쿨다운 하한·흡수 기준·전체 콤보를 확인하며 글로벌/북미 스킬 ID를 추정하지 않습니다."
+        }
+      },
+      {
+        "classId": "brawler",
+        "type": "fix",
+        "subject": {
+          "en": "Focused Block reset timing",
+          "ko": "집중 막기 초기화 적용"
+        },
+        "description": {
+          "en": "Fixes the Roundhouse Kick cooldown reset from Focused Block applying slowly.",
+          "ko": "집중 막기의 회전각 재시전 초기화가 느리게 적용되던 문제를 수정합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: the reset should become responsive. No damage value is supplied; verify block trigger, latency, cooldown state and combo continuation.",
+          "ko": "P1 해석: 초기화 반응이 빨라집니다. 피해 수치는 없어 막기 발동·지연·쿨다운 상태·후속 콤보를 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "chanter",
+        "type": "buff",
+        "subject": {
+          "en": "Chanter PvE attack skills",
+          "ko": "호법성 PvE 공격 스킬"
+        },
+        "description": {
+          "en": "Dark Crush and Piercing Chain gain 5% PvE damage; Incandescent Blow, Rupture Strike and Spinning Strike gain 10%; Wind’s Promise gains 20%.",
+          "ko": "암격쇄·관통쇄 PvE 피해가 5%, 백열격·파열격·회전격이 10%, 바람의 약속이 20% 오릅니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: named KR PvE skills are stronger, but the class-wide rotation gain is unknown. Verify each tooltip/hit, chain child, animation and reproducible rotation before updating eDPS.",
+          "ko": "P1 해석: 지정된 한국 PvE 스킬은 강해지지만 직업 전체 로테이션 이득은 미확정입니다. eDPS 수정 전 툴팁/타격·연속기·동작·재현 로테이션을 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "chanter",
+        "type": "buff",
+        "subject": {
+          "en": "Barrier, Recuperation and Undefeated Mantra",
+          "ko": "결계·쾌유·불패"
+        },
+        "description": {
+          "en": "Barrier Spell prevents HP from dropping below 40% instead of 10%. Recuperation specialization 5 cooldown reduction changes 3s→4s and can cancel the current skill on input. Undefeated Mantra specialization 3 movement speed changes 10%→15%.",
+          "ko": "결계의 주문 생명력 하한이 10%→40%, 쾌유의 주문 5번 특화 쿨다운 감소가 3→4초이며 입력 즉시 기존 스킬을 취소합니다. 불패의 진언 3번 특화 이동 속도는 10%→15%입니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: KR survival, emergency healing and mobility improve. Verify cancellation losses, cooldown application, HP floor and party aura behavior.",
+          "ko": "P1 해석: 한국 생존·긴급 회복·기동성이 좋아집니다. 취소 손실·쿨다운 적용·생명력 하한·파티 오라를 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "ranger",
+        "type": "buff",
+        "subject": {
+          "en": "Mother Nature’s Breath",
+          "ko": "대자연의 숨결"
+        },
+        "description": {
+          "en": "Duration changes from 6s to 10s and Nature-effect healing changes from 25% to 35%.",
+          "ko": "지속 시간이 6초에서 10초, 대자연 효과 회복량이 25%에서 35%로 바뀝니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: KR PvP sustain lasts longer and heals more. Verify healing basis, ticks, refresh and anti-heal interaction before changing a build.",
+          "ko": "P1 해석: 한국 PvP 유지 시간이 늘고 회복량이 커집니다. 빌드 수정 전 회복 기준·틱·갱신·회복 감소 상호작용을 확인해야 합니다."
+        },
+        "before": {
+          "en": "6s; healing 25%",
+          "ko": "6초·회복 25%"
+        },
+        "after": {
+          "en": "10s; healing 35%",
+          "ko": "10초·회복 35%"
+        }
+      },
+      {
+        "classId": "sorcerer",
+        "type": "buff",
+        "subject": {
+          "en": "Frozen-target burst and Cold debuff",
+          "ko": "빙결 대상 폭딜·냉기 약화"
+        },
+        "description": {
+          "en": "Hellfire Fire Energy lasts 7s instead of 5s. Glacial Smite and Winter’s Shackles gain 150% additional damage against Frozen targets. Cold Snap can trigger on Frostbite and applies Cold, reducing Freeze resistance by 3% per stack up to five stacks.",
+          "ko": "지옥의 화염 화기가 5→7초가 됩니다. 빙하 강타·겨울의 속박은 빙결 대상 추가 피해 150%를 얻습니다. 냉기 소환은 동상에서도 발동하고 최대 5중첩, 중첩당 빙결 저항 3% 감소의 냉기를 부여합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: KR freezing sequences gain setup reliability and conditional burst. Verify tooltip wording, bonus basis, resistance stacking, trigger order and a complete PvP rotation before modeling.",
+          "ko": "P1 해석: 한국 빙결 연계의 준비 안정성과 조건부 폭딜이 강화됩니다. 모델링 전 툴팁 표현·추가 피해 기준·저항 중첩·발동 순서·전체 PvP 로테이션을 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "spiritmaster",
+        "type": "adjustment",
+        "subject": {
+          "en": "Dimensional Control specializations",
+          "ko": "공간 지배 특화"
+        },
+        "description": {
+          "en": "Base slow changes 3s→10s. Specialization 2 changes from delayed extra damage to +2s duration; specialization 3 changes from Multi-Hit +50% to Skill Accuracy +300; specialization 5 changes a 30% chance of 3s Root to a 30% chance of 3s Seal.",
+          "ko": "기본 둔화가 3→10초입니다. 2번은 3초 후 추가 피해에서 지속 +2초, 3번은 다단 히트 +50%에서 스킬 명중 +300, 5번은 30% 확률 3초 속박에서 30% 확률 3초 봉인으로 바뀝니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: control duration and effect type change while one damage specialization is removed. Verify NPC/player eligibility, resistance, each specialization and rotation impact before assigning a buff or nerf to total damage.",
+          "ko": "P1 해석: 제어 시간·유형이 바뀌고 피해 특화 하나가 사라집니다. 전체 피해 방향을 정하기 전 NPC/플레이어 적용·저항·각 특화·로테이션 영향을 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "spiritmaster",
+        "type": "buff",
+        "subject": {
+          "en": "Water Spirit MP and Spirit Revitalization",
+          "ko": "물의 정령 정신력·정령 회생"
+        },
+        "description": {
+          "en": "Summon: Water Spirit MP recovery changes 20→40. Spirit Revitalization’s base chance to reduce Summon: Ancient Spirit cooldown changes 11%→21%.",
+          "ko": "소환: 물의 정령 정신력 회복량이 20→40, 정령 회생의 고대의 정령 재시전 감소 기본 확률이 11%→21%가 됩니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: resource sustain and Ancient Spirit availability may improve. Verify recovery unit, proc sampling, cooldown reduction amount and a full summon rotation.",
+          "ko": "P1 해석: 자원 유지와 고대의 정령 가동률이 좋아질 수 있습니다. 회복 단위·발동 표본·쿨다운 감소량·전체 소환 로테이션을 확인해야 합니다."
+        },
+        "before": {
+          "en": "MP 20; base chance 11%",
+          "ko": "정신력 20·기본 확률 11%"
+        },
+        "after": {
+          "en": "MP 40; base chance 21%",
+          "ko": "정신력 40·기본 확률 21%"
+        }
+      },
+      {
+        "classId": "spiritmaster",
+        "type": "fix",
+        "subject": {
+          "en": "Dimensional Control buff application",
+          "ko": "공간 지배 버프 적용"
+        },
+        "description": {
+          "en": "Fixes the Dimensional Control buff intermittently failing to apply.",
+          "ko": "공간 지배 버프가 간헐적으로 적용되지 않던 문제를 수정합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: a missing effect is restored. The notice supplies no damage percentage; verify conditions, spirit state and repeated applications.",
+          "ko": "P1 해석: 누락 효과가 복구됩니다. 피해율은 공지되지 않았으므로 조건·정령 상태·반복 적용을 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "cleric",
+        "type": "buff",
+        "subject": {
+          "en": "Radiant Recovery and Radiant Benediction",
+          "ko": "쾌유의 광휘·찬란한 가호"
+        },
+        "description": {
+          "en": "Radiant Recovery can cancel the current skill on input and specialization 3 cooldown reduction changes 3s→4s. Radiant Benediction adds self all-element damage amplification for 10s: 0.3% at level 1 and +0.3 percentage point per level.",
+          "ko": "쾌유의 광휘는 입력 즉시 기존 스킬을 취소하고 3번 특화 쿨다운 감소가 3→4초입니다. 찬란한 가호는 10초 동안 자신에게 모든 속성 피해 증폭을 부여하며 1레벨 0.3%, 레벨당 +0.3%p입니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: emergency healing and self damage improve in KR. Verify cancellation, level scaling, duration, stacking and full damage/healing rotations before updating eDPS.",
+          "ko": "P1 해석: 한국 긴급 회복과 자체 공격이 강화됩니다. eDPS 수정 전 취소·레벨 배율·지속·중첩·전체 공격/회복 로테이션을 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Ludra Challenge",
+          "ko": "루드라 챌린지"
+        },
+        "description": {
+          "en": "Abyssal Forge: Ludra Challenge opens for level 55 and 1.2M combat power with one personal revive and one weekly clear. Phase 2 converts 100% of Rear Damage Amplification into Front Damage Amplification for all classes; Assassin named rear-damage skills also receive their rear bonus from the front.",
+          "ko": "심연의 재련: 루드라 챌린지가 55레벨·전투력 1.2M·개인 부활 1회·주 1회로 열립니다. 2페이즈는 모든 직업의 후방 피해 증폭 100%를 전방에 합산하고 살성의 지정 후방 스킬도 전방에서 후방 보너스를 받습니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: the event has a special positional rule, but the notice does not publish each boss trigger or response. Verify entry, weekly reset, difficulty, phase trigger, positioning, stat display, rewards and 20-minute condition in game.",
+          "ko": "P1 해석: 이벤트 전용 방향 보정이 있지만 공격별 발동·대응은 공개되지 않았습니다. 입장·주간 초기화·난도·2페이즈 발동·위치·표시 수치·보상·20분 조건을 인게임에서 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "all",
+        "type": "fix",
+        "subject": {
+          "en": "Sanctuary and Transcendence encounter corrections",
+          "ko": "성역·초월 전투 수정"
+        },
+        "description": {
+          "en": "Blocking certain Returner Triton and Deltras attacks no longer lowers the temperature gauge. The Golden Indulgence effect from Tyrant Ulmar’s Golden Collection lasts longer. A weekly Transcendence mission now counts specified mid-boss kills.",
+          "ko": "귀환자 트리톤·델트라스의 특정 공격을 방어해도 온도 게이지가 감소하지 않게 바뀝니다. 폭군 울마르 황금 징수의 황금 면죄부가 더 오래 유지되고 초월 주간 미션의 일부 중간 보스 카운트 누락을 수정합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: old recordings or route text can show stale behavior. The notice gives no exact attacks, duration or bosses, so verify difficulty, trigger, telegraph, block result, buff duration and mission counter before changing a guide or animation.",
+          "ko": "P1 해석: 기존 영상·동선 문구가 오래된 동작을 보여줄 수 있습니다. 정확한 공격·지속 시간·중간 보스가 미공개라 난도·발동·전조·방어 결과·버프 지속·미션 카운트를 확인한 뒤 공략·애니메이션을 바꿔야 합니다."
+        }
+      }
+    ],
+    "detail": {
+      "coverage": "highlights",
+      "sections": [
+        {
+          "title": {
+            "en": "Region, publication and effective date",
+            "ko": "지역·발표일·시행일"
+          },
+          "sourceSection": "12/2(수) 업데이트 노트 · 적용 범위",
+          "notes": [
+            {
+              "en": "Published December 1 at 19:30:00 UTC and source-updated at 20:07:12 UTC for the Korean service. Gameplay changes take effect after the December 2 KR scheduled maintenance. The editorial review time above is separate from collection and publication timestamps.",
+              "ko": "한국 서비스 기준 12월 1일 19:30:00 UTC 게시, 20:07:12 UTC 원문 갱신이며 게임 변경은 12월 2일 한국 정기점검 후 적용됩니다. 위 편집 검토 시각은 수집·게시 시각과 별도입니다."
+            },
+            {
+              "en": "KR only. United States and Canada continue to share the NA feed. No KR class, PvP, Ludra Challenge or encounter rule is copied to NA, and historical DPS observations retain their original period and conditions.",
+              "ko": "한국 전용입니다. 미국·캐나다는 북미 피드를 함께 사용합니다. 한국 직업·PvP·루드라 챌린지·전투 규칙을 북미에 복사하지 않으며 과거 DPS 관측값은 기존 기간·조건을 유지합니다."
+            }
+          ],
+          "tables": []
+        },
+        {
+          "title": {
+            "en": "Class changes and research inputs",
+            "ko": "직업 변경·연구 입력"
+          },
+          "sourceSection": "클래스 변경사항",
+          "notes": [
+            {
+              "en": "Official facts: all nine KR classes receive explicit damage, duration, cooldown, specialization, resource, healing or condition changes. Exact published values are stored in data/skill-snapshot.json under this source hash; Global data/skills.json is not overwritten.",
+              "ko": "공식 확인: 한국 9직업 모두 피해·지속·쿨다운·특화·자원·회복·조건 변경을 받습니다. 발표된 정확 수치는 같은 원문 해시로 data/skill-snapshot.json에 기록하며 글로벌 data/skills.json은 덮어쓰지 않습니다."
+            },
+            {
+              "en": "P1 public targets are /updates/kr-6b0f20382f6f863e479f6cef/, /classes/<class>/ and named /skills/<skill>/ pages plus Korean counterparts. Source targets are data/patch-reviews.json and data/skill-snapshot.json. Direct checks remain for tooltip level/specialization, coefficients, cooldowns, conditions, animation/cancel timing and reproducible rotations.",
+              "ko": "P1 공개 대상은 /updates/kr-6b0f20382f6f863e479f6cef/·/classes/<class>/·해당 /skills/<skill>/와 한국어 대응 페이지이며 소스는 data/patch-reviews.json·data/skill-snapshot.json입니다. 툴팁 레벨/특화·계수·쿨다운·조건·동작/취소 시간·재현 로테이션은 직접 검증 대기입니다."
+            }
+          ],
+          "tables": []
+        },
+        {
+          "title": {
+            "en": "Ludra Challenge and encounter changes",
+            "ko": "루드라 챌린지·전투 변경"
+          },
+          "sourceSection": "성역 / 루드라 챌린지 / 수정사항",
+          "notes": [
+            {
+              "en": "Official facts: Ludra Challenge requires level 55 and 1.2M combat power, allows one personal revive and one weekly clear, and applies a phase-2 positional conversion. The source also changes Triton/Deltras temperature-gauge behavior, Ulmar’s Golden Indulgence duration and a Transcendence weekly-mission counter without publishing the exact attacks, duration or affected mid-bosses.",
+              "ko": "공식 확인: 루드라 챌린지는 55레벨·전투력 1.2M·개인 부활 1회·주 1회이며 2페이즈 방향 보정을 적용합니다. 트리톤/델트라스 온도 게이지·울마르 황금 면죄부 지속·초월 주간 미션 카운트도 바뀌지만 정확한 공격·지속 시간·중간 보스는 공개되지 않았습니다."
+            },
+            {
+              "en": "P1 targets after direct verification are /dungeons/, /guides/dungeon-rewards/, /routines/ and /endgame/ plus Korean counterparts; source targets include progression.py, fieldnotes.py, encounters.py and routines.py. Verify difficulty/region, unlock, phase trigger, telegraph, counter, weekly reset and rewards before changing guide text or animations.",
+              "ko": "직접 검증 뒤 P1 대상은 /dungeons/·/guides/dungeon-rewards/·/routines/·/endgame/와 한국어 대응 페이지이며 소스는 progression.py·fieldnotes.py·encounters.py·routines.py 등입니다. 공략 문구·애니메이션 수정 전 난도/지역·해금·페이즈 발동·전조·대응·주간 초기화·보상을 확인해야 합니다."
+            }
+          ],
+          "tables": []
+        },
+        {
+          "title": {
+            "en": "Highlights review limits",
+            "ko": "highlights 검토 범위"
+          },
+          "sourceSection": "Review scope",
+          "notes": [
+            {
+              "en": "This highlights review covers every class and the guide-impacting systems/fixes. It does not claim complete event/product-table republication, live gameplay validation, patch-derived measured DPS or final class tiers. No damage percentage is invented for qualitative bug fixes.",
+              "ko": "전 직업과 공략에 영향을 주는 시스템·수정을 다룬 highlights 검토입니다. 이벤트·상품 표 전체 재정리, 인게임 검증 완료, 패치 기반 실측 DPS, 최종 직업 티어를 주장하지 않습니다. 정성적 오류 수정에는 임의 피해율을 넣지 않습니다."
+            }
+          ],
+          "tables": []
+        }
+      ]
+    },
+    "followups": []
   }
 }
