@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-02T08:54:56Z",
+  "checkedAt": "2026-12-02T20:41:32Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-02T08:54:56Z",
-      "lastSuccessAt": "2026-12-02T08:54:56Z",
+      "checkedAt": "2026-12-02T20:41:32Z",
+      "lastSuccessAt": "2026-12-02T20:41:32Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -9578,8 +9578,8 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-02T08:54:56Z",
-      "lastSuccessAt": "2026-12-02T08:54:56Z",
+      "checkedAt": "2026-12-02T20:41:32Z",
+      "lastSuccessAt": "2026-12-02T20:41:32Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -9625,13 +9625,13 @@
         },
         {
           "id": "6b0f51702f6f863e479f6cf5",
-          "title": "[안내] 12월 1주차 알려진 이슈 및 조치 안내",
+          "title": "[안내] 12월 1주차 알려진 이슈 및 조치 안내 (수정 12/2 20:49)",
           "region": "KR",
           "kind": "news",
           "source": "kr-notice",
           "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b0f51702f6f863e479f6cf5",
           "publishedAt": "2026-12-01T22:40:00.001Z",
-          "sourceUpdatedAt": "2026-12-01T22:40:06.715Z",
+          "sourceUpdatedAt": "2026-12-02T11:49:22.533Z",
           "contentHash": null,
           "bodyState": "not-required",
           "reviewState": "official",
@@ -10467,8 +10467,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-02T08:54:56Z",
-      "lastSuccessAt": "2026-12-02T08:54:56Z",
+      "checkedAt": "2026-12-02T20:41:32Z",
+      "lastSuccessAt": "2026-12-02T20:41:32Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -13076,8 +13076,8 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-02T08:54:56Z",
-      "lastSuccessAt": "2026-12-02T08:54:56Z",
+      "checkedAt": "2026-12-02T20:41:32Z",
+      "lastSuccessAt": "2026-12-02T20:41:32Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -13123,13 +13123,13 @@
         },
         {
           "id": "6b0ea8b04d404d0c154209bb",
-          "title": "[Notice] Maintenance | Dec 1 (PST) / Dec 2 (CET)",
+          "title": "[Notice] Maintenance | Dec 1 (PST) / Dec 2 (CET) (Completed) ",
           "region": "NA",
           "kind": "news",
           "source": "na-notice",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0ea8b04d404d0c154209bb",
           "publishedAt": "2026-12-01T11:00:00.001Z",
-          "sourceUpdatedAt": "2026-12-01T11:05:54.958Z",
+          "sourceUpdatedAt": "2026-12-02T09:01:59.149Z",
           "contentHash": null,
           "bodyState": "not-required",
           "reviewState": "official",

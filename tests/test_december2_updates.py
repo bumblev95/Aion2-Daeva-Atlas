@@ -8,6 +8,7 @@ ARTICLE = "6b0f20382f6f863e479f6cef"
 HASH = "99cc94e3995147ae71020b40fa42c2d08da656df9cd480a8461d26ba6e6d101e"
 NA_ARTICLE = "6b0fd000aeebab965ff06ba5"
 NA_HASH = "5fe859d3dbd3bd00f76ee1b26965e642d75d3750961b84ae2bbae8f47cb540d7"
+KNOWN_ISSUES_ARTICLE = "6b0f51702f6f863e479f6cf5"
 
 
 class December2UpdateTests(unittest.TestCase):
@@ -145,6 +146,32 @@ class December2UpdateTests(unittest.TestCase):
         self.assertEqual(na["status"], "needs-evidence")
         self.assertEqual(na["sources"][0]["contentHash"], NA_HASH)
         self.assertIn("직접 검증", na["finding"]["ko"])
+
+    def test_revised_known_issue_stays_an_official_notice(self):
+        item = next(
+            item
+            for source in self.feed["sources"]
+            for item in source["items"]
+            if item["id"] == KNOWN_ISSUES_ARTICLE
+        )
+        self.assertEqual(item["kind"], "news")
+        self.assertEqual(item["reviewState"], "official")
+        self.assertEqual(item["bodyState"], "not-required")
+        self.assertIsNone(item["contentHash"])
+        self.assertIn("20:49", item["title"])
+
+    def test_brawler_rage_issue_is_an_unresolved_kr_evidence_gap(self):
+        row = next(
+            item
+            for item in self.audit["items"]
+            if item["id"] == "kr-20261202-classes-ludra-pvp"
+        )
+        self.assertIn("폭주", row["finding"]["ko"])
+        self.assertIn("미수정", row["finding"]["ko"])
+        self.assertIn("no correction date, coefficient", row["finding"]["en"])
+        self.assertTrue(
+            any(KNOWN_ISSUES_ARTICLE in source["url"] for source in row["sources"])
+        )
 
 
 if __name__ == "__main__":
