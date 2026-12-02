@@ -11,12 +11,14 @@ LUDRA_PATCH_REVIEW = 'updates/na-6afd5b00ebccad0e4b5bad8b/'
 LUDRA_PATCH = 'https://aion2.plaync.com/en-us/board/update/view?articleId=6afd5b00ebccad0e4b5bad8b'
 NA_NOV25_PATCH_REVIEW = 'updates/na-6b0695806b68bef8bae9148e/'
 NA_NOV25_PATCH = 'https://aion2.plaync.com/en-us/board/update/view?articleId=6b0695806b68bef8bae9148e'
+NA_DEC2_PATCH_REVIEW = 'updates/na-6b0fd000aeebab965ff06ba5/'
+NA_DEC2_PATCH = 'https://aion2.plaync.com/en-us/board/update/view?articleId=6b0fd000aeebab965ff06ba5'
 LUDRA_NOV11_PATCH = 'https://aion2.plaync.com/en-us/board/update/view?articleId=6af42a1affaccc00c265785f'
 LUDRA_PREVIOUS_PATCH = 'https://aion2.plaync.com/en-us/board/update/view?articleId=6aead0e86cfe4756db5b913f'
 GUIDES = [
     dict(slug='na-ludra', group='boss', region='NA', reviewed=ludra.REVIEWED, title=('NA Ludra: beginner preparation & rewards', '북미 루드라: 초보자 준비·보상 공략'), description=('Choose a difficulty, prepare your gear and spend the right vouchers. NA combat verification remains open.', '난이도 선택부터 장비 준비·교환권 사용까지. 북미 전투 패턴은 검증 범위를 명확히 구분합니다.')),
     dict(slug='gear-options', group='gear', region='GLOBAL', title=('Gear options & transfers', '장비 옵션·영혼 부여·계승'), description=('Choose between Sync, Bind, Reset and a transfer.', '옵션 변경·수치 상승·전체 재설정·계승을 상황에 맞게 선택합니다.')),
-    dict(slug='shugo-festival', group='routines', region='GLOBAL', title=('Shugo Festival: play, keys & purchases', '페스타 종목·열쇠·상점 공략'), description=('Choose an activity, a reward claim and your next purchase.', '종목을 고르고, 보상 열쇠를 쓰고, 성장 재료로 교환하는 순서.')),
+    dict(slug='shugo-festival', group='routines', region='GLOBAL / NA', reviewed='2026-12-02', title=('Shugo Festival: play, keys & purchases', '페스타 종목·열쇠·상점 공략'), description=('Choose an activity, a reward claim and your next purchase.', '종목을 고르고, 보상 열쇠를 쓰고, 성장 재료로 교환하는 순서.')),
     dict(slug='stigma-growth', group='gear', region='NA / KR', reviewed='2026-11-25', title=('Stigma Shards: sources & spending', '스티그마 샤드 획득·투자'), description=('Separate current NA slots and supply from dated KR stock and level costs.', '현재 북미 슬롯·수급과 날짜가 붙은 한국 상점 한도·레벨별 소모량을 구분합니다.')),
     dict(slug='endgame-crafts', group='gear', region='GLOBAL / NA', reviewed='2026-11-26', title=('Endgame crafting goals', '팔찌·아르카나 제작 목표'), description=('Global crafting references and NA Ludra launch preparation.', '글로벌 제작 참고와 북미 루드라 출시 준비를 구분합니다.')),
     dict(slug='kr-pendant', group='gear', region='KR', title=('KR Draconic Pendant enhancement', '한국 펜던트 강화·실패 보정'), description=('Read the next attempt and understand increasing failure compensation.', '유일 펜던트의 다음 시도 확률과 실패 보정을 이해합니다.')),
@@ -40,6 +42,7 @@ SOURCES = {
     'ludra-na-event-update': (LUDRA_EVENT_UPDATE, 'NC · NA · Hall of Fame & Ludra Hunt Updates · 2026-11-26', 'Official NA announcement; the Ludra Hunt event is extended through December 15 before maintenance PST, with rankings finalized after RMT review.'),
     'ludra-na-patch': (LUDRA_PATCH, 'NC · NA · November 18 patch', 'Official regional patch; published 2026-11-18. Easy difficulty, 15% combined Ludra gear rate, weapon-chest recipes and pattern fixes.'),
     'na-nov25-patch': (NA_NOV25_PATCH, 'NC · NA · November 25 patch', 'Official regional patch; five equipped Stigma skills and current NA shard purchase limits.'),
+    'na-dec2-patch': (NA_DEC2_PATCH, 'NC · NA · December 2 patch', 'Official regional patch; winter routines, doubled Ludra Kina, event Bargott timer and progression fixes.'),
     'ludra-na-nov11-patch': (LUDRA_NOV11_PATCH, 'NC · NA · November 11 patch', 'Official regional patch; two-hour limit, reactor HP adjustment, Reward Group 5 and wipe-reset fix.'),
     'ludra-na-previous-patch': (LUDRA_PREVIOUS_PATCH, 'NC · NA · November 4 patch', 'Official regional patch; entry levels, launch rewards, bracelet conversions and event terms.'),
 }
@@ -122,6 +125,7 @@ def festival(v):
         (('Unlock the Festival','페스타 열기'),('Lv 10 + Visions in Smoke (Elyos) / Urgent Pursuit (Asmodian).', '10레벨·천족 Visions in Smoke / 마족 Urgent Pursuit 퀘스트 이후 해금.')),
         (('Watch the event menu','열리는 종목 확인'),('The Global guide reports hourly openings and a 3-minute entry window; follow the client countdown.', '글로벌 공략은 정각·3분 입장을 설명합니다. 현재 게임의 남은 시간을 기준으로 참여하세요.')),
     ])
+    play += '<div class="ag-note"><strong>'+v.t('NA · December 2 progression fix','북미 · 12월 2일 진행 수정')+'</strong><p>'+v.t('NC says a failed jump on Mysterious Track no longer prevents further progression. This confirms the blocker fix, not a faster time or larger reward; verify the respawn/checkpoint and finish credit in the current NA client.','NC는 미스터리 트랙에서 점프 실패 뒤 진행이 막히던 문제를 수정했다고 밝혔습니다. 기록 단축이나 보상 증가를 뜻하지 않으므로 현재 북미 클라이언트에서 재시작/체크포인트와 완주 판정을 확인하세요.')+'</p>'+v.link(NA_DEC2_PATCH_REVIEW,v.t('NA December 2 patch summary','북미 12월 2일 패치 요약'))+'</div>'
     rewards=v.cards([
         ('check',('Placement → picks','순위 → 보상 선택 수'),('Better placement offers more picks; claims spend keys.', '높은 순위일수록 선택 수가 늘며, 보상 수령에 열쇠를 씁니다.')),
         ('book',('Practice → decide','연습 → 수령 판단'),('You can participate without a key. Declining the cube pick preserves keys.', '열쇠 없이도 참여할 수 있고, 큐브 선택을 포기하면 열쇠를 보존합니다.')),
@@ -134,7 +138,7 @@ def festival(v):
     ])
     return [(('play',('Games','종목 고르기')),v.section('festival-games',('Find a game you can finish','내가 완주할 종목 고르기'),play+games)),
             (('keys',('Reward keys','열쇠·보상')),v.section('festival-keys',('Decide when to claim','언제 보상을 받을까?'),rewards)),
-            (('shop',('Shop','상점 사용')),v.section('festival-shop',('Turn tokens into growth','모은 토큰을 성장에 쓰기'),shop+v.link('guides/stigma-growth/',v.t('Stigma purchase guide','스티그마 구매 공략'))))],['festival']
+            (('shop',('Shop','상점 사용')),v.section('festival-shop',('Turn tokens into growth','모은 토큰을 성장에 쓰기'),shop+v.link('guides/stigma-growth/',v.t('Stigma purchase guide','스티그마 구매 공략'))))],['festival','na-dec2-patch']
 
 
 def stigma(v):
@@ -168,7 +172,7 @@ def stigma(v):
 
 def crafts(v):
     ludra_link=v.link('guides/na-ludra/',v.t('NA Ludra beginner guide: entry, preparation and rewards', '북미 루드라 초보 공략: 입장·준비·보상'))
-    scope='<div class="ag-note" data-ludra-scope><strong>'+v.t('NA · November 18, 2026: current official patch', '북미 · 2026년 11월 18일: 현재 공식 패치')+'</strong><p>'+v.t('Easy and Normal require character item level 2,800; Hard requires 3,000. Easy has a two-hour limit and unlimited personal revives. All three modes use a 15% combined Ludra gear rate. November 11 time, reactor and Reward Group 5 facts remain separately sourced below.', '쉬움·일반은 캐릭터 아이템 레벨 2,800, 어려움은 3,000입니다. 쉬움은 2시간·개인 부활 무제한이며 세 난도의 루드라 장비 합산 확률은 15%입니다. 11월 11일 제한 시간·반응로·보상군 5 사실은 아래에서 별도 출처로 유지합니다.')+'</p>'+v.link(LUDRA_PATCH_REVIEW,v.t('NA November 18 patch summary', '북미 11월 18일 패치 요약'))+' · <a href="#craft-na-ludra">'+v.t('Current facts / verify in game', '현재 확인 사실 / 인게임 검증')+' →</a></div>'
+    scope='<div class="ag-note" data-ludra-scope><strong>'+v.t('NA · current facts through December 2, 2026', '북미 · 2026년 12월 2일까지의 현재 사실')+'</strong><p>'+v.t('November 18 sets the entry, Easy-mode and 15% combined-rate facts below. The December 2 patch doubles Ludra Kina rewards without publishing either absolute amount, difficulty scope or binding. Verify the displayed reward before calculating a per-clear budget.', '아래 입장·쉬움·합산 15% 사실은 11월 18일 패치 기준입니다. 12월 2일 패치는 절대 수량·난도 범위·귀속을 공개하지 않고 루드라 키나 보상을 2배로 늘립니다. 회당 예산을 계산하기 전에 표시 보상을 확인하세요.')+'</p>'+v.link(NA_DEC2_PATCH_REVIEW,v.t('NA December 2 patch summary', '북미 12월 2일 패치 요약'))+' · '+v.link(LUDRA_PATCH_REVIEW,v.t('NA November 18 patch summary', '북미 11월 18일 패치 요약'))+' · <a href="#craft-na-ludra">'+v.t('Current facts / verify in game', '현재 확인 사실 / 인게임 검증')+' →</a></div>'
     bracelet=v.cards([
         ('shield',('Abyssal Bracelet · NA official','심연의 팔찌 · 북미 공식'),('Abyssal Bracelet (Bound) can drop from Normal or Hard and can be Amplified to level 3. The patch does not publish its drop rate.', '심연의 팔찌(각인)는 일반·어려움에서 획득할 수 있고 3단계까지 돌파할 수 있습니다. 공지는 드롭 확률을 공개하지 않았습니다.')),
         ('boss',("Ludra's Bracelet · voucher conversions",'루드라의 팔찌 · 교환권 변환'),("6 Normal vouchers or 3 Hard vouchers → Ludra's Bracelet (Bound), which can be Amplified to level 5. Two Normal vouchers can be converted into one Hard voucher.", '일반 교환권 6개 또는 어려움 교환권 3개로 루드라의 팔찌(각인)를 만들 수 있고 5단계까지 돌파할 수 있습니다. 일반 교환권 2개는 어려움 교환권 1개로 변환할 수 있습니다.')),
@@ -183,7 +187,7 @@ def crafts(v):
         ('check',('Verify in the NA client · entry & rewards', '북미 인게임 확인 · 입장·보상'),('Check difficulty labels, unlocks, entry/reward limits, Easy resurrection/re-entry behavior, 15% category contents and the 5,000,000-Kina morph preview. No direct gameplay verification is claimed.', '난도·해금·입장/보상 제한, 쉬움 부활/재입장, 15% 합산 분류 구성, 5,000,000 키나 변환 미리보기를 확인해야 합니다. 직접 플레이 검증은 아직 하지 않았습니다.')),
         ('boss',('Verify in the NA client · corrected patterns', '북미 인게임 확인 · 수정 패턴'),('NC says some Ludra patterns were fixed but names no pattern, trigger or response. Record the difficulty, telegraph, boss HP, target state and outcome before changing strategy or animation guidance.', 'NC는 일부 루드라 패턴 수정만 밝혔고 패턴명·발동·대응은 공개하지 않았습니다. 공략·애니메이션 수정 전 난도·전조·보스 HP·대상 상태·결과를 기록해야 합니다.')),
     ])
-    na=('<p class="ag-small">'+v.t('Current NA combat/reward patch: November 18, 2026. The Ludra Hunt event term was updated November 26; older November 11 and November 4 facts retain their original dates and scope.', '현재 북미 전투·보상 패치: 2026년 11월 18일. 루드라 사냥 이벤트 기간은 11월 26일 공지로 갱신했으며 11월 11일·11월 4일 사실은 원래 날짜와 범위를 유지합니다.')+'</p>'+prep+pending+v.link(LUDRA_PATCH_REVIEW,v.t('Read the NA November 18 patch summary', '북미 11월 18일 패치 요약 읽기'))+' · <a href="'+LUDRA_PATCH+'" target="_blank" rel="noopener noreferrer">'+v.t('NC · official NA patch', 'NC · 북미 공식 패치')+' ↗</a> · <a href="'+LUDRA_EVENT_UPDATE+'" target="_blank" rel="noopener noreferrer">'+v.t('NC · November 26 event update', 'NC · 11월 26일 이벤트 변경')+' ↗</a>')
+    na=('<p class="ag-small">'+v.t('Current NA reward fact: the December 2 patch doubles Ludra Kina without an absolute amount. November 18 entry, difficulty, gear-rate and recipe facts retain their original dates and scope; the Ludra Hunt event term was updated November 26.', '현재 북미 보상 사실: 12월 2일 패치는 절대 수량 없이 루드라 키나를 2배로 늘립니다. 11월 18일 입장·난도·장비 확률·도안 사실은 원래 날짜와 범위를 유지하며 루드라 사냥 이벤트 기간은 11월 26일에 갱신됐습니다.')+'</p>'+prep+pending+v.link(NA_DEC2_PATCH_REVIEW,v.t('Read the NA December 2 patch summary', '북미 12월 2일 패치 요약 읽기'))+' · <a href="'+NA_DEC2_PATCH+'" target="_blank" rel="noopener noreferrer">NC · Dec. 2 ↗</a> · '+v.link(LUDRA_PATCH_REVIEW,v.t('Read the NA November 18 patch summary', '북미 11월 18일 패치 요약 읽기'))+' · <a href="'+LUDRA_EVENT_UPDATE+'" target="_blank" rel="noopener noreferrer">'+v.t('NC · November 26 event update', 'NC · 11월 26일 이벤트 변경')+' ↗</a>')
     arcana=v.cards([
         ('book',('Base Unique Arcana','기본 유일 아르카나 제작'),('Global table: 5 Mysterious Crystals + 2,000,000 Kina. Extra selected options add costs.', '글로벌 표의 기본 제작은 Mysterious Crystal 5개 + 키나 2,000,000. 추가 선택 옵션에는 비용이 더 듭니다.')),
         ('spark',('Choose the right card','필요한 카드부터 선택'),('Chalice, Parchment, Compass, Bell and Mirror occupy different slots. Compare the skill/passive bonus before crafting.', '성배·양피지·나침반·종·거울은 슬롯이 다릅니다. 제작 전에 필요한 스킬·패시브 보너스를 비교하세요.')),
@@ -194,9 +198,9 @@ def crafts(v):
         (('Review the full recipe','총 제작 비용 확인'),('Base crafting and optional picks are different budgets. Keep enough Kinah for the next useful upgrade.', '기본 제작과 추가 선택 비용을 구분하고 다음 성장에 쓸 키나도 남깁니다.')),
     ])
     return [(('bracelet',('Bracelet','팔찌')),v.section('craft-bracelet',('A raid reward with a purpose','목표를 정하고 레이드 보상 모으기'),ludra_link+scope+bracelet)),
-            (('na-ludra',('NA · November 18','북미 · 11월 18일')),v.section('craft-na-ludra',('Prepare from confirmed NA information','확인된 북미 정보로 준비하기'),na)),
+            (('na-ludra',('NA · current','북미 · 현재')),v.section('craft-na-ludra',('Prepare from confirmed NA information','확인된 북미 정보로 준비하기'),na)),
             (('arcana',('Arcana','아르카나')),v.section('craft-arcana',('Craft for a skill you use','자주 쓰는 스킬을 위한 제작'),arcana)),
-            (('materials',('Material route','재료 모으기')),v.section('craft-materials',('Keep, collect, then craft','남길 것·모을 것·만들 것'),route+v.link('routines/#routine-transcendence',v.t('Arcana reward route','아르카나 보상 경로'))+v.link('guides/kinah-farming/',v.t('Plan your Kinah','키나 예산 준비'))))],['ludra-na-patch','ludra-na-nov11-patch','ludra-na','ludra-na-event-update','gear','arcana','arcana-guide']
+            (('materials',('Material route','재료 모으기')),v.section('craft-materials',('Keep, collect, then craft','남길 것·모을 것·만들 것'),route+v.link('routines/#routine-transcendence',v.t('Arcana reward route','아르카나 보상 경로'))+v.link('guides/kinah-farming/',v.t('Plan your Kinah','키나 예산 준비'))))],['na-dec2-patch','ludra-na-patch','ludra-na-nov11-patch','ludra-na','ludra-na-event-update','gear','arcana','arcana-guide']
 
 
 def pendant(v):

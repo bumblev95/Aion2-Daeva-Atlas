@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-01T20:29:38Z",
+  "reviewedAt": "2026-12-02T08:30:37Z",
   "region": "Global",
   "scope": "Global base-1 tooltips plus source-bound NA and KR official overrides; not a final build snapshot",
   "source": "https://metabot.gg/en/aion-2/skills",
@@ -744,11 +744,11 @@
     {
       "region": "KR",
       "effectiveAt": "2026-12-02",
-      "reviewedAt": "2026-12-01T20:29:38Z",
+      "reviewedAt": "2026-12-02T08:30:37Z",
       "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b0f20382f6f863e479f6cef",
-      "sourceUpdatedAt": "2026-12-01T20:07:12.724Z",
-      "sourceHash": "fef1cc654de5bc8a304b235a042cf8f403bb7a778a6c8543e9d405f04745199c",
-      "calculationState": "KR December 2 exact inputs recorded separately; not applied to the incompatible Global base, NA PvE, historical observations, rankings or final tiers",
+      "sourceUpdatedAt": "2026-12-02T00:49:13.529Z",
+      "sourceHash": "99cc94e3995147ae71020b40fa42c2d08da656df9cd480a8461d26ba6e6d101e",
+      "calculationState": "KR December 2 exact class inputs rebound to the revised source after the class section was re-read; Nightmare 50% positional conversion is a mode rule and is not applied to the incompatible Global base, NA PvE, historical observations, rankings or final tiers",
       "skills": {
         "ruinous-blow": {
           "specialization3BeforeChargeSeconds": [
@@ -925,5 +925,5 @@
       }
     }
   ],
-  "lastOfficialOverrideReviewedAt": "2026-12-01T20:29:38Z"
+  "lastOfficialOverrideReviewedAt": "2026-12-02T08:30:37Z"
 }
