@@ -5,7 +5,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTICLE = "6b0f20382f6f863e479f6cef"
-HASH = "fef1cc654de5bc8a304b235a042cf8f403bb7a778a6c8543e9d405f04745199c"
+HASH = "99cc94e3995147ae71020b40fa42c2d08da656df9cd480a8461d26ba6e6d101e"
+NA_ARTICLE = "6b0fd000aeebab965ff06ba5"
+NA_HASH = "5fe859d3dbd3bd00f76ee1b26965e642d75d3750961b84ae2bbae8f47cb540d7"
 
 
 class December2UpdateTests(unittest.TestCase):
@@ -69,6 +71,54 @@ class December2UpdateTests(unittest.TestCase):
         )
         self.assertIn("not applied", override["calculationState"])
 
+    def test_revised_source_records_nightmare_as_a_kr_mode_rule(self):
+        change = next(
+            row
+            for row in self.reviews[ARTICLE]["changes"]
+            if row["subject"]["en"] == "Nightmare positional amplification"
+        )
+        self.assertEqual(change["type"], "system")
+        self.assertIn("50%", change["after"]["en"])
+        self.assertIn("not applied", next(
+            row for row in self.snapshot["officialOverrides"] if row["sourceHash"] == HASH
+        )["calculationState"])
+
+    def test_na_patch_is_reviewed_without_class_or_edps_inputs(self):
+        item = next(
+            item
+            for source in self.feed["sources"]
+            for item in source["items"]
+            if item["id"] == NA_ARTICLE
+        )
+        review = self.reviews[NA_ARTICLE]
+        self.assertEqual(item["contentHash"], NA_HASH)
+        self.assertEqual(item["reviewState"], "reviewed")
+        self.assertEqual(review["contentHash"], NA_HASH)
+        self.assertEqual(review["detail"]["coverage"], "highlights")
+        self.assertEqual({row["classId"] for row in review["changes"]}, {"all"})
+        self.assertNotIn(
+            NA_HASH,
+            {row["sourceHash"] for row in self.snapshot["officialOverrides"]},
+        )
+        self.assertIn("No class skill", review["summary"]["en"])
+
+    def test_na_exact_values_and_missing_absolute_ludra_reward_are_preserved(self):
+        changes = {
+            row["subject"]["en"]: row for row in self.reviews[NA_ARTICLE]["changes"]
+        }
+        self.assertEqual(
+            changes["Event Bargott Frenzy timer"]["before"]["en"], "8 minutes"
+        )
+        self.assertEqual(
+            changes["Event Bargott Frenzy timer"]["after"]["en"], "10 minutes"
+        )
+        self.assertEqual(
+            changes["Temporary Expedition/Transcendence cube limits"]["after"]["en"],
+            "No Membership 2; Membership 3",
+        )
+        self.assertNotIn("before", changes["Ludra Kina reward"])
+        self.assertEqual(changes["Ludra Kina reward"]["after"]["en"], "Kina reward ×2")
+
     def test_qualitative_fixes_do_not_invent_damage_values(self):
         fixes = [row for row in self.reviews[ARTICLE]["changes"] if row["type"] == "fix"]
         self.assertGreaterEqual(len(fixes), 3)
@@ -87,6 +137,14 @@ class December2UpdateTests(unittest.TestCase):
         self.assertEqual(row["status"], "needs-evidence")
         self.assertEqual(row["sources"][0]["contentHash"], HASH)
         self.assertIn("최종 티어", row["finding"]["ko"])
+        na = next(
+            item
+            for item in self.audit["items"]
+            if item["id"] == "na-20261202-winter-ludra-abyss"
+        )
+        self.assertEqual(na["status"], "needs-evidence")
+        self.assertEqual(na["sources"][0]["contentHash"], NA_HASH)
+        self.assertIn("직접 검증", na["finding"]["ko"])
 
 
 if __name__ == "__main__":

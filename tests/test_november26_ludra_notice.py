@@ -40,7 +40,7 @@ class November26LudraNoticeRegressionTest(unittest.TestCase):
             self.assertIn('RMT', ko)
             self.assertNotIn('November 24 before maintenance', en)
             self.assertNotIn('11월 24일 점검 전', ko)
-        self.assertEqual(ludra.REVIEWED, '2026-11-26')
+        self.assertEqual(ludra.REVIEWED, '2026-12-02')
 
     def test_audit_separates_official_facts_and_direct_verification(self):
         audit = next(row for row in load('data/coverage-audit.json')['items']

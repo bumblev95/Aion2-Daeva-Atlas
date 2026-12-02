@@ -1,7 +1,7 @@
 """NA launch preparation, not a reconstruction of the KR/early-access fight."""
 from html import escape
 
-REVIEWED = '2026-11-26'
+REVIEWED = '2026-12-02'
 ENTRY_LEVELS = {'easy': 2800, 'normal': 2800, 'hard': 3000}
 TIME_LIMIT_MINUTES = 120
 VOUCHERS = {'normal_to_bracelet': 6, 'hard_to_bracelet': 3, 'normal_to_hard': 2}
@@ -70,6 +70,9 @@ def render(v):
     rewards += note(v, ('November 11 · Reward Group 5', '11월 11일 · 보상군 5'), (
         'The official drop rate for Reward Group 5 rises from 30% to 100%, and Wrathful Mind, Wrathful Will and Wrathful Ego (Bound) are added. The patch does not publish the quantity per clear or say that every item in the group drops together.',
         '보상군 5의 공식 드롭률은 30%에서 100%로 오르고 격노의 마음·의지·자아(귀속)가 추가됩니다. 공지는 회당 수량이나 보상군의 모든 아이템이 함께 지급되는지 공개하지 않았습니다.'))
+    rewards += note(v, ('December 2 · Kina reward doubled', '12월 2일 · 키나 보상 2배'), (
+        'The current NA patch doubles the amount of Kina rewarded in Abyssal Forge: Ludra. It does not publish the old or new absolute amount, difficulty scope, reward row or binding, so verify the displayed reward before calculating a per-clear budget.',
+        '현재 북미 패치는 심연의 재련: 루드라의 키나 보상을 2배로 늘립니다. 기존·변경 후 절대 수량, 난도 범위, 보상 행, 귀속 여부는 공개하지 않았으므로 회당 예산을 계산하기 전에 표시 보상을 확인하세요.'))
     rewards += '<p>'+v.t('Updated event goal: the November 26 notice extends Normal/Hard clear eligibility for the Ludra’s Nemesis title through December 15 before maintenance (PST). Teams linked to RMT were removed from Ludra Hunt rankings, so ranked-title places are open again; final rankings are published after the event and RMT review. Hall of Fame review is separate: remaining teams are final victors after RMT-linked teams were removed. Do not choose Hard solely for the universal clear title.', '갱신된 기간 한정 목표: 11월 26일 공지는 일반·어려움 클리어의 Ludra’s Nemesis 칭호 기간을 PST 기준 12월 15일 점검 전까지 연장합니다. RMT 연관 팀을 루드라 사냥 순위에서 제외해 순위 칭호 자리가 다시 열렸고 최종 순위는 이벤트 종료와 RMT 검토 뒤 발표됩니다. 명예의 전당은 별도이며 RMT 연관 팀 제외 뒤 남은 팀이 최종 우승 팀입니다. 공통 클리어 칭호만을 위해 어려움을 고를 필요는 없습니다.')+'</p>'
 
     materials = table(v, [('Input (Bound)', '재료 (귀속)'), ('Result (Bound)', '결과 (귀속)')], [
@@ -99,4 +102,4 @@ def render(v):
         ('rewards', ('Choose rewards', '보상 선택'), ('Turn a clear into your next upgrade', '클리어 보상을 다음 성장으로'), rewards),
         ('materials', ('Vouchers & crafts', '교환권·제작'), ('Keep the right materials', '필요한 재료를 남기고 변환하기'), materials),
     ]
-    return [((key, label), v.section('ludra-'+key, title, body)) for key, label, title, body in sections], ['ludra-na-patch', 'ludra-na-nov11-patch', 'ludra-na-previous-patch', 'ludra-na-current', 'ludra-na-event-update']
+    return [((key, label), v.section('ludra-'+key, title, body)) for key, label, title, body in sections], ['na-dec2-patch', 'ludra-na-patch', 'ludra-na-nov11-patch', 'ludra-na-previous-patch', 'ludra-na-current', 'ludra-na-event-update']

@@ -47,7 +47,7 @@
   },
   "provenance": {
     "assets/dps-engine.js": "7da17bd25fed9476a1f5c54f6c8d00aed79daf5f7ed299b403630b03c7e4f8e3",
-    "docs/data/dps.json": "a9d00b6318fa2e639835fbf9d4b247bfb8da81a6f973a25411d3a1d009c3886f",
+    "docs/data/dps.json": "5be5430ba65729d6a7b46083e3b510810d95f0865962d8d29b0a54b6226516fa",
     "data/skills.json": "3cb5987b5ed9504d0b4ce8962b2dab1ffe793af133df6ab4a00ca49ea83fcb09",
     "research/gameplay-evidence.json": "19a567e701a5599ea230255bbb761a4ae0e18f293013eff7bc144bd6eb841f94",
     "research/rotation-learning/claims.json": "4ae553693b2518e9c9f7dda0bbbee171efeb9db052377d7380010d7a7e2129a5",
@@ -57,7 +57,7 @@
     "dpsmath.py": "a49d82aa69e6bedad8f75acc0bc9be0ad95a03547f36bf1d6fc82d3ee5b7c566",
     "dpsrules.py": "f52bb3b4cb5871ad89ad210059eacc19ddb838d1bd58cddc64126802794c53e2",
     "data/dps-resources.json": "f65e7689e2976de5548737dea5700a7d591d38ab6ba880eb60223c7a51c16a41",
-    "data/skill-snapshot.json": "24ab33e3f0589db02dd43514aeb4123e41a2366545ebfb8ce121b6b2c4305b12"
+    "data/skill-snapshot.json": "919583d1d99bd618f03a5b63c8aaab99a8e951c7959e99afb38268e8ff6cba15"
   },
   "settings": {
     "generations": 10,

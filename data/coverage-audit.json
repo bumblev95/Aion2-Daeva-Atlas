@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-01T20:29:38Z",
+  "reviewedAt": "2026-12-02T08:30:37Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -630,21 +630,42 @@
     {
       "id": "kr-20261202-classes-ludra-pvp",
       "region": "KR",
-      "reviewedAt": "2026-12-01T20:29:38Z",
+      "reviewedAt": "2026-12-02T08:30:37Z",
       "title": {
-        "en": "December 2 KR · all classes, PvP healing and Ludra Challenge",
-        "ko": "12월 2일 한국 · 전 직업·PvP 회복·루드라 챌린지"
+        "en": "December 2 KR revision · all classes, Nightmare and Ludra Challenge",
+        "ko": "12월 2일 한국 정정 · 전 직업·악몽·루드라 챌린지"
       },
       "finding": {
-        "en": "P1 combat/system. Official facts: after the December 2 KR maintenance, Arena/Abyss received-healing reduction changes 50→30% and life absorption receives a 15% reduction; all nine KR classes receive explicit damage, duration, cooldown, specialization, resource, healing or condition changes; Ludra Challenge opens at level 55 / 1.2M combat power with one personal revive and one weekly clear plus a phase-2 positional conversion. Guide-impact interpretation: publish the hash-bound highlights and KR-only numeric inputs now; preserve Global data/skills.json, NA PvE, historical DPS and rankings. Exact public targets are /updates/kr-6b0f20382f6f863e479f6cef/, class and named skill pages, /dungeons/, /guides/dungeon-rewards/, /routines/ and /endgame/ plus Korean counterparts. Source targets are data/patch-reviews.json, data/skill-snapshot.json, progression.py, fieldnotes.py, encounters.py and routines.py. Direct verification pending: every changed tooltip/level/specialization, coefficients, cooldowns, conditions, animation/cancel timing and reproducible rotations; Ludra difficulty/region, unlock, phase trigger, positional stat display, attacks/counters, weekly reset and rewards; Triton/Deltras block behavior, Ulmar buff duration and the weekly-mission counter. No KR rule is applied to the US/Canada feed, no qualitative fix receives an invented damage percentage and no final tier is supported.",
-        "ko": "P1 전투·시스템입니다. 공식 확인: 12월 2일 한국 점검 후 투기장·어비스 받는 치유량 감소가 50→30%로 완화되고 생명력 흡수량 15% 감소가 추가됩니다. 한국 9직업 모두 피해·지속·쿨다운·특화·자원·회복·조건 변경을 받으며, 루드라 챌린지는 55레벨·전투력 1.2M·개인 부활 1회·주 1회와 2페이즈 방향 보정으로 열립니다. 공략 영향 해석: 지금은 해시 연결 highlights와 한국 전용 수치 입력을 공개하고 글로벌 data/skills.json·북미 PvE·과거 DPS·순위는 보존합니다. 정확한 공개 대상은 /updates/kr-6b0f20382f6f863e479f6cef/·직업/해당 스킬 페이지·/dungeons/·/guides/dungeon-rewards/·/routines/·/endgame/ 및 한국어 대응 페이지입니다. 소스는 data/patch-reviews.json·data/skill-snapshot.json·progression.py·fieldnotes.py·encounters.py·routines.py입니다. 직접 검증 대기: 변경 툴팁/레벨/특화·계수·쿨다운·조건·동작/취소·재현 로테이션, 루드라 난도/지역·해금·페이즈 발동·방향 능력치 표시·공격/대응·주간 초기화·보상, 트리톤/델트라스 방어 판정·울마르 버프 지속·주간 미션 카운트입니다. 한국 규칙을 미국/캐나다 피드에 적용하지 않고 정성적 오류 수정에 임의 피해율을 넣지 않으며 최종 티어 근거도 없습니다."
+        "en": "P1 combat/system. Official revision: after adding Nightmare, NC corrected Dominating Daeva at 09:48 KST to increase Front Damage Amplification by 50% of owned Rear Damage Amplification. The previously reviewed class, Arena/Abyss and Ludra Challenge facts remain in the latest body; exact KR class inputs are rebound to hash 99cc94e3… while the Nightmare value remains a mode rule. Guide-impact interpretation: /routines/#routine-nightmare and the Korean counterpart may need a positional-stat note after client validation. Existing exact targets remain /updates/kr-6b0f20382f6f863e479f6cef/, class/skill routes, /dungeons/, /guides/dungeon-rewards/ and /endgame/; source targets are data/patch-reviews.json, data/skill-snapshot.json, routines.py, progression.py, fieldnotes.py and encounters.py. Direct verification: Nightmare mode/difficulty, status application, stat display, rounding/removal and front/rear hit results; all prior class, Ludra and encounter checks remain open. Nothing is applied to NA PvE, historical DPS/rankings or final tiers.",
+        "ko": "P1 전투·시스템입니다. 공식 정정: NC는 악몽 항목을 추가한 뒤 09:48 KST에 군림하는 데바를 ‘보유 후방 피해 증폭의 50%만큼 전방 피해 증폭 증가’로 고쳤습니다. 기존에 검토한 직업·투기장/어비스·루드라 챌린지 사실은 최신 본문에도 유지되며, 정확한 한국 직업 입력은 해시 99cc94e3…에 다시 묶고 악몽 수치는 콘텐츠 규칙으로 남깁니다. 공략 영향 해석: 클라이언트 확인 뒤 /routines/#routine-nightmare와 한국어 대응 페이지에 방향 능력치 설명이 필요할 수 있습니다. 기존 정확한 대상 /updates/kr-6b0f20382f6f863e479f6cef/·직업/스킬·/dungeons/·/guides/dungeon-rewards/·/endgame/과 소스 data/patch-reviews.json·data/skill-snapshot.json·routines.py·progression.py·fieldnotes.py·encounters.py를 유지합니다. 직접 검증: 악몽 난도·상태 부여·능력치 표시·반올림/해제·전후방 타격 결과와 기존 직업·루드라·전투 항목 전체입니다. 북미 PvE·과거 DPS/순위·최종 티어에는 적용하지 않습니다."
       },
       "status": "needs-evidence",
       "sources": [
         {
-          "title": "NC · 12/2(수) 업데이트 노트",
+          "title": "NC · 12/2(수) 업데이트 노트 · revised 09:48 KST",
           "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b0f20382f6f863e479f6cef",
-          "contentHash": "fef1cc654de5bc8a304b235a042cf8f403bb7a778a6c8543e9d405f04745199c"
+          "contentHash": "99cc94e3995147ae71020b40fa42c2d08da656df9cd480a8461d26ba6e6d101e"
+        }
+      ]
+    },
+    {
+      "id": "na-20261202-winter-ludra-abyss",
+      "region": "NA",
+      "reviewedAt": "2026-12-02T08:30:37Z",
+      "title": {
+        "en": "December 2 NA · winter routines, Ludra and progression fixes",
+        "ko": "12월 2일 북미 · 겨울 일과·루드라·진행 수정"
+      },
+      "finding": {
+        "en": "P1 map/combat/growth. Official facts: after December 2 NA maintenance, Hidden Cubes spawn at shorter intervals and Large Hidden Cubes require five keys; eligible Expedition/Transcendence reward-cube limits temporarily change 1→2 without Membership and 2→3 with Membership, with named Exploration and Sanctuary exclusions; Ludra Kina doubles without an absolute amount; event Bargott Frenzy changes 8→10 minutes; Mysterious Track, Abyss defeated-faction corridor entry and Lower Abyss corridor icons are fixed, while corridor-to-Festival travel is removed. Exact public targets are /updates/na-6b0fd000aeebab965ff06ba5/, /maps/, /routines/, /guides/na-ludra/, /guides/shugo-festival/, /guides/abyss-outland/, /dungeons/ and /start/ plus Korean counterparts. Source targets are data/patch-reviews.json, data/maps.json, worldmap.py, routines.py, ludra.py, advancedguides.py, outland.py, progression.py and onboarding.py. Direct checks: Hidden Cube coordinates/altitude/spawn/count/keys/rewards; merchant location/level/reset; cube eligibility/scope/Odyle/reset/expiry; Ludra difficulty/reward row/binding/amount; Bargott region/difficulty/timer trigger/patterns; Shugo jump/checkpoint/finish credit; siege result/corridor spawn/destination/requirements/map icon/AP accounting. No class/eDPS, KR, historical ranking or final tier change.",
+        "ko": "P1 지도·전투·성장입니다. 공식 확인: 12월 2일 북미 점검 후 히든 큐브 출현 간격이 짧아지고 대형 히든 큐브는 열쇠 5개를 쓰며, 대상 원정·초월 보상 큐브 한도는 멤버십 미이용 1→2회·이용 2→3회로 임시 증가하고 지정 탐험·성역 큐브는 제외됩니다. 루드라 키나는 절대 수량 미공개 상태로 2배, 이벤트 바르고트 광폭화는 8→10분이 됩니다. 미스터리 트랙·패배 세력 어비스 회랑 입장·하층 어비스 회랑 아이콘을 수정하고 회랑→페스타 이동은 제거합니다. 정확한 공개 대상은 /updates/na-6b0fd000aeebab965ff06ba5/·/maps/·/routines/·/guides/na-ludra/·/guides/shugo-festival/·/guides/abyss-outland/·/dungeons/·/start/와 한국어 대응 페이지입니다. 소스는 data/patch-reviews.json·data/maps.json·worldmap.py·routines.py·ludra.py·advancedguides.py·outland.py·progression.py·onboarding.py입니다. 직접 검증: 히든 큐브 좌표/고도/출현/수/열쇠/보상, 상인 위치/레벨/초기화, 큐브 대상/범위/오딜/초기화/종료, 루드라 난도/보상 행/귀속/수량, 바르고트 지역/난도/타이머 발동/패턴, 슈고 점프/체크포인트/완주, 공성 결과/회랑 출현/도착/조건/지도 아이콘/AP 집계입니다. 직업/eDPS·한국·과거 순위·최종 티어는 바꾸지 않습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · Patch Notes | Dec. 2",
+          "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0fd000aeebab965ff06ba5",
+          "contentHash": "5fe859d3dbd3bd00f76ee1b26965e642d75d3750961b84ae2bbae8f47cb540d7"
         }
       ]
     }
