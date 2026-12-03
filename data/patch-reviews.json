@@ -12097,8 +12097,8 @@
     "followups": []
   },
   "6b0fd000aeebab965ff06ba5": {
-    "contentHash": "5fe859d3dbd3bd00f76ee1b26965e642d75d3750961b84ae2bbae8f47cb540d7",
-    "reviewedAt": "2026-12-02T08:30:37Z",
+    "contentHash": "e5abd4eed416ff572243522fc18c6763f13106138a40a956de784fdd7e1efaa8",
+    "reviewedAt": "2026-12-03T08:42:43Z",
     "classScopeReviewed": true,
     "sourceUrl": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0fd000aeebab965ff06ba5",
     "title": {
@@ -12106,8 +12106,8 @@
       "ko": "12월 2일 북미 패치"
     },
     "summary": {
-      "en": "NA starts a winter event with faster Hidden Cube spawns and temporary Expedition/Transcendence cube-claim boosts, doubles Ludra Kina, extends event Bargott Frenzy from 8 to 10 minutes, and fixes Shugo Festival and Abyss progression issues. No class skill, coefficient, eDPS, historical ranking or final tier is changed.",
-      "ko": "북미는 히든 큐브 출현 간격 단축과 원정·초월 큐브 수령 횟수 임시 증가 이벤트를 시작하고, 루드라 키나를 2배로 늘리며 이벤트 바르고트 광폭화 시간을 8분에서 10분으로 연장하고 슈고 페스타·어비스 진행 문제를 수정합니다. 직업 스킬·계수·eDPS·과거 순위·최종 티어는 바꾸지 않습니다."
+      "en": "NA starts a winter event with faster Hidden Cube spawns and temporary Expedition/Transcendence cube-claim boosts, doubles Ludra Kina, extends event Bargott Frenzy from 8 to 10 minutes, and fixes Shugo Festival and Abyss progression issues. The revised source also defines targeted restoration of 20,000 Abyss Points for eligible characters blocked from the defeated-faction corridor. No class skill, coefficient, eDPS, historical ranking or final tier is changed.",
+      "ko": "북미는 히든 큐브 출현 간격 단축과 원정·초월 큐브 수령 횟수 임시 증가 이벤트를 시작하고, 루드라 키나를 2배로 늘리며 이벤트 바르고트 광폭화 시간을 8분에서 10분으로 연장하고 슈고 페스타·어비스 진행 문제를 수정합니다. 정정 원문은 패배 세력 회랑에 들어가지 못한 대상 캐릭터의 20,000 어비스 포인트 복구 조건도 명시했습니다. 직업 스킬·계수·eDPS·과거 순위·최종 티어는 바꾸지 않습니다."
     },
     "changes": [
       {
@@ -12229,6 +12229,26 @@
           "en": "P1 interpretation: old travel guidance and map screenshots can be stale. Verify siege result, corridor spawn/destination, entry requirements, map layer/icon position, AP accounting and the removed Festival route.",
           "ko": "P1 해석: 기존 이동 공략·지도 캡처가 오래된 정보일 수 있습니다. 공성 결과·회랑 출현/도착·입장 조건·지도 레이어/아이콘 위치·AP 집계·삭제된 페스타 이동을 확인해야 합니다."
         }
+      },
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Abyss corridor targeted restoration",
+          "ko": "어비스 패배 회랑 대상 복구"
+        },
+        "description": {
+          "en": "The revised source grants 20,000 Abyss Points by mail to characters on affected servers that lost Thursday, November 26 Artifact Domination 3–0, logged in after that battle and before the next Saturday battle, were Level 45 or higher with Item Level 1,000 or higher, and have no record of entering the defeated-faction corridor.",
+          "ko": "정정 원문은 11월 26일 목요일 아티팩트 쟁탈전에서 0:3으로 패배한 영향 서버의 캐릭터 가운데, 해당 전투 종료 후 다음 토요일 전투 전까지 접속했고 45레벨·아이템 레벨 1,000 이상이며 패배 세력 회랑 입장 기록이 없는 경우 우편으로 20,000 어비스 포인트를 지급한다고 명시합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: this is targeted restoration for a past access failure, not a recurring reward or a new corridor payout. Verify the affected server/region mapping, KST battle window, character eligibility, entry record and mail delivery before treating an account as eligible.",
+          "ko": "P1 해석: 과거 입장 장애에 대한 대상 복구이며 반복 보상이나 새 회랑 보상 규칙이 아닙니다. 대상 계정으로 판단하기 전 영향 서버·지역, KST 전투 구간, 캐릭터 자격, 입장 기록과 우편 지급을 확인해야 합니다."
+        },
+        "after": {
+          "en": "20,000 Abyss Points by mail for each eligible character",
+          "ko": "대상 캐릭터별 우편 20,000 어비스 포인트"
+        }
       }
     ],
     "detail": {
@@ -12242,8 +12262,8 @@
           "sourceSection": "Patch Notes | Dec. 2 · scope",
           "notes": [
             {
-              "en": "Published December 2 at 08:00:00 UTC for the North American service and effective after the December 2 scheduled maintenance. United States and Canada share this NA feed. The editorial review time above is separate from collection and publication timestamps.",
-              "ko": "북미 서비스 기준 12월 2일 08:00:00 UTC 게시, 12월 2일 정기점검 후 적용입니다. 미국·캐나다는 이 북미 피드를 함께 사용합니다. 위 편집 검토 시각은 수집·게시 시각과 별도입니다."
+              "en": "Published December 2 at 08:00:00 UTC for the North American service, revised December 2 at 23:20:12 UTC, and effective after the December 2 scheduled maintenance. The revision adds targeted Abyss corridor restoration conditions; the editorial review time above is separate from collection and publication timestamps. United States and Canada share this NA feed.",
+              "ko": "북미 서비스 기준 12월 2일 08:00:00 UTC 게시, 23:20:12 UTC 수정이며 12월 2일 정기점검 후 적용입니다. 정정 원문은 어비스 회랑 대상 복구 조건을 추가했습니다. 위 편집 검토 시각은 수집·게시 시각과 별도이며 미국·캐나다는 이 북미 피드를 함께 사용합니다."
             },
             {
               "en": "NA only. No KR class, Nightmare or Ludra Challenge rule is copied here; no class skill, coefficient, eDPS input, historical observation, ranking or final tier changes.",
@@ -12284,6 +12304,10 @@
             {
               "en": "P1 public targets are /guides/na-ludra/, /guides/shugo-festival/, /guides/abyss-outland/, /dungeons/ and /maps/ plus Korean counterparts; source targets include ludra.py, advancedguides.py, outland.py, progression.py and worldmap.py. Verify exact rewards, boss timer conditions, Shugo checkpoint behavior, siege result, corridor route/icon and AP accounting in the NA client.",
               "ko": "P1 공개 대상은 /guides/na-ludra/·/guides/shugo-festival/·/guides/abyss-outland/·/dungeons/·/maps/와 한국어 대응 페이지이며 소스는 ludra.py·advancedguides.py·outland.py·progression.py·worldmap.py 등입니다. 정확한 보상·보스 타이머 조건·슈고 체크포인트·공성 결과·회랑 이동/아이콘·AP 집계를 북미 클라이언트에서 확인해야 합니다."
+            },
+            {
+              "en": "Source revision: eligible characters on affected 3–0 defeated servers receive 20,000 Abyss Points by mail when the published login, level, item-level and no-corridor-entry conditions are all met. This is a targeted restoration record, not a recurring activity reward. Verify server/region mapping, the KST event window, eligibility and delivery.",
+              "ko": "원문 정정: 0:3 패배 영향 서버의 대상 캐릭터는 공지된 접속 기간·레벨·아이템 레벨·회랑 미입장 조건을 모두 충족하면 우편으로 20,000 어비스 포인트를 받습니다. 반복 활동 보상이 아닌 대상 복구 기록입니다. 서버/지역 대응·KST 전투 구간·자격·지급을 확인해야 합니다."
             }
           ],
           "tables": []
