@@ -923,6 +923,77 @@
           "reason": "These chain children have no independent compatible IDs in the current Global base snapshot."
         }
       }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-12-09",
+      "reviewedAt": "2026-12-08T20:52:45Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b181c7e2882fec9dc91af86",
+      "sourceUpdatedAt": "2026-12-08T19:30:49.496Z",
+      "sourceHash": "35385d6ed40be49de428e559e494b9c8c9a9f0fceb83abdb0195933d12c0fa0c",
+      "calculationState": "KR December 9 inputs recorded separately; not applied to the incompatible Global base, NA PvE, historical observations or rankings",
+      "skills": {
+        "rage-burst": {
+          "beforeWoundedDurationSeconds": 10,
+          "woundedDurationSeconds": 20,
+          "specialization4Before": {
+            "selfPveDamageBoostPercent": 10,
+            "selfPvpDamageBoostPercent": 5
+          },
+          "specialization4After": {
+            "targetPveDamageToleranceReductionPercent": 10,
+            "targetPvpDamageToleranceReductionPercent": 5,
+            "doesNotStackWith": "Taunt Shrink"
+          }
+        },
+        "ambush-kick": {
+          "specializations": {
+            "2": {
+              "beforeShieldMaxHpPercent": 10,
+              "stealthSeconds": 1
+            },
+            "5": {
+              "beforeShieldMaxHpPercent": 20,
+              "stealthSeconds": 2
+            }
+          }
+        },
+        "supporting-fire": {
+          "shieldMaxHpPercent": 30,
+          "shieldDurationSeconds": 30
+        },
+        "marking-shot": {
+          "activatesSkill": "burst-arrow",
+          "activationTiming": "immediate on use"
+        },
+        "hellfire": {
+          "fireEnergyRemovedAfterUses": 1
+        },
+        "frost-burst": {
+          "pvpDamageChangePercent": 15
+        }
+      },
+      "unmatchedSkillInputs": {
+        "brawler-december-9": {
+          "officialNamesKo": [
+            "연환권",
+            "회전각",
+            "파쇄",
+            "지면 강타",
+            "거대한 분노"
+          ],
+          "pveDamageChangePercent": {
+            "연환권": 10,
+            "회전각": 10,
+            "파쇄": 10
+          },
+          "groundSlamBeforeLifeAbsorptionPercent": 5,
+          "groundSlamLifeAbsorptionPercent": 7,
+          "hugeRageBeforeOutOfCombatRecoveryIntervalSeconds": 2,
+          "hugeRageOutOfCombatRecoveryIntervalSeconds": 3,
+          "reason": "Brawler is KR-only in the current catalog, so official inputs are preserved without guessed Global IDs."
+        }
+      }
     }
   ],
   "lastOfficialOverrideReviewedAt": "2026-12-02T08:30:37Z"
