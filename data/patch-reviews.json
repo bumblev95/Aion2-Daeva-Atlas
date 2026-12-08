@@ -12329,5 +12329,311 @@
       ]
     },
     "followups": []
+  },
+  "6b181c7e2882fec9dc91af86": {
+    "contentHash": "35385d6ed40be49de428e559e494b9c8c9a9f0fceb83abdb0195933d12c0fa0c",
+    "reviewedAt": "2026-12-08T20:52:45Z",
+    "classScopeReviewed": true,
+    "sourceUrl": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b181c7e2882fec9dc91af86",
+    "title": {
+      "en": "December 9 · Korea",
+      "ko": "12월 9일 한국 패치"
+    },
+    "summary": {
+      "en": "KR lowers several Muspel raid failure penalties, adds solo Noiran, removes Odyle Energy costs from all Sanctuaries, resets Abyss state for server rematching, and adjusts Gladiator, Brawler, Ranger and Sorcerer. Exact KR inputs stay region-bound; NA PvE, historical combat records and final class tiers remain unchanged.",
+      "ko": "한국은 무스펠 포스 전멸 위험을 낮추고 노이란 1인 모드를 추가하며 모든 성역의 오드 에너지 소모를 없애고 서버 리매칭에 맞춰 어비스 상태를 초기화합니다. 검성·권성·궁성·마도성도 조정되며 정확한 한국 입력은 지역에 묶고 북미 PvE·과거 전투 기록·최종 직업 티어는 유지합니다."
+    },
+    "changes": [
+      {
+        "classId": "all",
+        "type": "adjustment",
+        "subject": {
+          "en": "Muspel raid mechanics",
+          "ko": "무스펠 포스 패턴"
+        },
+        "description": {
+          "en": "Muspel Normal/Hard lowers several party-wide failure penalties. Iscariel shield-hit requirements become 2 on Normal and 3 on Hard; Kaldriks mark-death, repeated-heat, flame and summoned-energy explosion damage are reduced.",
+          "ko": "무스펠 보통/어려움의 포스 전체 실패 부담을 낮춥니다. 이스카리엘 보호막 요구 타격은 보통 2회·어려움 3회가 되고, 칼드릭스의 낙인 대상 사망·연속 열기·불길·소환 정기 폭발 피해가 감소합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: individual mistakes should be less likely to wipe the force, but the notice publishes no damage coefficients. Verify difficulty, phase trigger, target selection, shield hit counting, each telegraph and controlled damage before rewriting the boss guide.",
+          "ko": "P1 해석: 개인 실수의 포스 전멸 위험은 낮아져야 하지만 피해 계수는 공개되지 않았습니다. 보스 공략 수정 전 난도·페이즈 발동·대상 선정·보호막 타격 집계·각 전조·통제 피해를 확인해야 합니다."
+        },
+        "after": {
+          "en": "Iscariel shield: Normal 2 hits / Hard 3 hits; named Kaldriks AoE damage reduced",
+          "ko": "이스카리엘 보호막 보통 2회·어려움 3회, 지정 칼드릭스 광역 피해 감소"
+        }
+      },
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Sanctuary Odyle Energy",
+          "ko": "성역 오드 에너지"
+        },
+        "description": {
+          "en": "Odyle Energy consumption is removed from every Sanctuary.",
+          "ko": "모든 성역에서 오드 에너지 소모가 제거됩니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: Sanctuary clears should no longer consume this entry resource in KR. Verify entry, reward-cube eligibility, each difficulty, displayed balance and whether any separate reward counter remains.",
+          "ko": "P1 해석: 한국 성역 클리어에서 해당 입장 재화를 더 이상 쓰지 않아야 합니다. 입장·보상 큐브 자격·난도별 표시·보유량·별도 보상 횟수 존재 여부를 확인해야 합니다."
+        },
+        "before": {
+          "en": "Sanctuaries consumed Odyle Energy",
+          "ko": "성역에서 오드 에너지 소모"
+        },
+        "after": {
+          "en": "No Odyle Energy consumption in any Sanctuary",
+          "ko": "모든 성역 오드 에너지 소모 없음"
+        }
+      },
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Noiran solo mode and scoring",
+          "ko": "노이란 1인 모드·점수"
+        },
+        "description": {
+          "en": "Noiran’s Hidden Legacy gains a solo mode with adjusted boss skills/effects/patterns. Substitute Odile Corrosion is removed, stage 1–3 enemy scores become 120/130/140, and Odyle Energy cost rises to 80.",
+          "ko": "노이란의 숨겨진 유산에 1인 모드와 전용 보스 스킬·효과·패턴 보정이 추가됩니다. 대체 오드 잠식 특성은 삭제되고 1~3단계 적 병력 점수는 120/130/140, 오드 에너지 소모는 80이 됩니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: solo progression access improves while the energy budget and score route change. Verify unlock, region/difficulty, party restriction, every boss trigger/counter, score thresholds, reward eligibility, retry and reset.",
+          "ko": "P1 해석: 1인 성장 접근성이 좋아지지만 에너지 예산과 점수 동선이 바뀝니다. 해금·지역/난도·파티 제한·보스 발동/대응·점수 구간·보상 자격·재도전·초기화를 확인해야 합니다."
+        },
+        "after": {
+          "en": "Solo mode; stage scores 120/130/140; Odyle Energy 80",
+          "ko": "1인 모드·단계 점수 120/130/140·오드 에너지 80"
+        }
+      },
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Shugo Festival and Dimensional Invasion AFK removal",
+          "ko": "슈고 페스타·차원 침공 자리 비움 추방"
+        },
+        "description": {
+          "en": "Listed events remove players after 20 seconds without control input and warn at 12 seconds; “Isn’t It This Tile?” uses 13-second removal and 6-second warning. Forced immobility is excluded and removed players receive no reward for that round.",
+          "ko": "대상 이벤트는 20초 동안 조작하지 않으면 추방하고 12초에 경고합니다. ‘이 타일 아닌가요?’는 추방 13초·경고 6초이며 강제 행동 불가 시간은 제외되고 추방 시 해당 회차 보상을 받지 못합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: inactive participation now risks losing the current reward. Verify input devices, exempt immobilization windows, warning timing, reconnect/re-entry and reward credit for each listed event.",
+          "ko": "P1 해석: 비활동 참여는 해당 회차 보상을 잃을 수 있습니다. 대상 이벤트별 입력 기기·제외되는 행동 불가 구간·경고 시점·재접속/재입장·보상 판정을 확인해야 합니다."
+        },
+        "after": {
+          "en": "20s removal / 12s warning; tile event 13s / 6s",
+          "ko": "추방 20초·경고 12초, 타일 이벤트 13초·6초"
+        }
+      },
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Abyss server rematching reset",
+          "ko": "어비스 서버 리매칭 초기화"
+        },
+        "description": {
+          "en": "Server rematching resets Artifact occupation and Abyss Corridors and publishes new West/East groups with Artifact Domination and Nahma times.",
+          "ko": "서버 리매칭에 따라 아티팩트 점령 상태와 어비스 회랑이 초기화되고 서부/동부 그룹 및 아티팩트 점령전·나흐마 일정이 새로 발표됩니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: fixed opponent and corridor guidance can be stale immediately after rematching. Verify the selected server’s opponent, faction, Wednesday/Saturday and Friday/Sunday time, corridor state and later rematches before publishing a fixed table.",
+          "ko": "P1 해석: 리매칭 뒤 고정 상대·회랑 안내가 즉시 오래된 정보가 될 수 있습니다. 고정 표 발행 전 선택 서버의 상대·종족·수/토 및 금/일 시각·회랑 상태·후속 리매칭을 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "gladiator",
+        "type": "adjustment",
+        "subject": {
+          "en": "Rage Burst Wounded and party debuff",
+          "ko": "격노 폭발 타박상·파티 약화"
+        },
+        "description": {
+          "en": "Wounded duration changes 10→20s. Specialty 4 changes from self PvE/PvP Damage Boost +10%/+5% to Wounded reducing the target’s PvE/PvP Damage Tolerance by 10%/5%; it does not stack with Templar Taunt’s Shrink.",
+          "ko": "타박상 지속 시간이 10→20초가 됩니다. 4번 특화는 자신의 PvE/PvP 피해 증폭 +10%/+5%에서 타박상이 대상의 PvE/PvP 피해 내성을 10%/5% 낮추는 효과로 바뀌며 수호성 도발의 위축과 중첩되지 않습니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: the benefit moves from personal amplification to a party-facing target debuff. Verify tooltip, ownership, refresh, Taunt non-stacking, boss eligibility and party attribution before modeling party eDPS.",
+          "ko": "P1 해석: 개인 증폭이 파티가 활용하는 대상 약화로 바뀝니다. 파티 eDPS 모델 전 툴팁·귀속·갱신·도발 비중첩·보스 적용·파티 기여 귀속을 확인해야 합니다."
+        },
+        "before": {
+          "en": "Wounded 10s; self PvE/PvP Damage Boost +10%/+5%",
+          "ko": "타박상 10초·자신 PvE/PvP 피해 증폭 +10%/+5%"
+        },
+        "after": {
+          "en": "Wounded 20s; target PvE/PvP Damage Tolerance −10%/−5%",
+          "ko": "타박상 20초·대상 PvE/PvP 피해 내성 −10%/−5%"
+        }
+      },
+      {
+        "classId": "brawler",
+        "type": "buff",
+        "subject": {
+          "en": "Brawler PvE damage, Ground Slam sustain and Rage recovery",
+          "ko": "권성 PvE 피해·지면 강타·분노 회복"
+        },
+        "description": {
+          "en": "Chain Fist, Roundhouse Kick and Shatter gain 10% PvE damage. Ground Slam life absorption changes 5→7%, and Huge Rage out-of-combat Rage recovery interval changes 2→3s to let Berserk end normally.",
+          "ko": "연환권·회전각·파쇄의 PvE 피해가 10% 오릅니다. 지면 강타 생명력 흡수는 5→7%, 거대한 분노의 비전투 분노 회복 간격은 2→3초가 되어 폭주가 정상 종료되도록 조정됩니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: named KR-only attacks and sustain improve, while the interval change addresses the unresolved Berserk-end issue. Verify each tooltip/hit, blocking conditions, absorption basis, Rage ticks, combat exit and a reproducible rotation; no Global skill ID is guessed.",
+          "ko": "P1 해석: 한국 전용 직업의 지정 공격과 유지력이 좋아지고 간격 변경은 폭주 종료 오류를 다룹니다. 각 툴팁/타격·막기 조건·흡수 기준·분노 틱·전투 종료·재현 로테이션을 확인하며 글로벌 스킬 ID를 추정하지 않습니다."
+        },
+        "before": {
+          "en": "Ground Slam absorption 5%; out-of-combat Rage interval 2s",
+          "ko": "지면 강타 흡수 5%·비전투 분노 간격 2초"
+        },
+        "after": {
+          "en": "Named PvE damage +10%; absorption 7%; Rage interval 3s",
+          "ko": "지정 PvE 피해 +10%·흡수 7%·분노 간격 3초"
+        }
+      },
+      {
+        "classId": "ranger",
+        "type": "adjustment",
+        "subject": {
+          "en": "Ambush Kick, Supporting Fire and Marking Shot",
+          "ko": "기습 차기·지원 사격·표적 화살"
+        },
+        "description": {
+          "en": "Ambush Kick specialties 2/5 replace 10%/20% HP shields with 1s/2s Stealth. Supporting Fire gains a 30%-Max-HP shield for 30s, and Marking Shot immediately activates Burst Arrow.",
+          "ko": "기습 차기 2/5번 특화는 생명력 10%/20% 보호막 대신 1초/2초 은신을 부여합니다. 지원 사격은 30초 동안 최대 생명력 30% 보호막을 얻고 표적 화살은 파열 화살을 즉시 활성화합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: defense shifts between short concealment and a larger long shield, while the Marking→Burst link becomes more reliable. Verify Stealth break rules, shield refresh/stacking, activation conditions, animation and full PvP rotation.",
+          "ko": "P1 해석: 방어가 짧은 은신과 큰 장기 보호막으로 재배치되고 표적→파열 연계가 안정됩니다. 은신 해제 규칙·보호막 갱신/중첩·활성 조건·동작·전체 PvP 로테이션을 확인해야 합니다."
+        },
+        "before": {
+          "en": "Ambush Kick shields 10%/20%; Burst Arrow conditional activation",
+          "ko": "기습 차기 보호막 10%/20%·파열 화살 조건부 활성"
+        },
+        "after": {
+          "en": "Stealth 1s/2s; Supporting Fire shield 30% for 30s; Marking Shot activates Burst Arrow",
+          "ko": "은신 1초/2초·지원 사격 보호막 30%/30초·표적 화살로 파열 화살 활성"
+        }
+      },
+      {
+        "classId": "sorcerer",
+        "type": "adjustment",
+        "subject": {
+          "en": "Hellfire Fire Energy and Frost Burst PvP",
+          "ko": "지옥의 화염 화기·빙결 폭발 PvP"
+        },
+        "description": {
+          "en": "Using Hellfire once during Fire Energy now removes Fire Energy, and Frost Burst PvP damage increases by 15%.",
+          "ko": "화기 중 지옥의 화염을 1회 사용하면 화기 효과가 해제되며 빙결 폭발 PvP 피해가 15% 오릅니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: repeated Hellfire bonus use is constrained while frozen-target PvP burst increases. Verify Fire Energy acquisition/consumption, charge level, bonus-hit order, Frost requirement, tooltip value and a complete PvP rotation.",
+          "ko": "P1 해석: 지옥의 화염 추가 효과 반복은 제한되고 빙결 대상 PvP 순간 피해는 커집니다. 화기 획득/소모·차지 단계·추가 타격 순서·빙결 조건·툴팁·전체 PvP 로테이션을 확인해야 합니다."
+        },
+        "before": {
+          "en": "Fire Energy could remain after Hellfire use; existing Frost Burst PvP damage",
+          "ko": "지옥의 화염 사용 후 화기 유지 가능·기존 빙결 폭발 PvP 피해"
+        },
+        "after": {
+          "en": "One Hellfire consumes Fire Energy; Frost Burst PvP damage +15%",
+          "ko": "지옥의 화염 1회로 화기 해제·빙결 폭발 PvP 피해 +15%"
+        }
+      },
+      {
+        "classId": "all",
+        "type": "fix",
+        "subject": {
+          "en": "Boss progression and control fixes",
+          "ko": "보스 진행·조작 오류 수정"
+        },
+        "description": {
+          "en": "Fixes missing Basilus effects; Ulmar tribute and invulnerability progression failures; intermittent missing Ludra Trial projectiles; Ctrl/Shift interaction-key assignment; a Hidden Cube achievement counter; and other UI, Android, AMD-sky and inventory-display issues.",
+          "ko": "바실루스 이펙트 누락, 울마르 헌납·무적 진행 불가, 루드라의 시련 발사체 누락, Ctrl/Shift 상호작용 키 지정, 대형 히든 큐브 업적 집계와 UI·안드로이드·AMD 하늘·재화 표시 문제 등을 수정합니다."
+        },
+        "impact": {
+          "en": "P0/P1 interpretation: Ulmar’s stuck invulnerability can block completion; the other fixes restore telegraphs, mechanics or controls without an announced damage gain. Reproduce each trigger, recovery path, device/GPU scope and post-fix completion; assign no invented DPS percentage.",
+          "ko": "P0/P1 해석: 울마르 무적 고착은 완료를 막을 수 있고 나머지는 전조·기믹·조작을 복구하지만 피해 증가율은 발표되지 않았습니다. 각 발동·복구·기기/GPU 범위·수정 후 완료를 재현하며 임의 DPS를 넣지 않습니다."
+        }
+      }
+    ],
+    "detail": {
+      "coverage": "highlights",
+      "sections": [
+        {
+          "title": {
+            "en": "Region, publication and effective date",
+            "ko": "지역·발표일·시행일"
+          },
+          "sourceSection": "Update scope",
+          "notes": [
+            {
+              "en": "Published December 8 at 19:30:00 UTC for Korea, source-updated at 19:30:49 UTC, and effective after the December 9 scheduled maintenance. The editorial review time above is separate from publication and collection timestamps.",
+              "ko": "한국 기준 12월 8일 19:30:00 UTC 게시, 19:30:49 UTC 원문 갱신이며 12월 9일 정기점검 후 적용입니다. 위 편집 검토 시각은 게시·수집 시각과 별도입니다."
+            },
+            {
+              "en": "KR only. Nothing is copied to the United States/Canada NA feed, Global PvE inputs, historical observations, rankings or final class tiers. This review is bound to source hash 35385d6e….",
+              "ko": "한국 전용입니다. 미국·캐나다 북미 피드, 글로벌 PvE 입력, 과거 관측·순위·최종 직업 티어에 복사하지 않습니다. 검토는 원문 해시 35385d6e…에 연결됩니다."
+            }
+          ],
+          "tables": []
+        },
+        {
+          "title": {
+            "en": "Classes and research inputs",
+            "ko": "직업 변경·연구 입력"
+          },
+          "sourceSection": "Class Changes",
+          "notes": [
+            {
+              "en": "Official facts: Gladiator changes Rage Burst 10→20s and self amplification into target tolerance reduction; Brawler gains three +10% PvE skills, 5→7% absorption and a 2→3s Rage interval; Ranger changes shield/Stealth, adds a 30%/30s shield and immediate Burst Arrow activation; Sorcerer consumes Fire Energy after one Hellfire and gains +15% Frost Burst PvP damage. Templar and Assassin receive presentation-only FX/audio changes.",
+              "ko": "공식 확인: 검성 격노 폭발은 10→20초와 개인 증폭→대상 내성 감소, 권성은 3개 PvE 스킬 +10%·흡수 5→7%·분노 간격 2→3초, 궁성은 보호막/은신 교체·30%/30초 보호막·파열 화살 즉시 활성, 마도성은 지옥의 화염 1회 후 화기 해제·빙결 폭발 PvP +15%입니다. 수호성·살성은 연출/음향 변경입니다."
+            },
+            {
+              "en": "P1 public targets are /updates/kr-6b181c7e2882fec9dc91af86/, /classes/gladiator/, /classes/ranger/, /classes/sorcerer/, /skills/rage-burst/, /skills/ambush-kick/, /skills/supporting-fire/, /skills/marking-shot/, /skills/burst-arrow/, /skills/hellfire/ and /skills/frost-burst/ plus Korean counterparts. Source targets are data/patch-reviews.json and data/skill-snapshot.json. Brawler has no compatible Global class/skill route, so exact values remain in the region-bound patch and unmatched inputs. Direct checks remain for tooltip, hit, condition, status, animation, stacking and reproducible rotations before eDPS use.",
+              "ko": "P1 공개 대상은 /updates/kr-6b181c7e2882fec9dc91af86/·/classes/gladiator/·/classes/ranger/·/classes/sorcerer/·/skills/rage-burst/·/skills/ambush-kick/·/skills/supporting-fire/·/skills/marking-shot/·/skills/burst-arrow/·/skills/hellfire/·/skills/frost-burst/와 한국어 대응 페이지입니다. 소스는 data/patch-reviews.json·data/skill-snapshot.json입니다. 권성은 호환 글로벌 경로가 없어 지역 패치와 미대응 입력에 보존합니다. eDPS 사용 전 툴팁·타격·조건·상태·동작·중첩·재현 로테이션을 직접 확인해야 합니다."
+            }
+          ],
+          "tables": []
+        },
+        {
+          "title": {
+            "en": "Boss, solo mode and Abyss systems",
+            "ko": "보스·1인 모드·어비스 시스템"
+          },
+          "sourceSection": "Content and Systems",
+          "notes": [
+            {
+              "en": "Official facts: Muspel Normal/Hard lowers the listed failure requirements/damage; all Sanctuaries remove Odyle Energy use; Noiran gains solo mode, 120/130/140 stage scores and 80 Energy cost; listed Festival/Invasion events gain AFK removal; Abyss occupation/corridors reset for published server rematching.",
+              "ko": "공식 확인: 무스펠 보통/어려움은 지정 파훼 요구/피해를 낮추고 모든 성역은 오드 에너지 소모를 제거합니다. 노이란은 1인 모드·단계 점수 120/130/140·에너지 80을 적용하고 대상 페스타/침공은 자리 비움 추방을 도입하며 어비스 점령/회랑은 서버 리매칭에 맞춰 초기화됩니다."
+            },
+            {
+              "en": "P1 targets are /dungeons/, /guides/dungeon-rewards/, /routines/ and /guides/abyss-outland/ plus Korean counterparts; source targets are encounters.py, progression.py, routines.py, outland.py and fieldnotes.py. Direct verification remains for boss difficulty/region/phase/telegraph/counter, solo unlock/party rules/retry/rewards/reset, Energy/cube counters, AFK exemptions and server opponent/schedule/corridor state.",
+              "ko": "P1 대상은 /dungeons/·/guides/dungeon-rewards/·/routines/·/guides/abyss-outland/와 한국어 대응 페이지이며 소스는 encounters.py·progression.py·routines.py·outland.py·fieldnotes.py입니다. 보스 난도/지역/페이즈/전조/대응, 1인 해금/파티 제한/재도전/보상/초기화, 에너지/큐브 횟수, 추방 제외 구간, 서버 상대/일정/회랑 상태는 직접 검증 대기입니다."
+            }
+          ],
+          "tables": []
+        },
+        {
+          "title": {
+            "en": "Fixes and highlights review limits",
+            "ko": "오류 수정·highlights 검토 범위"
+          },
+          "sourceSection": "Other Improvements and Bug Fixes / Review scope",
+          "notes": [
+            {
+              "en": "P0/P1 fixes cover Ulmar progression, missing Basilus/Ludra combat presentation, Ctrl/Shift assignment and other UI/device issues. Public targets after reproduction include /dungeons/, /start/?view=settings#field-tips and Korean counterparts; source targets include encounters.py, progression.py and onboarding.py. No damage percentage is inferred from qualitative fixes.",
+              "ko": "P0/P1 수정은 울마르 진행 불가, 바실루스/루드라 전투 표시 누락, Ctrl/Shift 지정과 UI/기기 문제를 다룹니다. 재현 후 공개 대상은 /dungeons/·/start/?view=settings#field-tips와 한국어 대응 페이지, 소스는 encounters.py·progression.py·onboarding.py 등입니다. 정성적 오류 수정에서 피해율을 추정하지 않습니다."
+            },
+            {
+              "en": "This highlights review covers class changes and guide-impacting systems/fixes. It does not claim complete reorganization of the Daeva Pass, subscription/product/reward tables or live gameplay validation. Exact boss counters, map positions, unlock costs/rewards and rotations remain direct-verification work.",
+              "ko": "직업 변경과 공략 영향 시스템·수정을 다룬 highlights 검토입니다. 데바 패스·구독 상품·보상 표 전체 재정리나 실제 플레이 검증 완료를 주장하지 않습니다. 정확한 보스 대응·지도 위치·해금 비용/보상·로테이션은 직접 검증 대기입니다."
+            }
+          ],
+          "tables": []
+        }
+      ]
+    },
+    "followups": []
   }
 }

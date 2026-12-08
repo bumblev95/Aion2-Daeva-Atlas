@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-03T08:42:43Z",
+  "reviewedAt": "2026-12-08T20:52:45Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -670,6 +670,27 @@
           "title": "NC · Patch Notes | Dec. 2 · revised 23:20 UTC",
           "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0fd000aeebab965ff06ba5",
           "contentHash": "e5abd4eed416ff572243522fc18c6763f13106138a40a956de784fdd7e1efaa8"
+        }
+      ]
+    },
+    {
+      "id": "kr-20261209-classes-muspel-noiran-abyss",
+      "region": "KR",
+      "reviewedAt": "2026-12-08T20:52:45Z",
+      "title": {
+        "en": "December 9 KR · four classes, Muspel, Noiran and Abyss rematching",
+        "ko": "12월 9일 한국 · 4직업·무스펠·노이란·어비스 리매칭"
+      },
+      "finding": {
+        "en": "P1 class/combat/growth and P0/P1 fixes. Official facts after December 9 KR maintenance: Gladiator Rage Burst changes 10→20s and self amplification becomes a non-stacking target-tolerance debuff; Brawler gains three +10% PvE skills, 5→7% Ground Slam absorption and a 2→3s out-of-combat Rage interval; Ranger swaps two Ambush Kick shields for 1s/2s Stealth, adds a 30%/30s Supporting Fire shield and immediate Burst Arrow activation; Sorcerer consumes Fire Energy after one Hellfire and gains +15% Frost Burst PvP damage. Muspel mechanics are eased, all Sanctuary Odyle Energy costs are removed, Noiran gains solo mode with 120/130/140 scoring and cost 80, listed events add AFK removal, and Abyss occupation/corridors reset for server rematching. Exact public targets are /updates/kr-6b181c7e2882fec9dc91af86/, named class/skill pages, /dungeons/, /guides/dungeon-rewards/, /routines/, /guides/abyss-outland/ and /start/?view=settings#field-tips plus Korean counterparts; source targets are data/patch-reviews.json, data/skill-snapshot.json, encounters.py, progression.py, routines.py, outland.py, fieldnotes.py and onboarding.py. Direct verification remains for tooltips/hits/conditions/rotations, boss difficulty/phase/telegraph/counter, solo unlock/party/retry/rewards/reset, Energy/cube counters, AFK exemptions, rematched opponent/schedule/corridor and the Ulmar progression fix. KR-only inputs do not change NA PvE, historical DPS/rankings or final tiers; qualitative fixes receive no invented damage percentage.",
+        "ko": "P1 직업·전투·성장 및 P0/P1 오류 수정입니다. 12월 9일 한국 점검 후 공식 확인: 검성 격노 폭발은 10→20초이며 개인 증폭이 중첩 불가 대상 내성 약화로 바뀝니다. 권성은 3개 PvE 스킬 +10%, 지면 강타 흡수 5→7%, 비전투 분노 간격 2→3초입니다. 궁성은 기습 차기 보호막 2종을 1초/2초 은신으로 바꾸고 지원 사격 30%/30초 보호막과 파열 화살 즉시 활성화를 얻습니다. 마도성은 지옥의 화염 1회로 화기를 소모하고 빙결 폭발 PvP가 15% 오릅니다. 무스펠 기믹은 완화되고 모든 성역 오드 에너지 소모가 제거되며 노이란은 1인 모드·점수 120/130/140·비용 80을 적용합니다. 대상 이벤트는 자리 비움 추방을 도입하고 어비스 점령/회랑은 서버 리매칭에 맞춰 초기화됩니다. 정확한 공개 대상은 /updates/kr-6b181c7e2882fec9dc91af86/·지정 직업/스킬 페이지·/dungeons/·/guides/dungeon-rewards/·/routines/·/guides/abyss-outland/·/start/?view=settings#field-tips와 한국어 대응 페이지이고, 소스는 data/patch-reviews.json·data/skill-snapshot.json·encounters.py·progression.py·routines.py·outland.py·fieldnotes.py·onboarding.py입니다. 툴팁/타격/조건/로테이션, 보스 난도/페이즈/전조/대응, 1인 해금/파티/재도전/보상/초기화, 에너지/큐브 횟수, 추방 제외 구간, 리매칭 상대/일정/회랑, 울마르 진행 수정은 직접 검증 대기입니다. 한국 전용 입력은 북미 PvE·과거 DPS/순위·최종 티어를 바꾸지 않으며 정성적 수정에 임의 피해율을 넣지 않습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · 12/9(수) 업데이트 노트",
+          "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b181c7e2882fec9dc91af86",
+          "contentHash": "35385d6ed40be49de428e559e494b9c8c9a9f0fceb83abdb0195933d12c0fa0c"
         }
       ]
     }
