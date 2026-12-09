@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-08T20:52:45Z",
+  "reviewedAt": "2026-12-09T08:16:00Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -691,6 +691,48 @@
           "title": "NC · 12/9(수) 업데이트 노트",
           "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b181c7e2882fec9dc91af86",
           "contentHash": "35385d6ed40be49de428e559e494b9c8c9a9f0fceb83abdb0195933d12c0fa0c"
+        }
+      ]
+    },
+    {
+      "id": "na-20261209-odyle-fixes-rematching",
+      "region": "NA",
+      "reviewedAt": "2026-12-09T08:16:00Z",
+      "title": {
+        "en": "December 8/9 NA · Odyle conversion, guidance fixes and rematching",
+        "ko": "12월 8/9일 북미 · 오드 변환·안내 수정·리매칭"
+      },
+      "finding": {
+        "en": "P1 growth/system and P2 convenience. Official facts: through Dec 15 23:00 PST / Dec 16 08:00 CET, bound Odyle Energy converts to 100,000 bound Kina and bound Small Odyle Energy to 25,000; Floater Properties gains per-hit display control; swapped High Overseer Nutah/Advisor Resana loot is fixed without an item table; mini-chat always-on persistence becomes per-character; a female outfit overlap and missing Verteron/Altgard quest guidance are fixed; and the next Abyss/Spacetime Rift rematching is Dec 15 PST / 16 CET. Guide-impact interpretation: publish the hash-bound review and add the temporary NA conversion to /routines/ and /ko/routines/. Exact other public verification targets are /start/?view=settings#field-tips, /maps/ and /guides/abyss-outland/ plus Korean counterparts; source targets data/patch-reviews.json, routines.py, fieldtips.py, onboarding.py, worldmap.py and outland.py. Direct verification pending: recipe binding/output/quantity/removal; setting labels/default/save scope/multi-hit behavior; boss identity/region/spawn/eligibility/reward preview/drop; quest stage/prerequisite/NPC/marker/restored text; and rematched server/faction/schedule/corridor. No class/eDPS, KR, historical ranking or final tier change.",
+        "ko": "P1 성장/시스템 및 P2 편의입니다. 공식 확인: 12월 15일 23:00 PST/16일 08:00 CET까지 각인 오드 에너지는 귀속 키나 100,000, 각인 작은 오드 에너지는 25,000으로 변환됩니다. 플로터 속성에는 타격별 표시 선택이 추가되고, 아이템 표 없이 대감시관 누타·참모 레사나의 뒤바뀐 보상이 수정되며, 미니 채팅 상시 표시는 캐릭터별 저장으로 바뀝니다. 여성 의상 겹침과 베르테론/알트가르드 퀘스트 안내 누락도 수정되고 다음 어비스/시공의 균열 리매칭은 PST 12월 15일/CET 16일입니다. 공략 영향 해석: 해시 기반 검토를 게시하고 /routines/·/ko/routines/에 북미 기간 변환을 추가합니다. 나머지 정확한 검증 대상은 /start/?view=settings#field-tips·/maps/·/guides/abyss-outland/ 및 한국어 대응 페이지이고 소스는 data/patch-reviews.json·routines.py·fieldtips.py·onboarding.py·worldmap.py·outland.py입니다. 직접 검증 대기: 레시피 귀속/결과/수량/삭제, 설정 메뉴/기본값/저장 범위/다단 히트, 보스 식별/지역/출현/자격/보상 미리보기/실제 드롭, 퀘스트 단계/선행/NPC/마커/복구 문구, 리매칭 서버/세력/일정/회랑입니다. 직업/eDPS·한국·과거 순위·최종 티어는 바꾸지 않습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · Patch Notes | Dec 8 (PST) / Dec 9 (CET)",
+          "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b18b3763a907c0a3cccdf15",
+          "contentHash": "d06b802d55335fc4f88d228ab9703ddfc1ddaec3f86964005c3f462eee1cf16f"
+        }
+      ]
+    },
+    {
+      "id": "kr-20261209-hellfire-maintenance-fix",
+      "region": "KR",
+      "reviewedAt": "2026-12-09T08:16:00Z",
+      "title": {
+        "en": "December 9 KR · Sorcerer Hellfire rapid-chain fix",
+        "ko": "12월 9일 한국 · 마도성 지옥의 화염 연계 수정"
+      },
+      "finding": {
+        "en": "P1 class fix. Official fact: after KR maintenance ended at 17:00 KST on December 9, Fire Energy should no longer be intermittently removed when Sorcerer rapidly chains another skill after Hellfire. NC gives no coefficient, cooldown, timing threshold or damage value. Guide-impact interpretation: publish /updates/kr-6b18e7582882fec9dc91afef/ and connect its hash-bound history to /classes/sorcerer/ and /skills/hellfire/ plus Korean counterparts through data/patch-reviews.json; do not change data/skills.json, data/skill-snapshot.json, eDPS, historical observations, NA PvE, rankings or tiers. Direct verification pending: Fire Energy acquisition/state, Hellfire use, rapid-chain timing, buff retention/removal, charges/animation and a reproducible rotation. The 24-hour bound compensation chest is P2 temporary KR recovery, not a recurring beginner route.",
+        "ko": "P1 직업 오류 수정입니다. 공식 확인: 12월 9일 17:00 KST 한국 임시점검 완료 뒤 마도성이 지옥의 화염 후 다른 스킬을 빠르게 연계할 때 화기 버프가 간헐적으로 해제되지 않아야 합니다. NC는 계수·쿨타임·판정 시간·피해 수치를 공개하지 않았습니다. 공략 영향 해석: data/patch-reviews.json을 통해 /updates/kr-6b18e7582882fec9dc91afef/를 게시하고 해시 기반 이력을 /classes/sorcerer/·/skills/hellfire/ 및 한국어 대응 페이지에 연결합니다. data/skills.json·data/skill-snapshot.json·eDPS·과거 관측·북미 PvE·순위·티어는 바꾸지 않습니다. 직접 검증 대기: 화기 획득/상태, 지옥의 화염 사용, 빠른 연계 시간, 버프 유지/해제, 충전/동작과 재현 가능한 로테이션입니다. 24시간 수령하는 각인 보상 상자는 P2 한국 기간 보상이며 반복 초보 성장 경로가 아닙니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · 12/9(수) AION2 임시점검 안내 (완료)",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b18e7582882fec9dc91afef",
+          "contentHash": "0d230f4a762bd174bb501d08ed539c980dde5cd9cd12afcb58e458e46e066f6b"
         }
       ]
     }
