@@ -58,13 +58,17 @@ async function contained(page, label) {
       }
       assert((await page.locator('#daily-dungeon-choices > header').textContent()).includes(lang === 'ko' ? '공유' : 'same'));
       assert((await page.locator('#routine-subjugation').textContent()).includes(lang === 'ko' ? '한국 공략' : 'KR guide'));
+      const temporaryOdyle = await page.locator('#routine-na-odyle-kina').textContent();
+      assert(temporaryOdyle.includes('100,000'));
+      assert(temporaryOdyle.includes(lang === 'ko' ? '12월 15일' : 'Dec 15'));
       await page.goto(local + 'routines/#routine-conquest');
       await page.locator('#routine-conquest summary').click();
       assert.equal(await page.locator('#routine-conquest details').getAttribute('open'), '');
       await page.locator('#routine-conquest a[href="#routine-source-global"]').click();
       await page.waitForURL('**/#routine-source-global');
       assert.equal(await page.locator('#routine-source-global').isVisible(), true);
-      assert.equal(await page.locator('#routine-sources li').count(), 15);
+      assert.equal(await page.locator('#routine-sources li').count(), 16);
+      assert.equal(await page.locator('#routine-source-na-dec8').count(), 1);
       await page.locator('.reader-tabs a[href="#reward-uses"]').click();
       await page.waitForURL('**/#reward-uses');
       assert.equal(await page.locator('#reward-ap').isVisible(), true);
