@@ -12635,5 +12635,253 @@
       ]
     },
     "followups": []
+  },
+  "6b18b3763a907c0a3cccdf15": {
+    "contentHash": "d06b802d55335fc4f88d228ab9703ddfc1ddaec3f86964005c3f462eee1cf16f",
+    "reviewedAt": "2026-12-09T08:16:00Z",
+    "classScopeReviewed": true,
+    "sourceUrl": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b18b3763a907c0a3cccdf15",
+    "title": {
+      "en": "December 8/9 · North America",
+      "ko": "12월 8/9일 북미 패치"
+    },
+    "summary": {
+      "en": "NA adds temporary bound Odyle Energy-to-bound-Kina recipes, a per-hit floater display option, and fixes swapped Nutah/Resana loot, per-character mini-chat settings, an outfit overlap and missing Verteron/Altgard quest guidance. Abyss and Spacetime Rift server matchmaking changes next on December 15 PST / 16 CET. No class skill, coefficient, cooldown, eDPS, historical ranking or final tier changes.",
+      "ko": "북미는 각인 오드 에너지를 귀속 키나로 바꾸는 기간 레시피와 타격별 플로터 표시 설정을 추가하고, 누타·레사나 보상 뒤바뀜·캐릭터별 미니 채팅 설정·의상 겹침·베르테론/알트가르드 퀘스트 안내 누락을 수정합니다. 어비스·시공의 균열 서버 리매칭은 PST 12월 15일/CET 16일에 진행됩니다. 직업 스킬·계수·쿨타임·eDPS·과거 순위·최종 티어 변경은 없습니다."
+    },
+    "changes": [
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Temporary Odyle Energy → bound Kina recipes",
+          "ko": "기간 한정 오드 에너지 → 귀속 키나 레시피"
+        },
+        "description": {
+          "en": "Until December 15 at 11 PM PST / December 16 at 08:00 CET, bound Odyle Energy converts to 100,000 bound Kina and bound Small Odyle Energy converts to 25,000 bound Kina.",
+          "ko": "12월 15일 23:00 PST/16일 08:00 CET까지 각인 오드 에너지는 귀속 키나 100,000, 각인 작은 오드 에너지는 25,000으로 변환됩니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: this is a temporary NA liquidation choice, not a recurring KR growth route. Verify binding, output preview, available quantity and removal countdown before spending energy needed for reward claims.",
+          "ko": "P1 해석: 북미 기간 한정 재화 정리 선택이며 한국 상시 성장 경로가 아닙니다. 보상 수령에 필요한 에너지를 쓰기 전 귀속·결과 미리보기·변환 가능 수량·삭제 시각을 확인해야 합니다."
+        },
+        "after": {
+          "en": "1 bound Odyle Energy → 100,000 bound Kina; 1 bound Small Odyle Energy → 25,000 bound Kina",
+          "ko": "각인 오드 에너지 1개 → 귀속 키나 100,000, 각인 작은 오드 에너지 1개 → 25,000"
+        }
+      },
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Per-hit floater display option",
+          "ko": "타격별 플로터 표시 설정"
+        },
+        "description": {
+          "en": "Settings > Info Display > Floater Properties adds a choice to display floaters for each hit.",
+          "ko": "설정 > 정보 표시 > 플로터 속성에서 각 타격의 플로터 표시 여부를 선택할 수 있습니다."
+        },
+        "impact": {
+          "en": "P2 interpretation: combat readability and hit-count review can change, without changing damage. Verify the exact menu label, default, saved scope and behavior for multi-hit skills.",
+          "ko": "P2 해석: 피해량 변화 없이 전투 가독성과 타수 확인 방식이 달라질 수 있습니다. 정확한 메뉴명·기본값·저장 범위·다단 히트 표시를 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "all",
+        "type": "fix",
+        "subject": {
+          "en": "Nutah and Resana field-boss loot assignment",
+          "ko": "누타·레사나 필드 보스 보상 배정"
+        },
+        "description": {
+          "en": "Fixes loot rewards for High Overseer Nutah and Advisor Resana being assigned to each other. The notice publishes no item table.",
+          "ko": "대감시관 누타와 참모 레사나의 전리품 보상이 서로 바뀌어 배정되던 문제를 수정합니다. 공지는 아이템 표를 공개하지 않았습니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: use the corrected in-client boss reward preview; do not infer exact drops from the notice. Verify boss identity, region, spawn, eligibility, preview and actual drop.",
+          "ko": "P1 해석: 수정된 게임 내 보상 미리보기를 따라야 하며 공지만으로 정확한 드롭을 추정하지 않습니다. 보스 식별·지역·출현·자격·미리보기·실제 드롭을 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "all",
+        "type": "fix",
+        "subject": {
+          "en": "Per-character chat setting and outfit overlap",
+          "ko": "캐릭터별 채팅 설정·의상 겹침"
+        },
+        "description": {
+          "en": "Mini-chat always-on display now saves per character, and the female Black Kitty breastplate/Vulpine Sunshower cloak overlap is fixed.",
+          "ko": "미니 채팅 상시 표시 설정이 캐릭터별로 저장되고 여성 캐릭터의 검은 고양이 흉갑·여우비 망토 겹침이 수정됩니다."
+        },
+        "impact": {
+          "en": "P2 interpretation: these are preference persistence and visual fixes, with no combat-stat change.",
+          "ko": "P2 해석: 설정 저장과 외형 오류 수정이며 전투 능력치 변화는 없습니다."
+        }
+      },
+      {
+        "classId": "all",
+        "type": "fix",
+        "subject": {
+          "en": "Verteron and Altgard quest guidance",
+          "ko": "베르테론·알트가르드 퀘스트 안내"
+        },
+        "description": {
+          "en": "Fixes missing guidance text during certain quest stages in Verteron and Altgard.",
+          "ko": "베르테론과 알트가르드 일부 퀘스트 단계에서 안내 문구가 표시되지 않던 문제를 수정합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: affected progression should be easier to follow, but no route, coordinate or prerequisite change is announced. Verify the stage, prerequisites, NPC/marker and restored text.",
+          "ko": "P1 해석: 해당 진행 안내가 복구되지만 동선·좌표·선행조건 변경은 발표되지 않았습니다. 단계·선행조건·NPC/마커·복구 문구를 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Next Abyss / Spacetime Rift server rematching",
+          "ko": "다음 어비스·시공의 균열 서버 리매칭"
+        },
+        "description": {
+          "en": "The next server matchmaking adjustment is scheduled for December 15 PST / December 16 CET.",
+          "ko": "다음 서버 매칭 조정이 PST 12월 15일/CET 12월 16일로 예정됐습니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: opponent and corridor context may change after the announced adjustment. Verify matched server, faction, schedule and corridor behavior after it takes effect.",
+          "ko": "P1 해석: 적용 뒤 상대 서버와 회랑 맥락이 바뀔 수 있습니다. 시행 후 매칭 서버·세력·일정·회랑 동작을 확인해야 합니다."
+        }
+      }
+    ],
+    "detail": {
+      "coverage": "highlights",
+      "sections": [
+        {
+          "title": {
+            "en": "Region, dates and growth route",
+            "ko": "지역·날짜·성장 경로"
+          },
+          "sourceSection": "Content & Systems · Odyle Energy",
+          "notes": [
+            {
+              "en": "NA/United States and Canada only. The patch is dated December 8 PST / December 9 CET; the recipe removal time is an announced absolute deadline, not a weekly reset.",
+              "ko": "미국·캐나다 북미 전용입니다. 패치 표기는 12월 8일 PST/9일 CET이며 레시피 삭제 시각은 주간 초기화가 아닌 공지된 절대 마감입니다."
+            },
+            {
+              "en": "P1 public targets: /updates/na-6b18b3763a907c0a3cccdf15/ and /routines/ plus Korean counterparts; source targets data/patch-reviews.json and routines.py.",
+              "ko": "P1 공개 대상은 /updates/na-6b18b3763a907c0a3cccdf15/·/routines/ 및 한국어 대응 페이지이고 소스는 data/patch-reviews.json·routines.py입니다."
+            }
+          ],
+          "tables": []
+        },
+        {
+          "title": {
+            "en": "Fixes, guide impact and limits",
+            "ko": "수정·공략 영향·검토 한계"
+          },
+          "sourceSection": "Other Improvements and Bug Fixes",
+          "notes": [
+            {
+              "en": "Exact existing public targets for verification are /start/?view=settings#field-tips, /maps/ and /guides/abyss-outland/ plus Korean counterparts; source targets fieldtips.py, onboarding.py, worldmap.py and outland.py. The patch page records the change without inventing a coordinate, boss drop table or quest route.",
+              "ko": "검증할 실제 공개 대상은 /start/?view=settings#field-tips·/maps/·/guides/abyss-outland/ 및 한국어 대응 페이지이고 소스는 fieldtips.py·onboarding.py·worldmap.py·outland.py입니다. 패치 페이지에는 좌표·보스 드롭 표·퀘스트 동선을 임의로 만들지 않고 변경 사실을 기록합니다."
+            },
+            {
+              "en": "No class coefficient, cooldown, skill-level effect, measured DPS, historical ranking or final tier is changed. KR patches are not applied to this NA review. This highlights review is bound to source hash d06b802d….",
+              "ko": "직업 계수·쿨타임·스킬 레벨 효과·실측 DPS·과거 순위·최종 티어를 바꾸지 않습니다. 한국 패치는 이 북미 검토에 적용하지 않습니다. highlights 검토는 원문 해시 d06b802d…에 연결됩니다."
+            }
+          ],
+          "tables": []
+        }
+      ]
+    }
+  },
+  "6b18e7582882fec9dc91afef": {
+    "kind": "patch",
+    "source": "kr-notice",
+    "contentHash": "0d230f4a762bd174bb501d08ed539c980dde5cd9cd12afcb58e458e46e066f6b",
+    "reviewedAt": "2026-12-09T08:16:00Z",
+    "classScopeReviewed": true,
+    "sourceUrl": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b18e7582882fec9dc91afef",
+    "title": {
+      "en": "December 9 temporary maintenance · Korea",
+      "ko": "12월 9일 임시점검 · 한국"
+    },
+    "summary": {
+      "en": "KR temporary maintenance fixes Fire Energy being intermittently removed when Sorcerer chains another skill quickly after Hellfire. NC publishes no coefficient, cooldown, timing threshold or resulting DPS value. A bound compensation chest is claimable for 24 hours.",
+      "ko": "한국 임시점검으로 마도성이 지옥의 화염 뒤 다른 스킬을 빠르게 연계할 때 화기 버프가 간헐적으로 해제되던 오류를 수정했습니다. NC는 계수·쿨타임·판정 시간·DPS 수치를 공개하지 않았습니다. 점검 보상 귀속 상자는 24시간 수령할 수 있습니다."
+    },
+    "changes": [
+      {
+        "classId": "sorcerer",
+        "type": "fix",
+        "subject": {
+          "en": "Hellfire rapid-chain Fire Energy removal",
+          "ko": "지옥의 화염 빠른 연계 시 화기 해제"
+        },
+        "description": {
+          "en": "Fixes Fire Energy being intermittently removed when another skill is chained quickly after using Hellfire.",
+          "ko": "지옥의 화염 사용 후 다른 스킬을 빠르게 연계할 때 화기 버프가 간헐적으로 해제되던 문제를 수정합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: this restores the intended buff-state interaction; it is not an announced damage buff. Reproduce Fire Energy acquisition, Hellfire, rapid chaining and the resulting status/rotation before changing eDPS assumptions.",
+          "ko": "P1 해석: 의도된 버프 상태 동작을 복구하는 수정이며 발표된 피해 버프가 아닙니다. eDPS 가정을 바꾸기 전 화기 획득·지옥의 화염·빠른 연계·상태/로테이션 결과를 재현해야 합니다."
+        }
+      },
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Temporary-maintenance compensation",
+          "ko": "임시점검 보상"
+        },
+        "description": {
+          "en": "A bound Special Supply Chest is claimable December 9 18:00–December 10 18:00 KST and expires December 23 at 05:00. It contains 3 Life Crystals, 2 Revival Spirit Stones, 3 Combat Enhancement Scrolls and 2 Small Odyle Energy.",
+          "ko": "각인 특별 보급 상자는 12월 9일 18:00~10일 18:00 KST에 수령하며 12월 23일 05:00 삭제됩니다. 생명의 결정 3개·부활의 정령석 2개·전투 강화 주문서 3개·작은 오드 에너지 2개가 들어 있습니다."
+        },
+        "impact": {
+          "en": "P2 interpretation: this is temporary KR compensation, not a recurring beginner route or NA reward.",
+          "ko": "P2 해석: 한국 기간 보상이며 반복 초보 성장 경로나 북미 보상이 아닙니다."
+        }
+      }
+    ],
+    "detail": {
+      "coverage": "highlights",
+      "sections": [
+        {
+          "title": {
+            "en": "Region, timing and class fix",
+            "ko": "지역·시간·직업 수정"
+          },
+          "sourceSection": "12/9 AION2 temporary maintenance",
+          "notes": [
+            {
+              "en": "KR-only maintenance ran December 9 16:00–17:00 KST and the completed notice was revised at 08:00:01 UTC. The fix applies from maintenance completion and is bound to source hash 0d230f4a….",
+              "ko": "한국 전용 임시점검은 12월 9일 16:00~17:00 KST에 진행됐고 완료 공지는 08:00:01 UTC에 수정됐습니다. 수정은 점검 완료 뒤 적용되며 원문 해시 0d230f4a…에 연결됩니다."
+            },
+            {
+              "en": "P1 public targets: /updates/kr-6b18e7582882fec9dc91afef/, /classes/sorcerer/ and /skills/hellfire/ plus Korean counterparts; source target data/patch-reviews.json. The class and skill pages receive this hash-bound patch history without a new numeric skill input.",
+              "ko": "P1 공개 대상은 /updates/kr-6b18e7582882fec9dc91afef/·/classes/sorcerer/·/skills/hellfire/ 및 한국어 대응 페이지이고 소스는 data/patch-reviews.json입니다. 새 수치 입력 없이 이 해시 기반 패치 이력이 직업·스킬 페이지에 연결됩니다."
+            }
+          ],
+          "tables": []
+        },
+        {
+          "title": {
+            "en": "Compensation and limits",
+            "ko": "보상·검토 한계"
+          },
+          "sourceSection": "Temporary maintenance compensation",
+          "notes": [
+            {
+              "en": "Claim dates, expiry and contents are official values. The chest is temporary and bound, so this highlights review does not make it a recurring priority.",
+              "ko": "수령 기간·삭제 시각·구성품은 공식 수치입니다. 상자는 기간제 각인이므로 highlights 검토에서 반복 우선순위로 만들지 않습니다."
+            },
+            {
+              "en": "No coefficient, cooldown, skill-level effect, before/after damage, measured DPS or NA application is supported. Skill snapshots, historical observations, rankings and final tiers remain unchanged.",
+              "ko": "계수·쿨타임·스킬 레벨 효과·전후 피해·실측 DPS·북미 적용 근거가 없습니다. 스킬 스냅샷·과거 관측·순위·최종 티어를 유지합니다."
+            }
+          ],
+          "tables": []
+        }
+      ]
+    }
   }
 }

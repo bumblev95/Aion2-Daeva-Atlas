@@ -6,7 +6,7 @@ Keep daily-expiry, replenishing counters and weekly-reset entries separate.
 from html import escape as e
 from progression import gateway as growth_gateway
 
-REVIEWED = '2026-10-09'
+REVIEWED = '2026-12-09'
 
 SOURCES = {
     'inven': (('Inven · daily and weekly activities', '인벤 · 일일·주간 콘텐츠'),
@@ -69,6 +69,10 @@ SOURCES = {
                 'https://aion2.plaync.com/en-us/board/update/view?articleId=6aead0e86cfe4756db5b913f',
                 ('Official NA patch; Ludra, Chaotic Outer Reshanta, schedules and Exploration rewards.',
                  '북미 공식 패치 · 루드라·혼돈의 외곽 레시온·일정·탐험 보상.')),
+    'na-dec8': (('NC · NA December 8/9 patch', 'NC · 북미 12월 8/9일 패치'),
+                'https://aion2.plaync.com/en-us/board/update/view?articleId=6b18b3763a907c0a3cccdf15',
+                ('Official NA patch; temporary Odyle Energy-to-bound-Kina recipes through Dec 15 23:00 PST / Dec 16 08:00 CET.',
+                 '북미 공식 패치 · 12월 15일 23:00 PST / 16일 08:00 CET까지 오드 에너지→귀속 키나 기간 레시피.')),
 }
 
 
@@ -162,6 +166,12 @@ ACTIVITIES = [
              ('Recharge energy to claim Expedition, Transcendence or Sanctuary cubes.', '오드를 충전해 원정·초월·성역의 큐브 보상 수령'),
              ('Compare material cost and remaining craft allowance. Use expiring energy items first.', '재료값·남은 제작 횟수를 비교하고, 유효기간이 짧은 오드부터 사용합니다.'),
              ['launch', 'community', 'kr45']),
+    activity('na-odyle-kina', 'optional', ('NA temporary · Odyle Energy → bound Kina', '북미 기간 한정 · 오드 에너지 → 귀속 키나'),
+             ('Until Dec 15 23:00 PST / Dec 16 08:00 CET', '12월 15일 23:00 PST / 16일 08:00 CET까지'),
+             ('100,000 bound Kina per bound Odyle Energy; 25,000 per bound Small Odyle Energy.', '각인 오드 에너지 1개당 귀속 키나 100,000, 각인 작은 오드 에너지 1개당 25,000'),
+             ('Convert only the bound energy you will not need for reward claims before the recipe is removed.', '레시피 삭제 전 보상 수령에 쓰지 않을 각인 오드만 변환'),
+             ('NA only and temporary. Verify the item binding, output preview, available quantity and removal countdown before confirming.', '북미 전용 기간 레시피입니다. 확정 전 아이템 귀속·결과 미리보기·변환 가능 수량·삭제 시각을 확인하세요.'),
+             ['na-dec8']),
     activity('shop', 'weekly', ('Weekly shop stock', '주간 상점 재고'),
              ('Shop-specific reset · membership items may be restricted', '상점별 갱신 · 멤버십 상품은 이용 조건 있음'),
              ('Energy, challenge tickets or pet materials, depending on the shop.', '상점에 따라 오드·도전권·펫 재료'),
