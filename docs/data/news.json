@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-11T00:00:30Z",
+  "checkedAt": "2026-12-11T08:51:53Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-11T00:00:30Z",
-      "lastSuccessAt": "2026-12-11T00:00:30Z",
+      "checkedAt": "2026-12-11T08:51:53Z",
+      "lastSuccessAt": "2026-12-11T08:51:53Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -9893,11 +9893,31 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-11T00:00:30Z",
-      "lastSuccessAt": "2026-12-11T00:00:30Z",
+      "checkedAt": "2026-12-11T08:51:53Z",
+      "lastSuccessAt": "2026-12-11T08:51:53Z",
       "error": null,
       "fromCache": false,
       "items": [
+        {
+          "id": "6b1ba6784e6662e14249eddf",
+          "title": "[안내] 운영정책 위반 및 임시보호 계정들에 대한 게임 이용제한 안내 [361차]",
+          "region": "KR",
+          "kind": "news",
+          "source": "kr-notice",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b1ba6784e6662e14249eddf",
+          "publishedAt": "2026-12-11T07:30:00.492Z",
+          "sourceUpdatedAt": "2026-12-11T07:30:09.922Z",
+          "contentHash": null,
+          "bodyState": "not-required",
+          "reviewState": "official",
+          "summary": {},
+          "changes": [],
+          "classScopeReviewed": false,
+          "reviewedAt": null,
+          "displayTitle": {},
+          "detail": {},
+          "followups": []
+        },
         {
           "id": "6b1a0ce7dbff951f89b406a4",
           "title": "[안내] 12/10(목) 무점검 패치 안내",
@@ -10438,26 +10458,6 @@
           "followups": []
         },
         {
-          "id": "6b0649721f31b5a6951015a8",
-          "title": "[안내] 11/25(수) AION2 임시점검 안내 (완료)",
-          "region": "KR",
-          "kind": "news",
-          "source": "kr-notice",
-          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b0649721f31b5a6951015a8",
-          "publishedAt": "2026-11-25T02:35:30.251Z",
-          "sourceUpdatedAt": "2026-11-25T05:30:38.693Z",
-          "contentHash": null,
-          "bodyState": "not-required",
-          "reviewState": "official",
-          "summary": {},
-          "changes": [],
-          "classScopeReviewed": false,
-          "reviewedAt": null,
-          "displayTitle": {},
-          "detail": {},
-          "followups": []
-        },
-        {
           "id": "6afc33b0df6d838d56bfd13d",
           "title": "[안내] 11/18(수) AION2 정기점검 안내 (완료)",
           "region": "KR",
@@ -10861,8 +10861,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-11T00:00:30Z",
-      "lastSuccessAt": "2026-12-11T00:00:30Z",
+      "checkedAt": "2026-12-11T08:51:53Z",
+      "lastSuccessAt": "2026-12-11T08:51:53Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -13661,8 +13661,8 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-11T00:00:30Z",
-      "lastSuccessAt": "2026-12-11T00:00:30Z",
+      "checkedAt": "2026-12-11T08:51:53Z",
+      "lastSuccessAt": "2026-12-11T08:51:53Z",
       "error": null,
       "fromCache": false,
       "items": [
