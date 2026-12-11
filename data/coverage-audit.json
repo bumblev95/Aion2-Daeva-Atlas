@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-09T08:16:00Z",
+  "reviewedAt": "2026-12-11T20:57:22Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -733,6 +733,48 @@
           "title": "NC · 12/9(수) AION2 임시점검 안내 (완료)",
           "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b18e7582882fec9dc91afef",
           "contentHash": "0d230f4a762bd174bb501d08ed539c980dde5cd9cd12afcb58e458e46e066f6b"
+        }
+      ]
+    },
+    {
+      "id": "kr-20261211-known-issues-siphon-argo-controls",
+      "region": "KR",
+      "reviewedAt": "2026-12-11T20:57:22Z",
+      "title": {
+        "en": "December 11 KR revision · Siphon cooldown, Argo cleanup and controls",
+        "ko": "12월 11일 한국 정정 · 흡인 쿨타임·아그로 잔류·단축키"
+      },
+      "finding": {
+        "en": "P1 class/combat and P2 system fixes. Official facts in the current revised notice: Spiritmaster Siphon is applying a 45s cooldown instead of the intended 30s; Spirit King Argo can remain after 30 minutes although its KR spawn times stay 09:00 and 21:00; Housing edit mode can fail to show its grid; and Num/W/S multi-binding plus three mouse-wheel movement bindings can fail. NC schedules all four unresolved groups for the December 16 KR maintenance; the earlier Sorcerer Hellfire issue was fixed December 9. Guide-impact interpretation: record the temporary KR Siphon input in data/skill-snapshot.json and flag /classes/spiritmaster/, /skills/siphon/, /routines/ and /start/?view=settings#field-tips plus Korean counterparts. Do not replace the Global 30s base or apply the issue to NA. Direct verification pending: the KR tooltip and measured cooldown before/after maintenance, Siphon conditions/rotation, Argo region/spawn/despawn/participation/reward behavior, grid button/state, and every affected key binding. No coefficient, damage percentage, historical DPS, ranking or final-tier change is inferred.",
+        "ko": "P1 직업·전투 및 P2 시스템 오류 수정입니다. 현재 정정 공지의 공식 확인 사실: 정령성 흡인은 의도된 30초 대신 45초 재사용 대기가 적용되고, 정령왕 아그로는 한국 출현 시각 09:00·21:00은 그대로지만 등장 30분 뒤에도 사라지지 않을 수 있습니다. 하우징 편집 그리드가 표시되지 않을 수 있고 Num/W/S 중복 지정과 이동 3종의 마우스 휠 지정도 실패할 수 있습니다. NC는 미해결 4개 묶음을 12월 16일 한국 정기점검에 수정할 예정이며, 기존 마도성 지옥의 화염 문제는 12월 9일 수정했습니다. 공략 영향 해석: 한국의 임시 흡인 입력을 data/skill-snapshot.json에 기록하고 /classes/spiritmaster/·/skills/siphon/·/routines/·/start/?view=settings#field-tips 및 한국어 대응 페이지를 보강 대상으로 표시합니다. 글로벌 기본 30초를 바꾸거나 북미에 적용하지 않습니다. 직접 검증 대기: 점검 전후 한국 툴팁·실측 쿨타임, 흡인 조건/로테이션, 아그로 지역/출현/소멸/참여/보상, 그리드 버튼/상태, 영향 단축키 각각입니다. 계수·피해율·과거 DPS·순위·최종 티어 변경은 추정하지 않습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · 12월 2주차 알려진 이슈 · 12/11 18:22 수정",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b18c51663a8c19c856b9f06",
+          "contentHash": "b70adc00f820436cf899b9010f573c1baad690c7887244d1604c28c3aa826684"
+        }
+      ]
+    },
+    {
+      "id": "na-20261211-rmt-negative-kina-restrictions",
+      "region": "NA",
+      "reviewedAt": "2026-12-11T20:57:22Z",
+      "title": {
+        "en": "December 11 NA · Negative Kina ranking and access restrictions",
+        "ko": "12월 11일 북미 · 마이너스 키나 순위 보상·이용 제한"
+      },
+      "finding": {
+        "en": "P1 competitive/growth system. Official facts: NA Negative Kina penalties continue in waves and prior RMT activity can trigger additional penalties. Accounts still below zero will not receive Season 1 Ranking rewards before the season ends. NC is developing blocks on Abyss and Arena entry until the balance is cleared, but explicitly says those gameplay restrictions are not implemented yet; bans and suspensions remain separate measures. Guide-impact interpretation: update /guides/kinah-farming/ and flag /routines/ and /guides/abyss-outland/ plus Korean counterparts without presenting the planned access block as live. Source targets are progression.py, data/coverage-audit.json and data/news.json. Direct verification pending: affected ranking categories and eligibility snapshot, reward delivery, balance-clear sources and timing, the eventual implementation date, exact Abyss/Arena modes, queue/error UI, account versus character scope and restoration after reaching zero. No class, skill, eDPS, KR, historical ranking table or final-tier value changes.",
+        "ko": "P1 경쟁·성장 시스템입니다. 공식 확인: 북미 마이너스 키나 조치는 여러 차례 계속되며 과거 RMT 이력에 따라 추가 조치될 수 있습니다. 시즌 종료 전까지 잔액이 0 미만인 계정은 시즌 1 순위 보상을 받지 못합니다. NC는 잔액 해소 전 어비스·투기장 입장을 막는 기능을 개발 중이지만 해당 이용 제한은 아직 적용되지 않았다고 명시했으며, 이용정지·영구제재는 별도 조치입니다. 공략 영향 해석: 계획 중 제한을 현재 적용으로 쓰지 않고 /guides/kinah-farming/을 갱신하며 /routines/·/guides/abyss-outland/ 및 한국어 대응 페이지를 보강 대상으로 표시합니다. 소스 대상은 progression.py·data/coverage-audit.json·data/news.json입니다. 직접 검증 대기: 대상 순위 종류와 자격 판정 시점, 보상 지급, 잔액 해소 수단/시점, 실제 시행일, 대상 어비스/투기장 모드, 대기열/오류 UI, 계정·캐릭터 범위, 0 이상 회복 뒤 제한 해제입니다. 직업·스킬·eDPS·한국·과거 순위표·최종 티어 수치는 바꾸지 않습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · Important Update on Strengthened RMT Enforcement Measures",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1bfad8b91033e0fd94670a",
+          "contentHash": "3a9a7843800e2317322fce31b89eab6aa22e402fb1b725d956681af0ec466f33"
         }
       ]
     }
