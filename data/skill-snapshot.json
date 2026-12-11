@@ -994,7 +994,25 @@
           "reason": "Brawler is KR-only in the current catalog, so official inputs are preserved without guessed Global IDs."
         }
       }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-12-09",
+      "reviewedAt": "2026-12-11T20:57:22Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b18c51663a8c19c856b9f06",
+      "sourceUpdatedAt": "2026-12-11T09:22:54.483Z",
+      "sourceHash": "b70adc00f820436cf899b9010f573c1baad690c7887244d1604c28c3aa826684",
+      "calculationState": "KR live known-issue input recorded separately: Siphon currently uses 45s instead of the intended 30s until the announced December 16 fix is verified; not applied to the incompatible Global base, NA PvE, historical observations, rankings or final tiers",
+      "skills": {
+        "siphon": {
+          "intendedCooldownSeconds": 30,
+          "currentBuggedCooldownSeconds": 45,
+          "cooldownSeconds": 45,
+          "fixScheduledFor": "2026-12-16",
+          "fixVerified": false
+        }
+      }
     }
   ],
-  "lastOfficialOverrideReviewedAt": "2026-12-02T08:30:37Z"
+  "lastOfficialOverrideReviewedAt": "2026-12-11T20:57:22Z"
 }

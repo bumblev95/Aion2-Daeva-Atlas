@@ -33,6 +33,24 @@ class KinahGuideRegressionTest(unittest.TestCase):
                 self.assertIn(token, html)
             self.assertIn(progression.KINAH_KR_RECOVERY_NOTICE, html)
 
+    def test_na_rmt_notice_separates_live_reward_rule_from_planned_access_block(self):
+        news = json.loads((ROOT / 'data/news.json').read_text())
+        item = next(i for source in news['sources'] for i in source['items']
+                    if i['id'] == progression.KINAH_NA_RMT_NOTICE_ID)
+        self.assertEqual(item['reviewState'], 'official')
+        self.assertIsNone(item['contentHash'])
+        cases = {
+            'en': ('will not receive Season 1 Ranking rewards',
+                   'not implemented yet', 'Do not treat the planned'),
+            'ko': ('시즌 1 순위 보상을 받지 못합니다',
+                   '아직 적용되지 않았다고', '계획 중인'),
+        }
+        for lang, tokens in cases.items():
+            html = progression.render('kinah-farming', lang, BASE)
+            for token in tokens:
+                self.assertIn(token, html)
+            self.assertIn(progression.KINAH_NA_RMT_NOTICE, html)
+
     def test_patch_claims_match_reviewed_na_source(self):
         review = json.loads((ROOT / 'data/patch-reviews.json').read_text())[progression.KINAH_PATCH_ID]
         change = next(c for c in review['changes'] if c['subject']['en'] == 'Field-monster Kina becomes bound')
@@ -93,11 +111,13 @@ class KinahGuideRegressionTest(unittest.TestCase):
             html = page.read_text()
             self.assertIn('id="kinah-na-update"', html)
             self.assertIn('id="growth-source-kinah-na-patch"', html)
+            self.assertIn('id="growth-source-kinah-na-rmt"', html)
             self.assertIn(progression.KINAH_PATCH, html)
+            self.assertIn(progression.KINAH_NA_RMT_NOTICE, html)
             self.assertIn(progression.KINAH_KR_RECOVERY_NOTICE, html)
             self.assertIn('id="growth-source-kinah-kr-recovery"', html)
-            self.assertIn('"dateModified": "2026-11-27"', html)
-            self.assertEqual(dates['https://bumblev95.github.io/Aion2-Daeva-Atlas/'+prefix+'guides/kinah-farming/'], '2026-11-27')
+            self.assertIn('"dateModified": "2026-12-11"', html)
+            self.assertEqual(dates['https://bumblev95.github.io/Aion2-Daeva-Atlas/'+prefix+'guides/kinah-farming/'], '2026-12-11')
         for slug in ('pet-growth', 'gear-targets', 'dungeon-rewards'):
             self.assertEqual(progression.reviewed_on(slug), '2026-10-12')
 
