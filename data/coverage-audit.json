@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-11T20:57:22Z",
+  "reviewedAt": "2026-12-12T08:56:14Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -87,14 +87,14 @@
     {
       "id": "na-20261216-season2-brawler-202701-housing",
       "region": "NA / Global",
-      "reviewedAt": "2026-11-24T08:17:00Z",
+      "reviewedAt": "2026-12-12T08:56:14Z",
       "title": {
-        "en": "Season 2 roadmap · Brawler and housing",
-        "ko": "시즌 2 로드맵 · 권성·하우징"
+        "en": "December 11 revised NA Season 2 preview · Brawler, dungeons, Abyss and Housing",
+        "ko": "12월 11일 수정 북미 시즌 2 미리보기 · 권성·던전·어비스·하우징"
       },
       "finding": {
-        "en": "P1 class/system and P2 future system. Official fact: NC announces that Season 2 begins December 16, 2026 and introduces Brawler, a fast melee class using Gauntlets. Housing is planned for January 2027 with a private island and movable furniture and decorations. NC explicitly says Global release timing and order may change. Guide-impact interpretation: keep the current Brawler · KR labels and regional separation until a North America implementation patch is applied. Exact existing public targets to revisit at launch are /classes/, /skills/, /updates/ and their Korean counterparts; source targets are content.py, data/skills.json and data/skill-snapshot.json. Housing has no current public guide route, so no progression benefit or route is invented. Direct verification pending: effective maintenance time and region; Brawler name, weapon, unlock, starting gear, tooltips, coefficients, cooldowns, level scaling, specializations, conditions, animation times and reproducible rotations; housing unlock, prerequisites, costs, island access, furniture acquisition and placement, storage or stat benefits, account scope and resets. The roadmap publishes no skill values, so eDPS inputs, historical records, rankings and tiers stay unchanged.",
-        "ko": "P1 직업·시스템 및 P2 향후 시스템입니다. 공식 확인: NC는 시즌 2가 2026년 12월 16일 시작되며 건틀렛을 사용하는 빠른 근접 직업 권성(Brawler)이 추가된다고 발표했습니다. 하우징은 2027년 1월 예정이며 개인 섬에 가구와 장식을 배치하는 방식입니다. 글로벌판의 콘텐츠 출시 시점과 순서는 바뀔 수 있다고 명시했습니다. 공략 영향 해석: 북미 적용 패치 전까지 현재의 '권성 · 한국판' 표기와 지역 분리를 유지합니다. 출시 때 다시 확인할 실제 공개 경로는 /classes/·/skills/·/updates/와 한국어 대응 페이지이며 소스 대상은 content.py·data/skills.json·data/skill-snapshot.json입니다. 하우징은 현재 공개 공략 경로가 없으므로 성장 이득이나 동선을 임의로 만들지 않습니다. 직접 검증 대기: 실제 점검 적용 시각·지역, 권성 명칭·무기·해금·초기 장비·툴팁·계수·쿨타임·레벨 증가·특화·조건기·동작 시간·재현 가능한 로테이션, 하우징 해금·선행조건·비용·섬 입장·가구 획득/배치·보관/능력치 이득·계정 범위·초기화입니다. 로드맵에는 스킬 수치가 없어 eDPS 입력·과거 기록·순위·티어는 유지합니다."
+        "en": "P1 class/combat/growth/system and P2 future convenience. Official facts in the revised image: NA Season 2 starts December 16. Brawler is a pure melee Gauntlet damage dealer using Rage/Rampage; every account gets a fifth free character slot, up to nine with purchased slots. Three Growth Supports are each once per account and premium rewards cost 100,000 Kina. Named character/gear/Arcana/cosmetic/ticket/Energy data carries over while Oath Coins and Daeva Pass Shop Coins reset. Expedition, Transcendence, Sanctuary and Ascension Trial move to Combat Power entry, starting at 180,000. A sixth Arcana slot enables four-piece plus two-piece sets. The roadmap schedules two December Expeditions, new Transcendence, level-45+ 100-player equalized NA Outland and ground-only Middle Abyss, followed by January/February dungeons, a 10-player raid, Brooch gear and Housing. Middle Abyss has an approximately 200,000 planned gate; Housing costs 1,000,000 Bound Kina and grants no stats or Combat Power. Several later gates are planned values, all information can change, and full class/combat changes are deferred to patch notes. Guide-impact interpretation: keep live NA rules unchanged until implementation notes confirm them. The notice remains a reviewState=official title/source card; this is hash-bound highlights, not complete event/product coverage. Exact existing public targets are /updates/, /classes/, /skills/, /dungeons/, /guides/dungeon-rewards/, /guides/abyss-outland/, /start/, /endgame/, /routines/ and /gear/ plus Korean counterparts; the Outland guide is currently KR-only. Source targets are data/news.json, data/coverage-audit.json, data/skills.json, data/skill-snapshot.json, content.py, progression.py, outland.py, onboarding.py and the stored review. Direct verification: December 16 scope; Brawler tooltips/coefficients/cooldowns/conditions/rotation; slots and Growth Support; carryover/reset/mail/transfer; each gate/mode/boss/enrage/reward; Arcana sets; NA Outland and Middle Abyss schedules/routes/rewards; Corridor entry; Housing unlock/cost/scope/crafting/visitors/stat absence. No KR coefficient, eDPS, historical ranking or final tier is applied. The image changed to v2, but the exact visual delta is unknown because v1 was not retained.",
+        "ko": "P1 직업·전투·성장·시스템 및 P2 향후 편의입니다. 수정 이미지 원문의 공식 확인 사실: 북미 시즌 2는 12월 16일 시작합니다. 권성은 분노·폭주와 건틀렛을 사용하는 순수 근접 피해 직업이며 계정마다 무료 다섯 번째 캐릭터 슬롯을 받고 구매 슬롯 포함 최대 9개까지 사용할 수 있습니다. 성장 지원 3종은 각각 계정당 1회이고 프리미엄 보상 비용은 100,000 키나입니다. 명시된 캐릭터·장비·아르카나·외형·이용권·에너지는 유지되고 맹세의 주화와 데바 패스 상점 주화는 초기화됩니다. 원정·초월·성역·각성전은 전투력 입장으로 바뀌며 첫 기준은 180,000입니다. 여섯 번째 아르카나 슬롯으로 4세트+2세트를 구성할 수 있습니다. 로드맵은 12월 원정 2종·초월·45레벨 이상 100인 동기화 북미 아웃랜드·비행 없는 중층 어비스에 이어 1~2월 던전·10인 레이드·브로치·하우징을 예고합니다. 중층 어비스의 계획 입장 전투력은 약 200,000이고 하우징은 귀속 키나 1,000,000이며 능력치와 전투력을 주지 않습니다. 이후 조건 일부는 계획값이고 전체 정보는 변경될 수 있으며 직업·전투 상세는 패치노트에서 공개한다고 했습니다. 공략 영향 해석: 적용 패치가 확정하기 전에는 현재 북미 규칙을 바꾸지 않습니다. 일반 공지는 reviewState=official 제목·원문 카드로 유지하고 해시 기반 highlights만 게시하며 전체 이벤트·상품 표 검토 완료로 표시하지 않습니다. 실제 공개 대상은 /updates/·/classes/·/skills/·/dungeons/·/guides/dungeon-rewards/·/guides/abyss-outland/·/start/·/endgame/·/routines/·/gear/와 한국어 대응 페이지이며 아웃랜드 공략은 현재 한국 전용입니다. 소스 대상은 data/news.json·data/coverage-audit.json·data/skills.json·data/skill-snapshot.json·content.py·progression.py·outland.py·onboarding.py와 저장된 검토 파일입니다. 직접 검증: 12월 16일 적용 범위, 권성 툴팁·계수·쿨타임·조건·로테이션, 슬롯·성장 지원, 이전/초기화/우편/전승, 입장 조건·난도·보스·광폭화·보상, 아르카나 세트, 북미 아웃랜드·중층 일정/동선/보상, 회랑 입장, 하우징 해금·비용·범위·제작·방문·능력치 부재입니다. 한국 계수·eDPS·과거 순위·최종 티어는 적용하지 않습니다. 이미지는 v2로 바뀌었지만 v1을 보관하지 않아 정확한 시각 차이는 주장하지 않습니다."
       },
       "status": "needs-evidence",
       "sources": [
@@ -102,6 +102,11 @@
           "title": "NC · AION 2 Season 2 Roadmap",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b04bc90d66fab562628226c",
           "contentHash": "6752b20425352d91f587283903039efe4cb2912bd0080baa2e0e9ace9d8365fa"
+        },
+        {
+          "title": "NC · Season 2 Preview · revised image v2",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3",
+          "contentHash": "b00f361ec361340e42804d46b079f9d633e18ef26e239f53f5bfdc24b7154f42"
         }
       ]
     },
