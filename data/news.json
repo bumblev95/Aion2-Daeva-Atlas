@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-14T08:56:37Z",
+  "checkedAt": "2026-12-14T22:24:27Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-14T08:56:37Z",
-      "lastSuccessAt": "2026-12-14T08:56:37Z",
+      "checkedAt": "2026-12-14T22:24:27Z",
+      "lastSuccessAt": "2026-12-14T22:24:27Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -9893,8 +9893,8 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-14T08:56:37Z",
-      "lastSuccessAt": "2026-12-14T08:56:37Z",
+      "checkedAt": "2026-12-14T22:24:27Z",
+      "lastSuccessAt": "2026-12-14T22:24:27Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -10881,8 +10881,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-14T08:56:37Z",
-      "lastSuccessAt": "2026-12-14T08:56:37Z",
+      "checkedAt": "2026-12-14T22:24:27Z",
+      "lastSuccessAt": "2026-12-14T22:24:27Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -13681,8 +13681,8 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-14T08:56:37Z",
-      "lastSuccessAt": "2026-12-14T08:56:37Z",
+      "checkedAt": "2026-12-14T22:24:27Z",
+      "lastSuccessAt": "2026-12-14T22:24:27Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -13694,7 +13694,7 @@
           "source": "na-notice",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3",
           "publishedAt": "2026-12-11T14:30:00.001Z",
-          "sourceUpdatedAt": "2026-12-11T22:35:33.054Z",
+          "sourceUpdatedAt": "2026-12-14T21:26:58.395Z",
           "contentHash": null,
           "bodyState": "not-required",
           "reviewState": "official",
