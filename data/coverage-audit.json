@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-12T08:56:14Z",
+  "reviewedAt": "2026-12-15T20:57:28Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -780,6 +780,27 @@
           "title": "NC · Important Update on Strengthened RMT Enforcement Measures",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1bfad8b91033e0fd94670a",
           "contentHash": "3a9a7843800e2317322fce31b89eab6aa22e402fb1b725d956681af0ec466f33"
+        }
+      ]
+    },
+    {
+      "id": "kr-20261216-corridor-tracker-class-fixes",
+      "region": "KR",
+      "reviewedAt": "2026-12-15T20:57:28Z",
+      "title": {
+        "en": "December 16 KR · corridor, tracker and class fixes",
+        "ko": "12월 16일 한국 · 회랑·추적기·직업 수정"
+      },
+      "finding": {
+        "en": "P1 class/combat/growth and P2 convenience. Official KR facts for after the December 16 maintenance: Abyss Corridors become one per lower/middle Chaos layer with result-based keys and AP/bound-Kina chests; middle/upper Outland poison falls slightly while gas-mask efficiency falls; one-time per-character Daeva and Stigma growth orders are added; a cooldown/buff/debuff HUD tracker replaces older class-specific displays; Spiritmaster Siphon is fixed from the bugged 45s to intended 30s; Sorcerer Cold Storm level 1–4 Slow and level 1–14 field-duration bugs are fixed without publishing corrected durations; dungeon close countdowns and three named telegraphs improve; Nightmare block/retry and PvP stat calculations are fixed. A temporary KR Christmas buff gives +25 PvE Attack and +50 PvE Accuracy for 60 minutes through December 30 maintenance and is not an evergreen eDPS input. Exact public targets are /updates/kr-6b219538b91033e0fd946860/, named class/skill pages, /guides/abyss-outland/, /dungeons/, /guides/dungeon-rewards/, /start/, /endgame/, /routines/, /maps/ and /start/?view=settings#field-tips plus Korean counterparts; source targets are data/patch-reviews.json, data/skill-snapshot.json, outland.py, progression.py, routines.py, onboarding.py, fieldtips.py, worldmap.py, encounters.py and fieldnotes.py. Direct verification remains for all tooltips/timers/conditions/rotations, corridor keys/chests/rewards/reset, growth-order cost/prerequisites/threshold/result, tracker timing/save scope, dungeon difficulty/close flow/telegraphs, poison/mask values, blocking/stat calculations, Hidden Cube positions/sound, event buff and housing features. Coverage is highlights; full event/product tables are not complete. Nothing changes NA PvE, historical records/rankings or final tiers, and qualitative fixes receive no invented percentage.",
+        "ko": "P1 직업·전투·성장 및 P2 편의입니다. 12월 16일 한국 점검 후 공식 확인 사항: 어비스 회랑은 혼돈 하층·중층 각 1개와 점령 결과별 열쇠·AP/각인 키나 상자로 개편되고, 중층·상층 독기는 소폭 약화되는 한편 방독면 효율도 낮아집니다. 캐릭터별 1회 데바니온·스티그마 성장 지령서가 추가되고 기존 직업 전용 표시를 대체하는 쿨다운·버프·디버프 HUD 추적기가 생깁니다. 정령성 흡인은 오류값 45초에서 의도값 30초로 수정되고, 마도성 냉기 폭풍 1~4레벨 둔화와 1~14레벨 장판 시간 오류는 수정 후 수치를 공개하지 않은 채 고쳐집니다. 던전 마감 카운트와 지정 3개 던전 전조가 개선되고 악몽 막기/재도전·PvP 능력치 계산도 수정됩니다. 12월 30일 점검 전까지 60분 한국 크리스마스 버프는 PvE 공격력 +25·명중 +50을 주지만 상시 eDPS 입력이 아닙니다. 정확한 공개 대상은 /updates/kr-6b219538b91033e0fd946860/·지정 직업/스킬 페이지·/guides/abyss-outland/·/dungeons/·/guides/dungeon-rewards/·/start/·/endgame/·/routines/·/maps/·/start/?view=settings#field-tips와 한국어 대응 페이지이고 소스는 data/patch-reviews.json·data/skill-snapshot.json·outland.py·progression.py·routines.py·onboarding.py·fieldtips.py·worldmap.py·encounters.py·fieldnotes.py입니다. 모든 툴팁/시간/조건/로테이션, 회랑 열쇠/상자/보상/초기화, 성장 지령서 비용/선행/기준점/결과, 추적기 시간/저장 범위, 던전 난도/마감/전조, 독기/방독면 수치, 막기/능력치 계산, 히든 큐브 위치/소리, 이벤트 버프와 영지 기능은 직접 검증 대기입니다. 검토 범위는 highlights이고 이벤트·상품 표 전체는 complete가 아닙니다. 북미 PvE·과거 기록/순위·최종 티어는 유지하며 정성적 수정에 임의 비율을 넣지 않습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · 12/16(수) 업데이트 노트",
+          "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b219538b91033e0fd946860",
+          "contentHash": "46372662bceee437af9ab5e698d3c7498d8f692bfb4a9c5379ee8cf7eb9c0c38"
         }
       ]
     }
