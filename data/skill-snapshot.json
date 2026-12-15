@@ -1012,7 +1012,25 @@
           "fixVerified": false
         }
       }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-12-16",
+      "effectiveAfter": "2026-12-16T07:30:00+09:00",
+      "reviewedAt": "2026-12-15T20:57:28Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b219538b91033e0fd946860",
+      "sourceUpdatedAt": "2026-12-15T19:42:38.254Z",
+      "sourceHash": "46372662bceee437af9ab5e698d3c7498d8f692bfb4a9c5379ee8cf7eb9c0c38",
+      "calculationState": "KR-only official cooldown fix scheduled for after December 16 maintenance; direct in-game verification remains pending; not applied to the Global base, NA PvE, historical observations, rankings or final tiers",
+      "skills": {
+        "siphon": {
+          "beforeCooldownSeconds": 45,
+          "cooldownSeconds": 30,
+          "officialFixAnnounced": true,
+          "directVerificationPending": true
+        }
+      }
     }
   ],
-  "lastOfficialOverrideReviewedAt": "2026-12-11T20:57:22Z"
+  "lastOfficialOverrideReviewedAt": "2026-12-15T20:57:28Z"
 }
