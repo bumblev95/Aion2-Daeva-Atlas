@@ -1030,7 +1030,133 @@
           "directVerificationPending": true
         }
       }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-12-16",
+      "effectiveAfter": "2026-12-16T07:30:00+09:00",
+      "reviewedAt": "2026-12-16T08:55:09Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b219538b91033e0fd946860",
+      "sourceUpdatedAt": "2026-12-15T21:23:13.893Z",
+      "sourceHash": "8fc828c51c24bf82dae634db8a9c6f8eedfea3b2f857d9470e85b52c3938f008",
+      "calculationState": "KR-only official cooldown fix live after the completed December 16 maintenance; direct in-game verification remains pending; source revision only delays achievement backfill and does not change the stated 45→30 cooldown; not applied to Global/NA, historical observations, rankings or final tiers",
+      "skills": {
+        "siphon": {
+          "beforeCooldownSeconds": 45,
+          "cooldownSeconds": 30,
+          "officialFixLive": true,
+          "directVerificationPending": true
+        }
+      }
+    },
+    {
+      "region": "NA",
+      "effectiveAt": "2026-12-16",
+      "reviewedAt": "2026-12-16T08:59:19Z",
+      "source": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2",
+      "sourceUpdatedAt": "2026-12-16T08:00:18.731Z",
+      "sourceHash": "0f31a0bf91aec4f93987fb36b78c8409d091011ed2bfd08e5a443d32b334a16a",
+      "calculationState": "NA December 16 explicit class inputs recorded separately; live maintenance completion and client reproduction remain pending; Brawler has no compatible official skill-ID dataset yet; mode-only buffs, historical observations, rankings and final tiers remain unchanged",
+      "skills": {
+        "ruinous-blow": {
+          "approximatePveDamageChangePercent": 20,
+          "beforeMpCost": 250,
+          "mpCost": 100
+        },
+        "experienced-counterstrike": {
+          "beforePveBoostPercentAtLevel1": 5.4,
+          "pveBoostPercentAtLevel1": 0.4,
+          "pveBoostPercentPerLevel": 0.4
+        },
+        "zikels-blessing": {
+          "beforeCooldownSeconds": 120,
+          "cooldownSeconds": 60
+        },
+        "judgment": {
+          "approximatePveDamageChangePercent": 30,
+          "approximatePvpDamageChangePercent": 10,
+          "beforeCooldownSeconds": 5,
+          "cooldownSeconds": 7,
+          "maxConsecutiveUses": 3
+        },
+        "punishing-strike": {
+          "approximatePveDamageChangePercent": -10
+        },
+        "ambush": {
+          "beforeCooldownSeconds": 10,
+          "cooldownSeconds": 15
+        },
+        "insignia-explosion": {
+          "beforeCooldownSeconds": 10,
+          "cooldownSeconds": 5,
+          "beforeMpCost": 200,
+          "mpCost": 100,
+          "beforeFiveInsigniaPvePercent": 160,
+          "fiveInsigniaPvePercent": 250
+        },
+        "tempest-shot": {
+          "approximatePveDamageChangePercent": -25
+        },
+        "burst-arrow": {
+          "approximatePveDamageChangePercent": 100,
+          "beforeCooldownSeconds": 20,
+          "cooldownSeconds": 15,
+          "resonanceAllElementDamageBoostPercent": 20,
+          "resonanceDurationSeconds": 5
+        },
+        "bow-of-blessing": {
+          "beforeCooldownSeconds": 120,
+          "cooldownSeconds": 60
+        },
+        "winters-shackles": {
+          "approximatePveDamageChangePercent": 250,
+          "beforeCooldownSeconds": 40,
+          "cooldownSeconds": 45
+        },
+        "bittercold-wind": {
+          "fixedHitCount": 20,
+          "durationChangePercent": -50,
+          "totalHitsAndDamageUnchanged": true
+        },
+        "summon-regular-spirit": {
+          "beforeCooldownSeconds": 15,
+          "cooldownSeconds": 10
+        },
+        "elemental-fusion": {
+          "approximatePveDamageChangePercent": -35,
+          "spiritDescentDamageBoostPercent": 100
+        },
+        "spirits-descent": {
+          "allElementDamageBoostPercentAtLevel1": 5.3,
+          "allElementDamageBoostPercentPerLevel": 0.3
+        },
+        "storm-spell": {
+          "attackPercent": 10,
+          "durationSecondsAtBaseLevel": 10,
+          "durationSecondsPerSkillLevel": 0.5,
+          "healBoostPercentWhileActive": 0
+        },
+        "power-of-the-storm": {
+          "beforePartyCombatSpeedPercent": 20,
+          "partyCombatSpeedPercent": 10
+        },
+        "undefeated-mantra": {
+          "beforePveBoostAndTolerancePercentAtLevel1": 10.5,
+          "pveBoostAndTolerancePercentAtLevel1": 5.5,
+          "pveBoostAndTolerancePercentPerLevel": 0.5
+        },
+        "healing-enhancement": {
+          "beforeHealBoostPercentAtLevel1": 22.4,
+          "healBoostPercentAtLevel1": 15.4,
+          "healBoostPercentPerLevel": 0.4
+        },
+        "light-of-protection": {
+          "beforePveBoostAndTolerancePercentAtLevel1": 10.5,
+          "pveBoostAndTolerancePercentAtLevel1": 5.5,
+          "pveBoostAndTolerancePercentPerLevel": 0.5
+        }
+      }
     }
   ],
-  "lastOfficialOverrideReviewedAt": "2026-12-15T20:57:28Z"
+  "lastOfficialOverrideReviewedAt": "2026-12-16T08:59:19Z"
 }

@@ -9,7 +9,7 @@ E=lambda value:html.escape(str(value),quote=True)
 CLASS_INFO={c['id']:c for c in CLASSES}
 CLASS_INFO.update({
     'all':dict(id='all',ko='공통',en='All classes',icon='swords',color='#b3bdd2'),
-    'brawler':dict(id='brawler',ko='권성',en='Brawler · KR',icon='swords',color='#edb581'),
+    'brawler':dict(id='brawler',ko='권성',en='Brawler',icon='swords',color='#edb581'),
 })
 LABELS={'buff':('Buff','버프'),'nerf':('Nerf','너프'),
         'adjustment':('Adjustment','조정'),'fix':('Bug fix','버그 수정'),

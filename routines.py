@@ -6,7 +6,7 @@ Keep daily-expiry, replenishing counters and weekly-reset entries separate.
 from html import escape as e
 from progression import gateway as growth_gateway
 
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-16'
 
 SOURCES = {
     'inven': (('Inven · daily and weekly activities', '인벤 · 일일·주간 콘텐츠'),
@@ -73,6 +73,10 @@ SOURCES = {
                 'https://aion2.plaync.com/en-us/board/update/view?articleId=6b18b3763a907c0a3cccdf15',
                 ('Official NA patch; temporary Odyle Energy-to-bound-Kina recipes through Dec 15 23:00 PST / Dec 16 08:00 CET.',
                  '북미 공식 패치 · 12월 15일 23:00 PST / 16일 08:00 CET까지 오드 에너지→귀속 키나 기간 레시피.')),
+    'kr-dec16-expiry': (('NC · KR Chapter 1 first-half item expiry', 'NC · 한국 Chapter 1 전반부 아이템 만료'),
+                        'https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6820bb701661b6444b4d892f',
+                        ('Official KR notice, Dec 16, 2026; the tooltip expiry on each item is authoritative.',
+                         '한국 공식 공지 · 2026.12.16. 각 아이템 툴팁의 유효기간이 최종 기준.')),
 }
 
 
@@ -172,6 +176,12 @@ ACTIVITIES = [
              ('Convert only the bound energy you will not need for reward claims before the recipe is removed.', '레시피 삭제 전 보상 수령에 쓰지 않을 각인 오드만 변환'),
              ('NA only and temporary. Verify the item binding, output preview, available quantity and removal countdown before confirming.', '북미 전용 기간 레시피입니다. 확정 전 아이템 귀속·결과 미리보기·변환 가능 수량·삭제 시각을 확인하세요.'),
              ['na-dec8']),
+    activity('kr-chapter1-expiry', 'optional', ('KR · use expiring Chapter 1 items', '한국 · Chapter 1 만료 아이템 사용'),
+             ('Before Dec 23 05:00 KST when the individual tooltip expires', '개별 툴팁 만료 시각인 12월 23일 05:00 KST 전'),
+             ('Examples include Odyle Energy, Stigma, content tickets, Rift Stones, Festival keys and challenge tickets.', '예시: 오드 에너지·성흔·콘텐츠 이용권·균열석·페스타 열쇠·도전권'),
+             ('Spend or convert items that actually show this expiry before the Chapter 1 first-half close.', 'Chapter 1 전반부 종료 전에 실제로 해당 유효기간이 표시된 아이템을 사용하거나 변환'),
+             ('KR only. The published list is partial and same-named items can have different expiry dates; check every item tooltip instead of deleting or spending by name alone.', '한국 전용입니다. 공개 목록은 일부 예시이며 같은 이름도 획득 시점에 따라 만료일이 다를 수 있습니다. 이름만 보고 처분하지 말고 각 아이템 툴팁을 확인하세요.'),
+             ['kr-dec16-expiry']),
     activity('shop', 'weekly', ('Weekly shop stock', '주간 상점 재고'),
              ('Shop-specific reset · membership items may be restricted', '상점별 갱신 · 멤버십 상품은 이용 조건 있음'),
              ('Energy, challenge tickets or pet materials, depending on the shop.', '상점에 따라 오드·도전권·펫 재료'),
