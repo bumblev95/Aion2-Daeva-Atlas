@@ -1,0 +1,1162 @@
+{
+  "reviewedAt": "2026-12-02T08:30:37Z",
+  "region": "Global",
+  "scope": "Global base-1 tooltips plus source-bound NA and KR official overrides; not a final build snapshot",
+  "source": "https://metabot.gg/en/aion-2/skills",
+  "baseReviewedAt": "2026-10-07",
+  "officialOverrides": [
+    {
+      "region": "NA",
+      "effectiveAt": "2026-10-28",
+      "reviewedAt": "2026-10-28T08:49:42Z",
+      "source": "https://aion2.plaync.com/en-us/board/update/view?articleId=6ae19668577e8c01355e0210",
+      "sourceHash": "d9c652647a7b76997da54a193ae5e0c38c1d67842437fb17be46651ea2a8f794",
+      "skills": {
+        "heightened-sixth-sense": {
+          "hpBySkillLevel": {
+            "5": 1000,
+            "10": 2000,
+            "20": 4000
+          }
+        },
+        "illusive-clone": {
+          "beforeCooldownSeconds": 90,
+          "cooldownSeconds": 60
+        }
+      }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-11-11",
+      "reviewedAt": "2026-11-14T08:38:50Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6af370b8577e8c01355e047b",
+      "sourceHash": "a8d3b7503679b6c0f9b921c0ab6b2d1d1e2d95fc2468c07c3a933ce49f011d7a",
+      "calculationState": "region-scoped inputs recorded; not applied to the incompatible Global base or historical rankings",
+      "skills": {
+        "zikels-blessing": {
+          "beforeCooldownSeconds": 120,
+          "cooldownSeconds": 60
+        },
+        "shield-smite": {
+          "beforeCooldownSeconds": 10,
+          "cooldownSeconds": 7
+        },
+        "judgment": {
+          "beforeCooldownSeconds": 5,
+          "cooldownSeconds": 3,
+          "maxConsecutiveUses": 3,
+          "pveDamageChangePercent": -10
+        },
+        "warding-strike": {
+          "beforeCooldownSeconds": 30,
+          "cooldownSeconds": 45
+        },
+        "doom-shield": {
+          "beforeCooldownSeconds": 30,
+          "cooldownSeconds": 45
+        },
+        "insignia-explosion": {
+          "beforeCooldownSeconds": 10,
+          "cooldownSeconds": 5,
+          "beforeMpCost": 200,
+          "mpCost": 100,
+          "pveDamageByStacksPercent": {
+            "1": 110,
+            "2": 140,
+            "3": 190,
+            "4": 260,
+            "5": 500
+          }
+        },
+        "evasion-stance": {
+          "beforeCooldownSeconds": 20,
+          "cooldownSeconds": 10,
+          "beforeDurationSeconds": 2,
+          "durationSeconds": 1
+        },
+        "drill-dart": {
+          "beforeCooldownSeconds": 5,
+          "cooldownSeconds": 4
+        },
+        "bow-of-blessing": {
+          "beforeCooldownSeconds": 120,
+          "cooldownSeconds": 60
+        },
+        "winters-shackles": {
+          "pveDamageChangePercent": 250,
+          "pvpDamageChangePercent": 5
+        },
+        "cold-storm": {
+          "beforeCooldownSeconds": 60,
+          "cooldownSeconds": 45
+        },
+        "fire-wall": {
+          "beforeCooldownSeconds": 60,
+          "cooldownSeconds": 45,
+          "summonAttackCooldownChangePercent": -50
+        },
+        "summon-fire-spirit": {
+          "beforeCooldownSeconds": 15,
+          "cooldownSeconds": 30
+        },
+        "summon-water-spirit": {
+          "beforeCooldownSeconds": 15,
+          "cooldownSeconds": 30
+        },
+        "summon-earth-spirit": {
+          "beforeCooldownSeconds": 15,
+          "cooldownSeconds": 30
+        },
+        "summon-wind-spirit": {
+          "beforeCooldownSeconds": 15,
+          "cooldownSeconds": 30
+        },
+        "elemental-fusion": {
+          "pveDamageChangePercent": -35,
+          "spiritDescentPveDamageChangePercent": 100,
+          "spiritDescentPvpDamageChangePercent": 50
+        }
+      },
+      "sourceUpdatedAt": "2026-11-14T00:19:14.815Z"
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-11-11",
+      "reviewedAt": "2026-11-12T08:50:53Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6af3ea98553a6c1fba041803",
+      "sourceUpdatedAt": "2026-11-12T02:26:40.110Z",
+      "sourceHash": "f47a6238d4d9fc089a947c2731106be9171992f7dbf6ac80b53000f06947b441",
+      "calculationState": "KR emergency-maintenance inputs recorded separately; not applied to the incompatible Global base or historical rankings",
+      "skills": {
+        "rending-blow": {
+          "beforeMpCost": 120,
+          "mpCost": 50,
+          "specializations": {
+            "5": {
+              "before": "Restore 50 MP on Critical Hit",
+              "afterCooldownReductionSkill": "ruinous-blow",
+              "cooldownReductionSeconds": 1
+            }
+          }
+        },
+        "keen-strike": {
+          "specializations": {
+            "4": {
+              "beforeCooldownReductionSkill": "ruinous-blow",
+              "afterCooldownReductionSkill": "aerial-snare",
+              "cooldownReductionSeconds": 1
+            }
+          }
+        },
+        "ruinous-blow": {
+          "beforeFrenzyDurationSeconds": 7,
+          "frenzyDurationSeconds": 9
+        }
+      },
+      "unmatchedSkillInputs": {
+        "weapon-block": {
+          "officialNameKo": "무기 막기",
+          "specialization": 3,
+          "beforeFrenzyDurationSeconds": 3,
+          "frenzyDurationSeconds": 5,
+          "reason": "The official label is not present in the current 280-skill Global base snapshot, so it is preserved without attaching it to a guessed skill ID."
+        }
+      }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-11-13",
+      "reviewedAt": "2026-11-13T08:40:09Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6af65300b0586e28ebc4aaa6",
+      "sourceUpdatedAt": "2026-11-13T00:01:00.261Z",
+      "sourceHash": "c64838c40eb37629e56b435267a81778b9864ae9acafec8b1dc9652fd97d2402",
+      "calculationState": "KR November 13 inputs recorded separately; not applied to the incompatible Global base or historical rankings",
+      "skills": {
+        "ruinous-blow": {
+          "beforeCooldownSeconds": 40,
+          "cooldownSeconds": 60,
+          "specialization3BeforeChargeSeconds": 20,
+          "specialization3ChargeSeconds": 30,
+          "beforeFrenzyDurationSeconds": 9,
+          "frenzyDurationSeconds": 10,
+          "beforeMpCost": 250,
+          "mpCost": 100
+        },
+        "aerial-snare": {
+          "beforeMpCost": 150,
+          "mpRestore": 150
+        },
+        "mocking-blade": {
+          "beforeMpCost": 200,
+          "mpRestore": 100
+        },
+        "shield-smite": {
+          "beforeJudgmentActivationSeconds": 3,
+          "judgmentActivationSeconds": 5
+        },
+        "doom-shield": {
+          "beforeJudgmentActivationSeconds": 3,
+          "judgmentActivationSeconds": 5
+        },
+        "judgment": {
+          "specialization3And5BeforeInputSeconds": 1,
+          "specialization3And5InputSeconds": 1.5,
+          "specialization3BeforeConsecutiveDamagePercent": [
+            20,
+            50,
+            100,
+            200
+          ],
+          "specialization3ConsecutiveDamagePercent": [
+            50,
+            100,
+            150,
+            200
+          ],
+          "specialization5BeforePowerTriggerUses": 5,
+          "specialization5PowerTriggerUses": 3
+        },
+        "shield-of-protection": {
+          "specialization3Before": "Attack power increase on successful block",
+          "specialization3After": "Reset Judgment cooldown and activate Judgment for 5s on successful block"
+        },
+        "savage-roar": {
+          "beforeMpCost": 120,
+          "mpCost": 50,
+          "pveDamageChangePercent": 40,
+          "pvpDamageChangePercent": 30
+        },
+        "insignia-explosion": {
+          "beforeCooldownSeconds": 5,
+          "cooldownSeconds": 3
+        },
+        "savage-fang": {
+          "beforeInsigniaGain": 3,
+          "insigniaGain": 5
+        },
+        "burst-arrow": {
+          "specialization5BeforeCooldownResetChancePercent": 35,
+          "specialization5ResonanceDurationIncreaseSeconds": 2,
+          "resonanceTrigger": "on use while in Precision"
+        },
+        "bittercold-wind": {
+          "castDurationChangePercent": -50,
+          "hitCountAndDamage": "unchanged",
+          "specialization1And5CooldownReductionOnCastSeconds": 20
+        },
+        "element-enhancement": {
+          "beforeCooldownSeconds": 60,
+          "cooldownSeconds": 45
+        },
+        "cold-shock": {
+          "specialization4Before": "Earth Tremor hit grants 5% Attack, stacking twice",
+          "specialization4After": "Earth Tremor hit grants 10% Attack"
+        },
+        "dimensional-control": {
+          "cooldownSeconds": 30,
+          "summonedSpiritRequired": false,
+          "spiritCombatSpeedIncreasePercent": 100,
+          "spiritCombatSpeedDurationSeconds": 7
+        },
+        "summon-fire-spirit": {
+          "beforeCooldownSeconds": 30,
+          "cooldownSeconds": 10
+        },
+        "summon-water-spirit": {
+          "beforeCooldownSeconds": 30,
+          "cooldownSeconds": 10
+        },
+        "summon-earth-spirit": {
+          "beforeCooldownSeconds": 30,
+          "cooldownSeconds": 10
+        },
+        "summon-wind-spirit": {
+          "beforeCooldownSeconds": 30,
+          "cooldownSeconds": 10
+        },
+        "summon-ancient-spirit": {
+          "specialization2Before": "Spirit Descent ×1.5 for 6s",
+          "specialization2CooldownReductionSeconds": 30,
+          "beforeSpiritDescentDurationSeconds": 6,
+          "spiritDescentDurationSeconds": 10
+        }
+      },
+      "unmatchedSkillInputs": {
+        "assassin-savage-chain": {
+          "officialNamesKo": [
+            "맹수의 후려치기",
+            "맹수의 뒷발차기"
+          ],
+          "reason": "Chain children are not independent IDs in the current Global base snapshot; the official changes are preserved in the hash-bound patch review."
+        },
+        "brawler": {
+          "officialNamesKo": [
+            "회전각",
+            "철산고",
+            "폭주",
+            "지면 강타",
+            "질풍격",
+            "전력",
+            "분신"
+          ],
+          "reason": "Brawler is KR-only in the current catalog, so numeric and specialization inputs are preserved without guessed Global IDs."
+        }
+      }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-11-14",
+      "reviewedAt": "2026-11-14T08:38:50Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6af77a507d773f10fbeb07f9",
+      "sourceUpdatedAt": "2026-11-13T21:01:00.244Z",
+      "sourceHash": "ff91677012c8b856d45261aaea7217b092ce2b66f993122061c1251ebb061ccf",
+      "calculationState": "KR November 14 inputs recorded separately; not applied to the incompatible Global base, NA PvE, historical observations or rankings",
+      "skills": {
+        "wave-armor": {
+          "beforeCooldownSeconds": 60,
+          "cooldownSeconds": 30
+        },
+        "punishment": {
+          "beforeCastType": "charging",
+          "castType": "instant"
+        },
+        "ambush": {
+          "beforeCooldownSeconds": 10,
+          "cooldownSeconds": 15,
+          "killingIntentDurationSeconds": 3,
+          "killingIntentCrushingBlowPercent": 5,
+          "beforeStaggerPoints": 7,
+          "staggerPoints": 10,
+          "specialization1RearDamagePercent": 20
+        },
+        "heart-gore": {
+          "beforeConsecutiveUses": 1,
+          "consecutiveUses": 3,
+          "beforeKillingIntentDamagePercent": 70,
+          "killingIntentDamagePercent": 150,
+          "specialization2BeforeRearDamagePercent": 20,
+          "specialization2RearDamagePercent": 30
+        },
+        "insignia-explosion": {
+          "beforeCooldownSeconds": 3,
+          "cooldownSeconds": 7,
+          "fiveInsigniaHeartGoreReset": true,
+          "specialization3InsigniasRetained": 2,
+          "specialization5AmbushCooldownReductionSeconds": 2
+        },
+        "savage-fang": {
+          "pveDamageChangePercent": 20,
+          "specialization1KillingIntentDurationSeconds": 5
+        },
+        "exploit-weakness": {
+          "cloneInsigniaGain": 1
+        },
+        "tempest-shot": {
+          "beforeMpCost": 120,
+          "mpCost": 70
+        },
+        "marking-shot": {
+          "precisionBeforeStatusAccuracyPercent": 20,
+          "precisionStatusAccuracyPercent": 0
+        },
+        "snare-shot": {
+          "shackleDurationSeconds": 3,
+          "shackleStatusResistancePercent": -30,
+          "specialization1MpCostRemoved": true,
+          "specialization1MpRestore": 200
+        },
+        "explosion-trap": {
+          "specialization3Before": "Delayed extra damage after 3s",
+          "specialization3After": "Remove protective shield"
+        },
+        "arrow-scattershot": {
+          "pvpDamageChangePercent": -30,
+          "specialization1BeforeLifeStealPercent": 5,
+          "specialization1LifeStealPercent": 1.5
+        },
+        "hellfire": {
+          "fireEnergyDurationSeconds": 5,
+          "fireEnergyDamageChangePercent": 150
+        },
+        "wish-of-concentration": {
+          "specialization5AllSkillCooldownReductionSeconds": 10
+        },
+        "bittercold-wind": {
+          "specialization1MaxDamageChangePercent": 20,
+          "specialization5FreezingCooldownReductionSeconds": 20
+        },
+        "winters-shackles": {
+          "beforeCooldownSeconds": 40,
+          "cooldownSeconds": 45,
+          "specialization3BeforeWinterShardStacks": 2,
+          "specialization3WinterShardStacks": 1,
+          "specialization5CooldownReductionSeconds": 15
+        },
+        "element-enhancement": {
+          "beforeCooldownSeconds": 45,
+          "cooldownSeconds": 60
+        },
+        "fire-wall": {
+          "beforeCooldownSeconds": 45,
+          "cooldownSeconds": 60
+        },
+        "cold-storm": {
+          "beforeCooldownSeconds": 45,
+          "cooldownSeconds": 60
+        },
+        "condemnation": {
+          "pveDamageChangePercent": 15
+        },
+        "bolt": {
+          "pveDamageChangePercent": 10
+        },
+        "noble-aura": {
+          "specialization5BeforeIncapacitationImmuneDamagePercent": 30,
+          "specialization5IncapacitationImmuneDamagePercent": 50
+        },
+        "dark-crush": {
+          "pveDamageChangePercent": 7
+        },
+        "burst-arrow": {
+          "beforeActivationCondition": [
+            "Slow",
+            "Root"
+          ],
+          "activationCondition": [
+            "Shackle"
+          ]
+        },
+        "rooting-eye": {
+          "beforeTriggerCondition": [
+            "Slow",
+            "Root"
+          ],
+          "triggerCondition": [
+            "Shackle"
+          ]
+        }
+      },
+      "unmatchedSkillInputs": {
+        "brawler-rage": {
+          "officialNameKo": "격노",
+          "beforeDurationSeconds": 15,
+          "durationSeconds": 20,
+          "reason": "Brawler is KR-only in the current catalog, so the official duration is preserved without a guessed Global ID."
+        },
+        "chanter-piercing-chain": {
+          "officialNameKo": "관통쇄",
+          "pveDamageChangePercent": 7,
+          "reason": "Piercing Chain has no independent compatible ID in the current Global base snapshot; the paired Dark Strike Chain input is recorded under dark-crush."
+        },
+        "storm-order": {
+          "officialNameKo": "폭풍의 주문",
+          "amplificationType": "weapon damage",
+          "level1AmplificationPercent": 10.5,
+          "perLevelAmplificationPercent": 0.5,
+          "specialization2BeforePerfectPercent": 4,
+          "specialization2PerfectPercent": 10,
+          "specialization4BeforeAttackPercent": 3,
+          "specialization4AttackPercent": 7,
+          "specialization5BeforeCrushingBlowPercent": 2,
+          "specialization5CrushingBlowPercent": 5,
+          "reason": "Storm Order is a newer KR skill with no compatible ID in the current Global base snapshot."
+        }
+      }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-11-18",
+      "reviewedAt": "2026-11-18T08:31:23Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6afcab38ebccad0e4b5bad5f",
+      "sourceUpdatedAt": "2026-11-17T20:57:10.970Z",
+      "sourceHash": "62da07d60d2127cccc89dc7a6904aeebab661e7e25a8f8e217b454950adf2ac5",
+      "calculationState": "KR November 18 inputs recorded separately; not applied to the incompatible Global base, NA PvE, historical observations or rankings",
+      "skills": {
+        "ruinous-blow": {
+          "beforeCooldownSeconds": 60,
+          "cooldownSeconds": 40,
+          "specialization3BeforeChargeSeconds": [
+            60,
+            30
+          ],
+          "specialization3ChargeSeconds": [
+            40,
+            40
+          ]
+        },
+        "focused-block": {
+          "specialization3BeforeFrenzyDurationSeconds": 5,
+          "specialization3FrenzyDurationSeconds": 10
+        },
+        "shield-smite": {
+          "judgmentCooldownReset": true
+        },
+        "judgment": {
+          "beforeCooldownSeconds": 3,
+          "cooldownSeconds": 7,
+          "baseDamageChangePercent": 50,
+          "specialization3BeforeConsecutiveDamagePercent": [
+            50,
+            100,
+            150,
+            200
+          ],
+          "specialization3ConsecutiveDamagePercent": [
+            25,
+            50,
+            75,
+            100
+          ]
+        },
+        "punishment": {
+          "beforeConditionalBonus": "Extra damage while Judgment’s Authority is active",
+          "conditionalBonusRemoved": true
+        },
+        "quick-slice": {
+          "pveDamageChangePercent": 10
+        },
+        "savage-roar": {
+          "pveDamageChangePercent": -20,
+          "pvpDamageChangePercent": -20
+        },
+        "ambush": {
+          "beforeKillingIntentDurationSeconds": 3,
+          "killingIntentDurationSeconds": 5,
+          "killingIntentMaxStacks": 3,
+          "beforeCrushingBlowPercent": 5,
+          "crushingBlowPercentPerStack": 3,
+          "rapidRepeatIssueMitigated": true
+        },
+        "heart-gore": {
+          "beforeKillingIntentDamagePercent": 150,
+          "killingIntentDamagePercent": 80
+        },
+        "insignia-explosion": {
+          "beforeCooldownSeconds": 7,
+          "cooldownSeconds": 5,
+          "beforeDamageByInsigniasPercent": [
+            10,
+            40,
+            90,
+            160,
+            400
+          ],
+          "damageByInsigniasPercent": [
+            10,
+            30,
+            60,
+            100,
+            250
+          ]
+        },
+        "spinning-strike": {
+          "pveDamageChangePercent": 10
+        },
+        "deadshot": {
+          "pveDamageChangePercent": 15
+        },
+        "snare-shot": {
+          "effectRestoredToSlow": true,
+          "specialization1Before": "Remove MP cost and restore 200 MP on hit",
+          "specialization1MoveSpeedReductionIncreasePercent": 20
+        },
+        "marking-shot": {
+          "precisionTrigger": "on use",
+          "precisionCriticalHit": 300,
+          "precisionAllElementDamageAmplificationPercent": 5
+        },
+        "burst-arrow": {
+          "activationCondition": [
+            "Precision"
+          ],
+          "pveDamageChangePercent": 100,
+          "pvpDamageChangePercent": 30,
+          "precisionConditionalDamageRemoved": true,
+          "resonanceTrigger": "on use"
+        },
+        "explosive-arrow": {
+          "arrowScattershotActivationTrigger": "on use while Resonance is active"
+        },
+        "rooting-eye": {
+          "triggerCondition": [
+            "Slow",
+            "Root"
+          ]
+        },
+        "earths-retribution": {
+          "pveDamageChangePercent": 20
+        },
+        "judgment-thunder": {
+          "pveDamageChangePercent": 5
+        },
+        "divine-aura": {
+          "pveDamageChangePercent": 10
+        },
+        "condemnation": {
+          "pveDamageChangePercent": 15
+        }
+      },
+      "unmatchedSkillInputs": {
+        "assassin-chain-children": {
+          "officialNamesKo": [
+            "절혼 베기",
+            "쾌속 베기",
+            "맹수의 뒷발차기"
+          ],
+          "quickSliceChainPveDamageChangePercent": 10,
+          "savageChainPveDamageChangePercent": -20,
+          "savageChainPvpDamageChangePercent": -20,
+          "reason": "Chain children are not independent compatible IDs in the current Global base snapshot."
+        },
+        "brawler": {
+          "officialNamesKo": [
+            "연격",
+            "중격",
+            "강격",
+            "질풍격",
+            "연환권",
+            "회전각",
+            "태풍 연타",
+            "승천타",
+            "폭렬권"
+          ],
+          "reason": "Brawler is KR-only in the current catalog; numeric resource, life-steal, reset and cooldown-reduction inputs remain hash-bound without guessed Global IDs."
+        },
+        "storm-order": {
+          "officialNameKo": "폭풍의 주문",
+          "beforeAmplificationType": "weapon damage",
+          "amplificationType": "attack",
+          "durationIncreaseSecondsPerSkillLevel": 0.5,
+          "specialization3BeforeDurationIncreaseSeconds": 2,
+          "specialization3WeaponDamageIncreasePercent": 10,
+          "specialization4BeforeAttackIncreasePercent": 7,
+          "specialization4AttackIncreasePercent": 10,
+          "reason": "Storm Order has no compatible ID in the current Global base snapshot."
+        },
+        "cleric-chain-children": {
+          "officialNamesKo": [
+            "뇌전",
+            "방전",
+            "천벌"
+          ],
+          "earthRetributionChainPveDamageChangePercent": 20,
+          "judgmentThunderChainPveDamageChangePercent": 5,
+          "reason": "Chain children are not independent compatible IDs in the current Global base snapshot."
+        }
+      }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-11-25",
+      "reviewedAt": "2026-11-24T20:23:23Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b05e5b8fc9aef09c918ece8",
+      "sourceUpdatedAt": "2026-11-24T19:30:54.008Z",
+      "sourceHash": "efa4182eeb2cf234ba7c598bb0859f94a99dc9a581931981c590672aacf89401",
+      "calculationState": "KR November 25 inputs recorded separately; not applied to the incompatible Global base, NA PvE, historical observations or rankings",
+      "skills": {
+        "ambush": {
+          "beforeKillingIntentDurationSeconds": 5,
+          "killingIntentDurationSeconds": 7,
+          "beforeCrushingBlowPercentPerStack": 3,
+          "crushingBlowPercentPerStack": 2,
+          "cancelsCurrentSkillOnInput": true
+        },
+        "savage-fang": {
+          "specialization1BeforeKillingIntentDurationSeconds": 5,
+          "specialization1KillingIntentDurationSeconds": 7,
+          "specialization1BeforeCrushingBlowPercentPerStack": 3,
+          "specialization1CrushingBlowPercentPerStack": 2
+        },
+        "ruinous-blow": {
+          "cancelsCurrentSkillOnInput": true
+        },
+        "explosive-arrow": {
+          "specialization5MultiTargetCooldownReductionStackingFixed": true
+        },
+        "dimensional-control": {
+          "unspecializedNpcMoveSpeedReductionRestored": true
+        }
+      },
+      "unmatchedSkillInputs": {
+        "brawler-ground-slam": {
+          "officialNameKo": "지면 강타",
+          "cancelsCurrentSkillOnInput": true,
+          "specialization2UseIssueFixed": true,
+          "reason": "Brawler is KR-only in the current catalog; no compatible Global skill ID or unpublished numeric value is invented."
+        },
+        "storm-order": {
+          "officialNameKo": "폭풍의 주문",
+          "specialization5IncorrectDisplayedCrushingBlowPercent": 10,
+          "correctedValuePublished": false,
+          "reason": "The source confirms a tooltip error but does not publish the corrected value, so no numeric combat input is recorded."
+        }
+      }
+    },
+    {
+      "region": "NA",
+      "effectiveAt": "2026-11-25",
+      "reviewedAt": "2026-11-25T20:21:05Z",
+      "source": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0695806b68bef8bae9148e",
+      "sourceUpdatedAt": "2026-11-25T15:16:04.958Z",
+      "sourceHash": "52b79b0084ca326cec94b2daed2ed0fe1871e64d3c347a289831400a81d09efb",
+      "calculationState": "NA November 25 exact inputs recorded separately; approximate Templar PvP reductions remain descriptive and nothing is applied to KR, historical observations, rankings or final tiers",
+      "skills": {
+        "judgment": {
+          "approximatePvpDamageChangePercent": -5,
+          "specialization2ApproximateImpactTargetPvpBonusChangePercent": -10,
+          "specialization3ApproximateOnHitPvpBonusChangePercent": -10,
+          "exactCoefficientPendingClientVerification": true
+        },
+        "marking-shot": {
+          "specialization1BeforePerfectChancePercent": 5,
+          "specialization1PerfectChancePercent": 10
+        },
+        "bow-of-blessing": {
+          "beforeCooldownSeconds": 120,
+          "cooldownSeconds": 90
+        },
+        "incandescent-blow": {
+          "specialization5Before": "Ignores Block and Evasion and lands as Multi-Hit",
+          "specialization5": "Lands as Multi-Hit",
+          "blockAndEvasionBypassRemoved": true
+        },
+        "spinning-strike": {
+          "specialization5Before": "Ignores Block and Evasion and lands as Critical Hit",
+          "specialization5": "Lands as Critical Hit",
+          "blockAndEvasionBypassRemoved": true
+        },
+        "cold-shock": {
+          "specialization4EarthTremorBeforeAttackPercentPerStack": 2,
+          "specialization4EarthTremorBeforeMaxStacks": 5,
+          "specialization4EarthTremorAttackPercent": 10,
+          "specialization4EarthTremorMaxStacks": 1,
+          "specialization4GrantedAttackCannotBeRemovedByBuffRemoval": true
+        },
+        "element-unification": {
+          "beforeCriticalHitDamagePercentAtLevel1": 1.1,
+          "criticalHitDamagePercentAtLevel1": 5.5,
+          "beforeCriticalHitDamagePercentPerLevel": 0.1,
+          "criticalHitDamagePercentPerLevel": 0.5,
+          "stackable": false
+        }
+      }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-12-02",
+      "reviewedAt": "2026-12-02T08:30:37Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b0f20382f6f863e479f6cef",
+      "sourceUpdatedAt": "2026-12-02T00:49:13.529Z",
+      "sourceHash": "99cc94e3995147ae71020b40fa42c2d08da656df9cd480a8461d26ba6e6d101e",
+      "calculationState": "KR December 2 exact class inputs rebound to the revised source after the class section was re-read; Nightmare 50% positional conversion is a mode rule and is not applied to the incompatible Global base, NA PvE, historical observations, rankings or final tiers",
+      "skills": {
+        "ruinous-blow": {
+          "specialization3BeforeChargeSeconds": [
+            40,
+            40
+          ],
+          "specialization3ChargeSeconds": [
+            40,
+            20
+          ]
+        },
+        "overhead-slam": {
+          "specialization5FrenzyTwoStackEnmityChangePercent": 50
+        },
+        "blade-toss": {
+          "lifeAbsorptionReductionPercent": 37.5,
+          "specialization1AdditionalLifeAbsorptionReductionPercent": 12.5
+        },
+        "punishment": {
+          "specialization3BeforeSkillSpeedPercent": 30,
+          "specialization3MultiHitOnHitPercent": 50
+        },
+        "judgment": {
+          "pvpDamageChangePercent": 10,
+          "beforeConsecutiveInputSeconds": 1.5,
+          "consecutiveInputSeconds": 3,
+          "salvationCooldownResetIssueFixed": true
+        },
+        "debilitating-smash": {
+          "specialization3LifeAbsorptionReductionPercent": 37.5
+        },
+        "evasion-contract": {
+          "specialization1BeforeProjectileImmunityChancePercent": 50,
+          "specialization1ProjectileImmunityChancePercent": 25
+        },
+        "apply-poison": {
+          "lifeAbsorptionReductionPercentAtLevel1": 12.5,
+          "lifeAbsorptionReductionPercentPerLevel": 1
+        },
+        "dark-crush": {
+          "pveDamageChangePercent": 5
+        },
+        "incandescent-blow": {
+          "pveDamageChangePercent": 10
+        },
+        "spinning-strike": {
+          "pveDamageChangePercent": 10
+        },
+        "winds-promise": {
+          "pveDamageChangePercent": 20
+        },
+        "barrier-spell": {
+          "beforeMinimumHpPercent": 10,
+          "minimumHpPercent": 40
+        },
+        "recuperation": {
+          "immediateCancelAndUse": true,
+          "specialization5BeforeCooldownReductionSeconds": 3,
+          "specialization5CooldownReductionSeconds": 4
+        },
+        "undefeated-mantra": {
+          "specialization3BeforeMoveSpeedPercent": 10,
+          "specialization3MoveSpeedPercent": 15
+        },
+        "marchutans-wrath": {
+          "specialization3LifeAbsorptionReductionPercent": 50
+        },
+        "mother-natures-breath": {
+          "beforeDurationSeconds": 6,
+          "durationSeconds": 10,
+          "beforeNatureHealingPercent": 25,
+          "natureHealingPercent": 35
+        },
+        "drill-dart": {
+          "lifeAbsorptionReductionPercent": 37.5
+        },
+        "hellfire": {
+          "beforeFireEnergyDurationSeconds": 5,
+          "fireEnergyDurationSeconds": 7
+        },
+        "glacial-smite": {
+          "frozenTargetAdditionalDamagePercent": 150
+        },
+        "winters-shackles": {
+          "frozenTargetAdditionalDamagePercent": 150
+        },
+        "ice-chain": {
+          "specialization4BeforeCooldownReductionSkill": "freezing-explosion",
+          "specialization4CooldownReductionSkill": "winters-shackles",
+          "cooldownReductionSeconds": 1
+        },
+        "firestorm": {
+          "specialization3LifeAbsorptionReductionPercent": 37.5
+        },
+        "cold-snap": {
+          "additionalActivationCondition": "Frostbite",
+          "coldFreezeResistanceReductionPercentPerStack": 3,
+          "coldMaxStacks": 5
+        },
+        "dimensional-control": {
+          "beforeSlowDurationSeconds": 3,
+          "slowDurationSeconds": 10,
+          "specialization2Before": "Delayed extra damage after 3s",
+          "specialization2DurationIncreaseSeconds": 2,
+          "specialization3BeforeMultiHitPercent": 50,
+          "specialization3SkillAccuracy": 300,
+          "specialization5Before": "30% chance of 3s Root",
+          "specialization5": "30% chance of 3s Seal",
+          "intermittentBuffIssueFixed": true
+        },
+        "summon-water-spirit": {
+          "beforeMpRecovery": 20,
+          "mpRecovery": 40
+        },
+        "jointstrike-curse": {
+          "lifeAbsorptionReductionPercent": 37.5
+        },
+        "spirit-revitalization": {
+          "summonAncientSpiritBeforeCooldownReductionBaseChancePercent": 11,
+          "summonAncientSpiritCooldownReductionBaseChancePercent": 21
+        },
+        "radiant-recovery": {
+          "immediateCancelAndUse": true,
+          "specialization3BeforeCooldownReductionSeconds": 3,
+          "specialization3CooldownReductionSeconds": 4
+        },
+        "healing-light": {
+          "immediateCancelAndUse": true
+        },
+        "radiant-benediction": {
+          "selfAllElementDamageAmplificationDurationSeconds": 10,
+          "selfAllElementDamageAmplificationPercentAtLevel1": 0.3,
+          "selfAllElementDamageAmplificationPercentPerLevel": 0.3
+        },
+        "voice-of-doom": {
+          "lifeAbsorptionReductionPercent": 50
+        },
+        "heal-block": {
+          "lifeAbsorptionReductionPercentAtLevel1": 26,
+          "lifeAbsorptionReductionPercentPerLevel": 1
+        }
+      },
+      "unmatchedSkillInputs": {
+        "gladiator-upward-strike": {
+          "officialNameKo": "올려 치기",
+          "specialization5FrenzyTwoStackEnmityChangePercent": 50,
+          "reason": "The chain child has no independent compatible ID in the current Global base snapshot."
+        },
+        "brawler-december-2": {
+          "officialNamesKo": [
+            "저지 불가",
+            "지면 강타",
+            "전력",
+            "혈류 차단",
+            "거대한 분노",
+            "집중 막기",
+            "회전각",
+            "승천타",
+            "폭렬권"
+          ],
+          "reason": "Brawler is KR-only in the current catalog, so exact values remain in the hash-bound patch review without guessed Global IDs."
+        },
+        "chanter-chain-children": {
+          "officialNamesKo": [
+            "관통쇄",
+            "파열격"
+          ],
+          "pveDamageChangePercent": {
+            "관통쇄": 5,
+            "파열격": 10
+          },
+          "reason": "These chain children have no independent compatible IDs in the current Global base snapshot."
+        }
+      }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-12-09",
+      "reviewedAt": "2026-12-08T20:52:45Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b181c7e2882fec9dc91af86",
+      "sourceUpdatedAt": "2026-12-08T19:30:49.496Z",
+      "sourceHash": "35385d6ed40be49de428e559e494b9c8c9a9f0fceb83abdb0195933d12c0fa0c",
+      "calculationState": "KR December 9 inputs recorded separately; not applied to the incompatible Global base, NA PvE, historical observations or rankings",
+      "skills": {
+        "rage-burst": {
+          "beforeWoundedDurationSeconds": 10,
+          "woundedDurationSeconds": 20,
+          "specialization4Before": {
+            "selfPveDamageBoostPercent": 10,
+            "selfPvpDamageBoostPercent": 5
+          },
+          "specialization4After": {
+            "targetPveDamageToleranceReductionPercent": 10,
+            "targetPvpDamageToleranceReductionPercent": 5,
+            "doesNotStackWith": "Taunt Shrink"
+          }
+        },
+        "ambush-kick": {
+          "specializations": {
+            "2": {
+              "beforeShieldMaxHpPercent": 10,
+              "stealthSeconds": 1
+            },
+            "5": {
+              "beforeShieldMaxHpPercent": 20,
+              "stealthSeconds": 2
+            }
+          }
+        },
+        "supporting-fire": {
+          "shieldMaxHpPercent": 30,
+          "shieldDurationSeconds": 30
+        },
+        "marking-shot": {
+          "activatesSkill": "burst-arrow",
+          "activationTiming": "immediate on use"
+        },
+        "hellfire": {
+          "fireEnergyRemovedAfterUses": 1
+        },
+        "frost-burst": {
+          "pvpDamageChangePercent": 15
+        }
+      },
+      "unmatchedSkillInputs": {
+        "brawler-december-9": {
+          "officialNamesKo": [
+            "연환권",
+            "회전각",
+            "파쇄",
+            "지면 강타",
+            "거대한 분노"
+          ],
+          "pveDamageChangePercent": {
+            "연환권": 10,
+            "회전각": 10,
+            "파쇄": 10
+          },
+          "groundSlamBeforeLifeAbsorptionPercent": 5,
+          "groundSlamLifeAbsorptionPercent": 7,
+          "hugeRageBeforeOutOfCombatRecoveryIntervalSeconds": 2,
+          "hugeRageOutOfCombatRecoveryIntervalSeconds": 3,
+          "reason": "Brawler is KR-only in the current catalog, so official inputs are preserved without guessed Global IDs."
+        }
+      }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-12-09",
+      "reviewedAt": "2026-12-11T20:57:22Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b18c51663a8c19c856b9f06",
+      "sourceUpdatedAt": "2026-12-11T09:22:54.483Z",
+      "sourceHash": "b70adc00f820436cf899b9010f573c1baad690c7887244d1604c28c3aa826684",
+      "calculationState": "KR live known-issue input recorded separately: Siphon currently uses 45s instead of the intended 30s until the announced December 16 fix is verified; not applied to the incompatible Global base, NA PvE, historical observations, rankings or final tiers",
+      "skills": {
+        "siphon": {
+          "intendedCooldownSeconds": 30,
+          "currentBuggedCooldownSeconds": 45,
+          "cooldownSeconds": 45,
+          "fixScheduledFor": "2026-12-16",
+          "fixVerified": false
+        }
+      }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-12-16",
+      "effectiveAfter": "2026-12-16T07:30:00+09:00",
+      "reviewedAt": "2026-12-15T20:57:28Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b219538b91033e0fd946860",
+      "sourceUpdatedAt": "2026-12-15T19:42:38.254Z",
+      "sourceHash": "46372662bceee437af9ab5e698d3c7498d8f692bfb4a9c5379ee8cf7eb9c0c38",
+      "calculationState": "KR-only official cooldown fix scheduled for after December 16 maintenance; direct in-game verification remains pending; not applied to the Global base, NA PvE, historical observations, rankings or final tiers",
+      "skills": {
+        "siphon": {
+          "beforeCooldownSeconds": 45,
+          "cooldownSeconds": 30,
+          "officialFixAnnounced": true,
+          "directVerificationPending": true
+        }
+      }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-12-16",
+      "effectiveAfter": "2026-12-16T07:30:00+09:00",
+      "reviewedAt": "2026-12-16T08:55:09Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b219538b91033e0fd946860",
+      "sourceUpdatedAt": "2026-12-15T21:23:13.893Z",
+      "sourceHash": "8fc828c51c24bf82dae634db8a9c6f8eedfea3b2f857d9470e85b52c3938f008",
+      "calculationState": "KR-only official cooldown fix live after the completed December 16 maintenance; direct in-game verification remains pending; source revision only delays achievement backfill and does not change the stated 45→30 cooldown; not applied to Global/NA, historical observations, rankings or final tiers",
+      "skills": {
+        "siphon": {
+          "beforeCooldownSeconds": 45,
+          "cooldownSeconds": 30,
+          "officialFixLive": true,
+          "directVerificationPending": true
+        }
+      }
+    },
+    {
+      "region": "NA",
+      "effectiveAt": "2026-12-16",
+      "reviewedAt": "2026-12-16T08:59:19Z",
+      "source": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2",
+      "sourceUpdatedAt": "2026-12-16T08:00:18.731Z",
+      "sourceHash": "0f31a0bf91aec4f93987fb36b78c8409d091011ed2bfd08e5a443d32b334a16a",
+      "calculationState": "NA December 16 explicit class inputs recorded separately; live maintenance completion and client reproduction remain pending; Brawler has no compatible official skill-ID dataset yet; mode-only buffs, historical observations, rankings and final tiers remain unchanged",
+      "skills": {
+        "ruinous-blow": {
+          "approximatePveDamageChangePercent": 20,
+          "beforeMpCost": 250,
+          "mpCost": 100
+        },
+        "experienced-counterstrike": {
+          "beforePveBoostPercentAtLevel1": 5.4,
+          "pveBoostPercentAtLevel1": 0.4,
+          "pveBoostPercentPerLevel": 0.4
+        },
+        "zikels-blessing": {
+          "beforeCooldownSeconds": 120,
+          "cooldownSeconds": 60
+        },
+        "judgment": {
+          "approximatePveDamageChangePercent": 30,
+          "approximatePvpDamageChangePercent": 10,
+          "beforeCooldownSeconds": 5,
+          "cooldownSeconds": 7,
+          "maxConsecutiveUses": 3
+        },
+        "punishing-strike": {
+          "approximatePveDamageChangePercent": -10
+        },
+        "ambush": {
+          "beforeCooldownSeconds": 10,
+          "cooldownSeconds": 15
+        },
+        "insignia-explosion": {
+          "beforeCooldownSeconds": 10,
+          "cooldownSeconds": 5,
+          "beforeMpCost": 200,
+          "mpCost": 100,
+          "beforeFiveInsigniaPvePercent": 160,
+          "fiveInsigniaPvePercent": 250
+        },
+        "tempest-shot": {
+          "approximatePveDamageChangePercent": -25
+        },
+        "burst-arrow": {
+          "approximatePveDamageChangePercent": 100,
+          "beforeCooldownSeconds": 20,
+          "cooldownSeconds": 15,
+          "resonanceAllElementDamageBoostPercent": 20,
+          "resonanceDurationSeconds": 5
+        },
+        "bow-of-blessing": {
+          "beforeCooldownSeconds": 120,
+          "cooldownSeconds": 60
+        },
+        "winters-shackles": {
+          "approximatePveDamageChangePercent": 250,
+          "beforeCooldownSeconds": 40,
+          "cooldownSeconds": 45
+        },
+        "bittercold-wind": {
+          "fixedHitCount": 20,
+          "durationChangePercent": -50,
+          "totalHitsAndDamageUnchanged": true
+        },
+        "summon-regular-spirit": {
+          "beforeCooldownSeconds": 15,
+          "cooldownSeconds": 10
+        },
+        "elemental-fusion": {
+          "approximatePveDamageChangePercent": -35,
+          "spiritDescentDamageBoostPercent": 100
+        },
+        "spirits-descent": {
+          "allElementDamageBoostPercentAtLevel1": 5.3,
+          "allElementDamageBoostPercentPerLevel": 0.3
+        },
+        "storm-spell": {
+          "attackPercent": 10,
+          "durationSecondsAtBaseLevel": 10,
+          "durationSecondsPerSkillLevel": 0.5,
+          "healBoostPercentWhileActive": 0
+        },
+        "power-of-the-storm": {
+          "beforePartyCombatSpeedPercent": 20,
+          "partyCombatSpeedPercent": 10
+        },
+        "undefeated-mantra": {
+          "beforePveBoostAndTolerancePercentAtLevel1": 10.5,
+          "pveBoostAndTolerancePercentAtLevel1": 5.5,
+          "pveBoostAndTolerancePercentPerLevel": 0.5
+        },
+        "healing-enhancement": {
+          "beforeHealBoostPercentAtLevel1": 22.4,
+          "healBoostPercentAtLevel1": 15.4,
+          "healBoostPercentPerLevel": 0.4
+        },
+        "light-of-protection": {
+          "beforePveBoostAndTolerancePercentAtLevel1": 10.5,
+          "pveBoostAndTolerancePercentAtLevel1": 5.5,
+          "pveBoostAndTolerancePercentPerLevel": 0.5
+        }
+      }
+    }
+  ],
+  "lastOfficialOverrideReviewedAt": "2026-12-16T08:59:19Z"
+}

@@ -1,0 +1,144 @@
+/* Practical guides: readable references and a distinct entry for each play stage. */
+.growth-guide-links{margin:30px 0 36px}
+.growth-guide-links h2{font-size:21px;line-height:1.6;margin:0 0 15px;color:#dcebe7;word-break:keep-all}
+.growth-guide-links>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.growth-guide-links a{display:block;min-width:0;padding:21px 19px;border:1px solid #436171;border-radius:9px;background:linear-gradient(135deg,#243841,#1c2a3b)}
+.growth-guide-links a:hover{background:#2b414c;border-color:#88b4b3}
+.growth-guide-links a:focus-visible,.growth-gateway:focus-visible{outline:3px solid #ccb7ec;outline-offset:4px}
+.growth-guide-links a>span{display:block;font:11px ui-monospace,monospace;color:#9cc6c4;margin-bottom:11px}
+.growth-guide-links strong{display:block;font-size:16px;line-height:1.6;color:#e4eeeb;margin-bottom:10px;word-break:keep-all}
+.growth-guide-links small{display:block;font-size:12px;line-height:1.85;color:#acc3d1;overflow-wrap:anywhere}
+.growth-gateway{margin:20px 0 27px;flex-wrap:wrap}
+.growth-gateway>span{max-width:75ch}
+.dungeon-reward-brief{margin:20px 0 30px;padding:23px;border:1px solid #52717a;border-radius:10px;background:linear-gradient(130deg,#233a44,#1d2b3b)}
+.dungeon-reward-brief>span{font:11px ui-monospace,monospace;color:#9fc7c7;line-height:1.8}
+.dungeon-reward-brief h2{font-size:21px;line-height:1.6;color:#e2eeea;margin:10px 0}
+.dungeon-reward-brief p{font-size:14px;line-height:1.85;color:#b5cbd8;margin:8px 0}
+.dungeon-reward-brief a{display:inline-flex;align-items:center;min-height:40px;font-size:13px;color:#bcdfd1}
+.dungeon-reward-brief small{display:block;font-size:11px;line-height:1.8;color:#95acbf;margin-top:8px}
+@media(max-width:1200px){.growth-guide-links>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.growth-guide-links>div{grid-template-columns:1fr}.growth-guide-links a{padding:17px 19px}.growth-guide-links strong{margin-bottom:5px}.growth-guide-links a>span{margin-bottom:6px}.dungeon-reward-brief{padding:19px}.growth-gateway strong{font-size:16px}}
+.home-clear .welcome-hero{min-height:245px}
+.home-clear .welcome-copy{padding-top:30px;padding-bottom:30px}
+.home-clear .welcome-copy>p{margin-bottom:0}
+.home-stages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0 32px}
+.home-stage{display:block;padding:24px 27px;border:1px solid #5a5078;border-radius:12px;background:linear-gradient(125deg,#29273e,#1b2030);min-width:0}
+.home-stage.endgame{background:linear-gradient(125deg,#253342,#1b2331);border-color:#446476}
+.home-stage:hover{border-color:#c5b0ed;background:#302e47}
+.home-stage.endgame:hover{border-color:#83c5d4;background:#273947}
+.stage-kicker{font:11px ui-monospace,monospace;color:#c8b5ee;letter-spacing:.04em}
+.endgame .stage-kicker{color:#a4d3df}
+.home-stage h2{font-size:24px;line-height:1.5;margin:8px 0;color:#f0edfa;display:flex;justify-content:space-between;gap:12px}
+.home-stage h2>span{color:#c6b7e8;font-size:20px;font-weight:400}
+.home-stage p{font-size:14px;line-height:1.75;color:#c0c9dd;margin:0 0 13px;word-break:keep-all}
+.stage-detail{font-size:12px;color:#9fabbe;line-height:1.6;display:block}
+.stage-switch{display:flex;gap:5px;flex-wrap:wrap;align-items:center;margin:0 0 24px;padding-bottom:18px;border-bottom:1px solid #32394c}
+.stage-switch>a,.stage-switch>span{display:inline-flex;align-items:center;min-height:42px;padding:8px 18px;border-radius:6px;font-size:14px;line-height:1.5}
+.stage-switch>a{color:#b4c1d8}
+.stage-switch>a:hover{background:#252e40;color:#f0e8ff}
+.stage-switch [aria-current=page]{background:#332d49;color:#eee2ff;font-weight:650}
+.start-reference-heading{margin:0 0 21px}
+.start-reference-heading h2,.start-distinctions h2{font-size:23px;line-height:1.5;letter-spacing:-.025em;margin:0 0 8px;word-break:keep-all}
+.start-reference-heading p{color:#aebbd1;font-size:14px;line-height:1.8;margin:0;max-width:85ch}
+.start-topic-grid,.settings-reference-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.start-topic,.setting-reference{min-width:0;background:#1a2030;border:1px solid #354056;border-radius:11px;padding:24px;scroll-margin-top:180px}
+.start-topic-title,.setting-reference>header{display:flex;gap:12px;align-items:center}
+.start-topic-title>span,.setting-reference>header>span{font:12px ui-monospace,monospace;color:#b8a5da}
+.start-topic h3,.setting-reference h3{font-size:19px;line-height:1.55;margin:0;word-break:keep-all}
+.start-topic p,.setting-reference>p{font-size:14px;line-height:1.85;color:#aebdd4;margin:15px 0 0;word-break:keep-all}
+.start-topic .start-priority{color:#e0e6f3;font-weight:550;margin-top:19px}
+.start-topic .start-caution{padding-top:14px;margin-top:14px;border-top:1px solid #343e53;color:#aebbd1;font-size:13px}
+.start-topic>a,.reference-link{display:inline-flex;align-items:center;min-height:44px;font-size:13px;color:#ceb9f3;margin-top:13px}
+.start-topic>a:hover,.reference-link:hover,.reference-links>a:hover{text-decoration:underline;text-underline-offset:4px}
+.start-distinctions{margin:32px 0 25px}
+.start-distinctions dl{margin:17px 0 0;border-top:1px solid #354056}
+.start-distinctions dl>div{display:grid;grid-template-columns:minmax(180px,1fr) 2.5fr;gap:25px;padding:17px 0;border-bottom:1px solid #30384b}
+.start-distinctions dt{font-size:14px;font-weight:600;color:#ddd6ee}
+.start-distinctions dd{font-size:14px;color:#aebdd4;line-height:1.8;margin:0;word-break:keep-all}
+.setting-reference .setting-path{padding:13px 15px;background:#242b3d;border-radius:7px;color:#e5d6bc;font-size:13px;line-height:1.9;overflow-wrap:anywhere;word-break:normal}
+.setting-path>span{display:block;font-size:10px;color:#9fa9bd;letter-spacing:.05em;margin-bottom:5px}
+.setting-source{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:17px;font-size:12px}
+.setting-source a{display:inline-flex;align-items:center;min-height:36px;color:#baa8dd}
+.setting-source a:first-child{color:#dcc6f9}
+.setting-capture{margin:18px 0 0;border:1px solid #3a4256;border-radius:7px;overflow:hidden;background:#101722}
+.setting-capture>a{display:block;line-height:0}
+.setting-capture img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain}
+.setting-capture figcaption{padding:9px 12px;color:#a0acc1;font-size:11px;line-height:1.65;border-top:1px solid #30394b}
+.reference-scope{color:#9aa9c3;font-size:12px;line-height:1.9;margin:18px 0}
+.reference-section{margin:0 0 36px;scroll-margin-top:95px}
+.reference-table{border:1px solid #354056;border-radius:10px;overflow:hidden;background:#192030}
+.reference-table table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;line-height:1.8}
+.reference-table th,.reference-table td{text-align:left;padding:17px 20px;vertical-align:top;border-bottom:1px solid #303d52;overflow-wrap:anywhere}
+.reference-table thead th{font-size:12px;color:#aab8cf;background:#232c3e;font-weight:500}
+.reference-table th:first-child{width:25%}
+.reference-table th:last-child{width:20%}
+.reference-table tbody th{font-size:14px;font-weight:600;color:#e2def0}
+.reference-table td{color:#b8c6dd}
+.reference-table a{color:#cbb7ef;display:inline-block;min-height:32px}
+.reference-table tr:last-child th,.reference-table tr:last-child td{border-bottom:0}
+.endgame-boss-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.endgame-boss{display:flex;flex-direction:column;min-width:0;padding:22px;border:1px solid #38435a;border-radius:10px;background:#1b2333}
+.endgame-boss:hover{border-color:#9880bc;background:#272b42}
+.endgame-boss>span{color:#a5b4cd;font-size:12px;line-height:1.7}
+.endgame-boss h3{font-size:19px;line-height:1.5;margin:7px 0;word-break:keep-all}
+.endgame-boss p{font-size:13px;line-height:1.8;color:#b3c2da;margin:0 0 17px}
+.endgame-boss b{margin-top:auto;font-size:12px;color:#ccb8f0;font-weight:500}
+.endgame-investment{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.endgame-investment article{border-top:2px solid #7a669d;background:#1b2232;padding:21px}
+.endgame-investment h3{font-size:17px;line-height:1.6;margin:0 0 12px;word-break:keep-all}
+.endgame-investment p{font-size:14px;line-height:1.9;color:#aebdd4;margin:0;word-break:keep-all}
+.endgame-checks{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.endgame-checks li{padding:15px 0 15px 21px;position:relative;font-size:14px;color:#c0cde1;border-bottom:1px solid #354056;line-height:1.8;word-break:keep-all}
+.endgame-checks li:before{content:'•';position:absolute;left:0;color:#c3a8ed}
+.reference-links{display:flex;flex-wrap:wrap;gap:10px 27px;margin-top:20px}
+.reference-links a{display:inline-flex;align-items:center;min-height:44px;font-size:13px;color:#c7b3ee}
+.endgame-gateway{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 24px;margin-top:20px;border:1px solid #486576;border-radius:10px;background:#233240}
+.endgame-gateway strong{font-size:16px;font-weight:600;color:#e1edf4}
+.endgame-gateway span{font-size:13px;color:#b6d1dd}
+.beginner-hub .journey-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}
+[data-practical-guide] :focus-visible,.home-stage:focus-visible{outline:3px solid #c9aff0;outline-offset:4px}
+@media(max-width:1100px){.endgame-boss-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.endgame-investment{grid-template-columns:1fr;gap:12px}.endgame-investment article{padding:19px 22px}.start-topic,.setting-reference{padding:21px}.home-stage{padding:22px}.home-stage h2{font-size:23px}.reference-table th,.reference-table td{padding:15px}.reference-table th:last-child{width:22%}}
+@media(max-width:700px){.home-stages,.start-topic-grid,.settings-reference-grid{grid-template-columns:1fr}.home-stages{gap:12px;margin-top:17px}.home-stage{padding:21px 22px}.home-stage h2{font-size:24px}.home-stage p{margin-bottom:9px}.start-reference-heading h2,.start-distinctions h2{font-size:21px}.start-distinctions dl>div{grid-template-columns:1fr;gap:6px;padding:16px 0}.endgame-gateway{align-items:flex-start;flex-direction:column;gap:7px}.endgame-checks{grid-template-columns:1fr}.endgame-boss-grid{gap:11px}.endgame-boss{padding:18px}.endgame-boss h3{font-size:17px}.stage-switch>a,.stage-switch>span{padding:8px 14px;font-size:13px}.reference-table table{font-size:13px}.reference-table th,.reference-table td{padding:13px 10px}.reference-table tbody th{font-size:13px}.reference-table th:first-child{width:27%}.reference-table th:last-child{width:24%}.reference-section{margin-bottom:30px}.reference-links{gap:2px}.reference-links>a{width:100%}}
+@media(max-width:480px){.home-clear .welcome-copy{padding:26px 22px}.home-clear .welcome-hero{min-height:0}.home-clear .welcome-copy h1{font-size:31px}.start-topic,.setting-reference{padding:21px 19px;scroll-margin-top:160px}.start-topic h3,.setting-reference h3{font-size:18px}.start-reference-heading p{font-size:13px}.start-topic p,.setting-reference>p{font-size:14px}.start-distinctions dd{font-size:13px}.reference-table table,.reference-table tbody,.reference-table tr,.reference-table td,.reference-table tbody th{display:block;width:auto}.reference-table thead{display:none}.reference-table tr{padding:17px 19px;border-bottom:1px solid #354056}.reference-table tr:last-child{border-bottom:0}.reference-table tbody th,.reference-table td{padding:0;border:0}.reference-table tbody th{font-size:15px;margin-bottom:7px}.reference-table tbody th:first-child{width:auto;background:transparent;word-break:keep-all}.reference-table td{font-size:13px}.reference-table td:last-child{margin-top:9px}.reference-table a{min-height:36px;display:inline-flex;align-items:center}.endgame-boss-grid{grid-template-columns:1fr}.endgame-boss{padding:20px}.endgame-boss h3{font-size:19px}.endgame-boss p{margin-bottom:12px}.beginner-hub .journey-tabs button{padding:10px 7px}.beginner-hub .journey-tabs strong{font-size:12px}.beginner-hub .journey-tabs small{font-size:10px}}
+@media print{.home-stage,.start-topic,.setting-reference,.endgame-boss{break-inside:avoid}.stage-switch{display:none}.reference-table{overflow:visible}}
+
+/* Post-story route: connect each reward to its next concrete use. */
+.post-story-gateway{margin:0 0 23px;flex-wrap:wrap}
+.post-story .reference-scope{max-width:90ch}
+.growth-route{list-style:none;margin:23px 0 28px;padding:0;display:grid;gap:12px}
+.growth-route>li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:16px;padding:23px;background:#1a2332;border:1px solid #3c4c60;border-radius:10px;scroll-margin-top:90px}
+.growth-step-number{display:flex;justify-content:center;align-items:center;align-self:start;min-height:42px;border-radius:10px;background:#2c3f48;color:#b8e0d9;font:600 14px ui-monospace,monospace}
+.growth-route h3,.growth-rewards h3,.growth-rhythm h3{font-size:18px;line-height:1.65;margin:0 0 10px;word-break:keep-all}
+.growth-route p,.growth-rhythm p{font-size:14px;line-height:1.9;color:#b9c8dc;margin:0;overflow-wrap:anywhere;word-break:keep-all}
+.growth-route .growth-result{margin-top:13px;padding-top:12px;border-top:1px solid #354455;color:#bdcbd6;font-size:13px}
+.growth-result strong{display:block;font-size:11px;color:#b9d9cf;margin-bottom:3px}
+.growth-route .reference-links{margin-top:8px}
+.growth-rewards .reference-table th:first-child{width:31%}
+.growth-rewards .reference-table th:last-child{width:69%}
+.growth-rhythm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.growth-rhythm article{padding:21px;border-top:2px solid #789e99;background:#1a2332;min-width:0}
+.growth-bottom-line{padding:18px 22px;border-left:3px solid #8fbcaf;background:#25343e;line-height:1.9;color:#d6e4e5}
+#growth-sources{scroll-margin-top:100px}
+#growth-sources ul{padding-left:20px}
+#growth-sources li{margin:5px 0}
+#growth-sources a{min-height:36px;display:inline-flex;align-items:center;overflow-wrap:anywhere}
+@media(max-width:700px){.beginner-hub .journey-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.growth-route>li{grid-template-columns:34px minmax(0,1fr);gap:11px;padding:19px 15px}.growth-step-number{min-height:34px;font-size:12px}.growth-route h3{font-size:17px}.growth-rhythm{grid-template-columns:1fr}.growth-route .reference-links a{width:100%}}
+@media(max-width:480px){.growth-route>li{grid-template-columns:1fr;gap:12px}.growth-step-number{width:34px}.growth-route p,.growth-rhythm p{font-size:13px}.growth-rewards .reference-table th:first-child,.growth-rewards .reference-table th:last-child{width:auto}.growth-bottom-line{font-size:13px;padding:17px}.post-story-gateway{padding:19px}.post-story-gateway strong{font-size:15px}}
+@media print{.growth-route>li,.growth-rhythm article{break-inside:avoid}}
+
+/* Lead with the three questions a player needs answered. */
+.rpg-home-goals{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:14px}
+.rpg-home-goals h2{font-size:22px;word-break:keep-all}
+.home-stage-nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 24px;padding-bottom:20px;border-bottom:1px solid #343e50}
+.home-stage-nav a{display:inline-flex;align-items:center;min-height:44px;color:#b7c9de;font-size:13px}
+.rpg-guide-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 25px}
+.rpg-guide-nav a{display:flex;align-items:center;justify-content:center;flex:1 1 150px;min-height:44px;padding:11px 15px;border:1px solid #46576b;border-radius:7px;background:#24303e;color:#d0e3e6;font-size:13px;text-align:center}
+.rpg-guide-nav a:hover{border-color:#91c1c5;background:#2b3c48}
+.rpg-guide-nav a:focus-visible,.home-stage-nav a:focus-visible{outline:3px solid #c9aff0;outline-offset:4px}
+.enhancement-route{margin-bottom:35px}
+.enhancement-route>section>h3{font-size:19px;line-height:1.6;margin:0 0 14px;word-break:keep-all}
+.enhancement-route .reference-table th:first-child{width:25%}
+.enhancement-route .reference-table th:last-child{width:48%}
+#enhancement-process,#enhancement-materials,#upgrade-decisions{scroll-margin-top:100px}
+@media(max-width:900px){.rpg-home-goals{grid-template-columns:1fr}.rpg-home-goals h2{font-size:23px}.home-stage-nav{flex-direction:column}}
+@media(max-width:480px){.enhancement-route .reference-table th:first-child,.enhancement-route .reference-table th:last-child{width:auto}}
