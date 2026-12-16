@@ -1052,11 +1052,11 @@
     {
       "region": "NA",
       "effectiveAt": "2026-12-16",
-      "reviewedAt": "2026-12-16T08:59:19Z",
+      "reviewedAt": "2026-12-16T20:58:17Z",
       "source": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2",
-      "sourceUpdatedAt": "2026-12-16T08:00:18.731Z",
-      "sourceHash": "0f31a0bf91aec4f93987fb36b78c8409d091011ed2bfd08e5a443d32b334a16a",
-      "calculationState": "NA December 16 explicit class inputs recorded separately; live maintenance completion and client reproduction remain pending; Brawler has no compatible official skill-ID dataset yet; mode-only buffs, historical observations, rankings and final tiers remain unchanged",
+      "sourceUpdatedAt": "2026-12-16T10:33:30.475Z",
+      "sourceHash": "4e582e09fd752b3d9c171cde1d5a922711e9e9dc42d89e9fed85dd79db0c5b12",
+      "calculationState": "NA December 16 explicit class inputs remain unchanged after rereading the revised source; live maintenance completion and client reproduction remain pending; Brawler has no compatible official skill-ID dataset yet; mode-only buffs, historical observations, rankings and final tiers remain unchanged",
       "skills": {
         "ruinous-blow": {
           "approximatePveDamageChangePercent": 20,
@@ -1158,5 +1158,5 @@
       }
     }
   ],
-  "lastOfficialOverrideReviewedAt": "2026-12-16T08:59:19Z"
+  "lastOfficialOverrideReviewedAt": "2026-12-16T20:58:17Z"
 }
