@@ -13152,8 +13152,8 @@
   "6b224500b91033e0fd9468f2": {
     "kind": "patch",
     "source": "NC NA",
-    "contentHash": "0f31a0bf91aec4f93987fb36b78c8409d091011ed2bfd08e5a443d32b334a16a",
-    "reviewedAt": "2026-12-16T08:59:19Z",
+    "contentHash": "4e582e09fd752b3d9c171cde1d5a922711e9e9dc42d89e9fed85dd79db0c5b12",
+    "reviewedAt": "2026-12-16T20:58:17Z",
     "classScopeReviewed": true,
     "sourceUrl": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2",
     "title": {
@@ -13173,8 +13173,8 @@
           "ko": "권성 출시·직업 자료"
         },
         "description": {
-          "en": "NA adds Brawler, Gauntlets, a free fifth character slot, gear sources, crafting filters, Daevanion boards and ranking/Closet support.",
-          "ko": "북미에 권성·권갑·무료 5번째 캐릭터 슬롯·장비 획득처·제작/검색 필터·데바니온 보드·랭킹/옷장 지원이 추가됩니다."
+          "en": "NA adds Brawler, its exclusive Fist weapon, a free fifth character slot, gear sources, crafting filters, Daevanion boards and ranking/Closet support.",
+          "ko": "북미에 권성·전용 무기 Fist·무료 5번째 캐릭터 슬롯·장비 획득처·제작/검색 필터·데바니온 보드·랭킹/옷장 지원이 추가됩니다."
         },
         "impact": {
           "en": "P0 interpretation: the public Global/NA class catalog is now incomplete. Add Brawler only after official skill IDs, English/Korean tooltips, level effects, icons and client rotations are captured; do not infer them from the older KR-only records.",
@@ -13377,12 +13377,16 @@
           "sourceSection": "December 16 NA patch and maintenance notice",
           "notes": [
             {
-              "en": "NA source published December 16 08:00 UTC for the United States and Canada. Changes are announced for after maintenance beginning December 15 22:30 PST / December 16 07:30 CET with a scheduled 3h30 duration; the notice did not yet confirm reopening during this review.",
-              "ko": "북미 원문은 미국·캐나다 대상으로 12월 16일 08:00 UTC에 게시됐습니다. 변경은 12월 15일 22:30 PST / 16일 07:30 CET 시작, 예정 3시간 30분 점검 후 적용되며 검토 시점에는 점검 공지가 재오픈을 확정하지 않았습니다."
+              "en": "NA source published December 16 08:00 UTC for the United States and Canada and was revised at 10:33:30 UTC. Changes are announced for after maintenance beginning December 15 22:30 PST / December 16 07:30 CET with a scheduled 3h30 duration; the maintenance notice still did not confirm reopening during this review.",
+              "ko": "북미 원문은 미국·캐나다 대상으로 12월 16일 08:00 UTC에 게시되고 10:33:30 UTC에 수정됐습니다. 변경은 12월 15일 22:30 PST / 16일 07:30 CET 시작, 예정 3시간 30분 점검 후 적용되며 이번 검토 시점에도 점검 공지는 재오픈을 확정하지 않았습니다."
             },
             {
-              "en": "Review is bound to source hash 0f31a0bf…. Editorial time is separate from collection time. No NA change is copied to KR and no patch percentage rewrites historical measured records or final tiers.",
-              "ko": "검토는 원문 해시 0f31a0bf…에 묶이고 편집 시각은 수집 시각과 구분합니다. 북미 변경을 한국에 복사하지 않으며 패치 비율로 과거 실측 기록·최종 티어를 다시 쓰지 않습니다."
+              "en": "The revised source consistently names Brawler's exclusive weapon Fist instead of the previously reviewed Gauntlets wording. The eight existing class tables and their recorded numeric changes remain the same; no historical measured record or final tier is recalculated.",
+              "ko": "수정 원문은 권성 전용 무기를 이전 검토의 Gauntlets 표기 대신 Fist로 일관되게 표기합니다. 기존 8직업 표와 기록한 수치 변경은 그대로이며 과거 실측 기록이나 최종 티어를 다시 계산하지 않습니다."
+            },
+            {
+              "en": "Review is bound to source hash 4e582e09…. Editorial time is separate from collection time. No NA change is copied to KR and no patch percentage rewrites historical measured records or final tiers.",
+              "ko": "검토는 원문 해시 4e582e09…에 묶이고 편집 시각은 수집 시각과 구분합니다. 북미 변경을 한국에 복사하지 않으며 패치 비율로 과거 실측 기록·최종 티어를 다시 쓰지 않습니다."
             }
           ],
           "tables": []
