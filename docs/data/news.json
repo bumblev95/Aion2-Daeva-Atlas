@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-16T09:16:44Z",
+  "checkedAt": "2026-12-16T18:53:38Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-16T09:16:44Z",
-      "lastSuccessAt": "2026-12-16T09:16:44Z",
+      "checkedAt": "2026-12-16T18:53:38Z",
+      "lastSuccessAt": "2026-12-16T18:53:38Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -10166,8 +10166,8 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-16T09:16:44Z",
-      "lastSuccessAt": "2026-12-16T09:16:44Z",
+      "checkedAt": "2026-12-16T18:53:38Z",
+      "lastSuccessAt": "2026-12-16T18:53:38Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -10253,13 +10253,13 @@
         },
         {
           "id": "6b219538b91033e0fd94685e",
-          "title": "[안내] 12월 3주차 알려진 이슈 및 조치 안내 (수정 12/16 10:41)",
+          "title": "[안내] 12월 3주차 알려진 이슈 및 조치 안내 (수정 12/16 18:46)",
           "region": "KR",
           "kind": "news",
           "source": "kr-notice",
           "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b219538b91033e0fd94685e",
           "publishedAt": "2026-12-15T22:50:00.001Z",
-          "sourceUpdatedAt": "2026-12-16T01:41:31.819Z",
+          "sourceUpdatedAt": "2026-12-16T09:46:45.005Z",
           "contentHash": null,
           "bodyState": "not-required",
           "reviewState": "official",
@@ -11174,8 +11174,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-16T09:16:44Z",
-      "lastSuccessAt": "2026-12-16T09:16:44Z",
+      "checkedAt": "2026-12-16T18:53:38Z",
+      "lastSuccessAt": "2026-12-16T18:53:38Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -11187,281 +11187,16 @@
           "source": "na-update",
           "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2",
           "publishedAt": "2026-12-16T08:00:00.001Z",
-          "sourceUpdatedAt": "2026-12-16T08:00:18.731Z",
-          "contentHash": "0f31a0bf91aec4f93987fb36b78c8409d091011ed2bfd08e5a443d32b334a16a",
+          "sourceUpdatedAt": "2026-12-16T10:33:30.475Z",
+          "contentHash": "4e582e09fd752b3d9c171cde1d5a922711e9e9dc42d89e9fed85dd79db0c5b12",
           "bodyState": "ready",
-          "reviewState": "reviewed",
-          "summary": {
-            "en": "NA launches Brawler and Season 2, adds Cradle of Nihility and Submerged Life Temple, rebuilds progression, weekly routes, Abyss/Hidden Cube/field-boss systems, and extensively adjusts all eight existing classes. This highlights review records confirmed class and major system changes without claiming the full event/product tables are complete. Historical combat records and final tiers remain unchanged.",
-            "ko": "북미는 권성과 시즌 2, 공허의 요람·침수된 생명 신전을 추가하고 성장·주간 동선·어비스/히든 큐브/필드 보스 시스템을 재편하며 기존 8직업을 대규모 조정합니다. 직업과 주요 시스템의 확인된 변경을 기록한 highlights 검토이며 이벤트·상품 표 전체를 complete로 주장하지 않습니다. 과거 전투 기록과 최종 티어는 유지합니다."
-          },
-          "changes": [
-            {
-              "classId": "brawler",
-              "type": "system",
-              "subject": {
-                "en": "Brawler launch and class catalog",
-                "ko": "권성 출시·직업 자료"
-              },
-              "description": {
-                "en": "NA adds Brawler, Gauntlets, a free fifth character slot, gear sources, crafting filters, Daevanion boards and ranking/Closet support.",
-                "ko": "북미에 권성·권갑·무료 5번째 캐릭터 슬롯·장비 획득처·제작/검색 필터·데바니온 보드·랭킹/옷장 지원이 추가됩니다."
-              },
-              "impact": {
-                "en": "P0 interpretation: the public Global/NA class catalog is now incomplete. Add Brawler only after official skill IDs, English/Korean tooltips, level effects, icons and client rotations are captured; do not infer them from the older KR-only records.",
-                "ko": "P0 해석: 공개 글로벌/북미 직업 목록이 이제 불완전합니다. 공식 스킬 ID·영/한 툴팁·레벨 효과·아이콘·클라이언트 로테이션을 확보한 뒤 권성을 추가하며 기존 한국 전용 기록에서 추정하지 않습니다."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "system",
-              "subject": {
-                "en": "Cradle of Nihility and Submerged Life Temple",
-                "ko": "공허의 요람·침수된 생명 신전"
-              },
-              "description": {
-                "en": "Cradle of Nihility launches at 180k CP Normal and 220k CP Hard with 5/4-minute Frenzy timers and three final-boss revives on Hard. Submerged Life Temple launches at 180k/210k/240k CP with a five-minute Frenzy timer.",
-                "ko": "공허의 요람은 보통 18만·어려움 22만 전투력, 광폭화 5분/4분, 어려움 최종 보스 부활 3회로 추가됩니다. 침수된 생명 신전은 18만/21만/24만 전투력과 광폭화 5분으로 추가됩니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: dungeon routes, boss pages and investment gates need new verified encounters. Verify every boss, difficulty, phase trigger, telegraph, revive count, reward eligibility and actual CP gate before publishing mechanics or animations.",
-                "ko": "P1 해석: 던전 동선·보스 페이지·투자 기준 보강이 필요합니다. 패턴/애니메이션 게시 전 보스·난도·페이즈 발동·전조·부활 횟수·보상 자격·실제 전투력 컷을 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "system",
-              "subject": {
-                "en": "Season 2 growth and weekly routes",
-                "ko": "시즌 2 성장·주간 동선"
-              },
-              "description": {
-                "en": "NA starts Season 2 with CP-based Expedition gates, three account-once Growth Support tracks, Sprout thresholds below 220k CP and item level 3,500, server-shared Ascension Trial, revised Shugo keys/rewards, and consolidated guaranteed-reward points.",
-                "ko": "북미 시즌 2는 전투력 기반 원정 컷, 계정당 1회 성장 지원 3종, 22만 전투력·아이템 레벨 3,500 미만 새싹 기준, 서버 공유 각성전, 슈고 열쇠/보상 변경, 확정 보상 포인트 통합을 적용합니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: beginner and weekly priorities materially change. Verify activation coins, 100,000-Kina premium unlock, prerequisites, account/server scope, reward claims, resets and post-graduation behavior before replacing the route.",
-                "ko": "P1 해석: 초보·주간 우선순위가 크게 바뀝니다. 동선 교체 전 활성화 코인·프리미엄 10만 키나·선행조건·계정/서버 범위·보상 수령·초기화·졸업 뒤 동작을 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "system",
-              "subject": {
-                "en": "Abyss, map and timed items",
-                "ko": "어비스·지도·기간 아이템"
-              },
-              "description": {
-                "en": "NA changes corridors to siege-result keys and five-minute chest runs, reduces base Lower/Outer Abyss time to one hour per character per week, adds incomplete-field-boss map icons, ends boosted/Large Hidden Cube spawns, and removes Season 1 timed items at the published cutoff.",
-                "ko": "북미는 회랑을 점령 결과 열쇠와 5분 상자 이용으로 바꾸고 하층/외곽 기본 시간을 캐릭터당 주 1시간으로 조정합니다. 미완료 필드 보스 지도 아이콘을 추가하고 히든 큐브 증가/대형 출현을 종료하며 공지 시각에 시즌 1 기간 아이템을 삭제합니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: Abyss timing, map state, collection routes and resource spending change together. Verify server clock, retained time, keys/chests/rewards, coordinates/spawn interval, completion icons, item tooltips and resets.",
-                "ko": "P1 해석: 어비스 시간·지도 상태·수집 동선·재화 사용이 함께 바뀝니다. 서버 시계·기존 시간 보존·열쇠/상자/보상·좌표/스폰 주기·완료 아이콘·아이템 툴팁·초기화를 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "gladiator",
-              "type": "adjustment",
-              "subject": {
-                "en": "Frenzy rotation and Gladiator coefficients",
-                "ko": "광폭 로테이션·검성 계수"
-              },
-              "description": {
-                "en": "Several PvE attacks rise by about 20–100%, Overhead/Upward base damage falls about 50%, Ruinous Blow gains a two-stack Frenzy loop, Experienced Counterstrike Lv.1 drops from 5.4% to 0.4% PvE boost, and Zikel’s Blessing cooldown falls from 120s to 60s.",
-                "ko": "여러 PvE 공격이 약 20~100% 증가하고 내려찍기/올려치기 기본 피해는 약 50% 감소합니다. 파멸의 일격은 광폭 2중첩 로테이션을 얻고 숙련된 반격 1레벨 PvE 증가는 5.4%→0.4%, 지켈의 축복 쿨다운은 120초→60초입니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: the rotation and level scaling are rebuilt, so patch percentages cannot be applied to historical DPS. Reproduce Frenzy stacks, charges, MP, cancellation and per-level effects in the NA client.",
-                "ko": "P1 해석: 로테이션과 레벨 스케일이 재구성되므로 패치 비율을 과거 DPS에 적용하지 않습니다. 북미 클라이언트에서 광폭 중첩·충전·MP·캔슬·레벨별 효과를 재현해야 합니다."
-              }
-            },
-            {
-              "classId": "templar",
-              "type": "adjustment",
-              "subject": {
-                "en": "Judgment chain and defensive rotation",
-                "ko": "심판 연계·수호성 방어 로테이션"
-              },
-              "description": {
-                "en": "Judgment gains up to three uses, about +30% PvE/+10% PvP damage and a 5s→7s cooldown; Punishing Strike loses about 10% PvE damage, while several block skills and Judgment activators change.",
-                "ko": "심판은 최대 3회 사용, PvE 약 30%·PvP 약 10% 증가와 쿨다운 5초→7초가 적용됩니다. 징벌의 일격 PvE는 약 10% 감소하고 여러 막기 스킬과 심판 발동 조건이 바뀝니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: chain timing and tank rotation change. Verify three-use charge behavior, consecutive window, resets, block triggers and enmity; preserve historical records.",
-                "ko": "P1 해석: 연계 시간과 탱커 로테이션이 바뀝니다. 3회 사용 충전·연속 창·초기화·막기 발동·적대치를 확인하고 과거 기록은 보존합니다."
-              }
-            },
-            {
-              "classId": "assassin",
-              "type": "adjustment",
-              "subject": {
-                "en": "Self Insignias and Insignia Explosion",
-                "ko": "자기 문양·문양 폭발"
-              },
-              "description": {
-                "en": "Insignias become a self buff lasting 15s. Insignia Explosion cooldown/MP change from 10s/200 to 5s/100 and its five-stack PvE scaling changes from 160% to 250%; Ambush cooldown changes from 10s to 15s.",
-                "ko": "문양은 15초 자기 버프로 바뀝니다. 문양 폭발 쿨다운/MP는 10초/200에서 5초/100으로, 5중첩 PvE 계수는 160%에서 250%로 바뀌며 기습 쿨다운은 10초→15초입니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: target-state assumptions and the whole burst loop change. Verify buff ownership, stacking, retention, consecutive Heart Gore casts, cancellation and rear conditions before recalculating.",
-                "ko": "P1 해석: 대상 상태 가정과 폭딜 주기가 전면 변경됩니다. 재계산 전 버프 소유·중첩·잔존·심장 찌르기 연속 사용·캔슬·후방 조건을 확인해야 합니다."
-              },
-              "before": {
-                "en": "Insignia Explosion 10s / 200 MP / 160% at 5 stacks",
-                "ko": "문양 폭발 10초 / MP 200 / 5중첩 160%"
-              },
-              "after": {
-                "en": "5s / 100 MP / 250% at 5 stacks",
-                "ko": "5초 / MP 100 / 5중첩 250%"
-              }
-            },
-            {
-              "classId": "ranger",
-              "type": "adjustment",
-              "subject": {
-                "en": "Precision–Resonance rotation",
-                "ko": "정밀·공명 로테이션"
-              },
-              "description": {
-                "en": "Tempest Shot PvE falls about 25%; Burst Arrow PvE rises about 100%, cooldown falls 20s→15s and it now uses Precision to grant 20% All Element Damage Boost for 5s. Several other shots rise 15–80%.",
-                "ko": "폭풍의 화살 PvE는 약 25% 감소합니다. 폭발 화살 PvE는 약 100% 증가하고 쿨다운은 20초→15초이며 정밀을 조건으로 5초간 모든 원소 피해 증폭 20% 공명을 부여합니다. 다른 여러 사격도 15~80% 증가합니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: the rotation moves from Slow/Root setup to Precision and Resonance windows. Verify activation, duration, cooldown resets and hit ordering in NA before updating eDPS.",
-                "ko": "P1 해석: 로테이션이 둔화/속박 준비에서 정밀·공명 창으로 바뀝니다. eDPS 수정 전 북미에서 발동·지속·쿨다운 초기화·타격 순서를 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "sorcerer",
-              "type": "adjustment",
-              "subject": {
-                "en": "Winter and summon timing",
-                "ko": "겨울 계열·소환 타이밍"
-              },
-              "description": {
-                "en": "Winter’s Shackles/Illusion gain about 250% PvE damage and cooldown changes 40s→45s; Bittercold Wind is fixed at 20 hits in half the duration with unchanged total hits/damage, while several skills gain explicit elemental interactions.",
-                "ko": "겨울의 속박/환영 PvE 피해가 약 250% 증가하고 쿨다운은 40초→45초입니다. 혹한의 바람은 총 타격/피해를 유지한 채 20타·절반 지속시간으로 고정되며 여러 스킬에 원소 상호작용이 추가됩니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: burst windows, hit timing and elemental conditions change. Verify exact coefficients, 20-hit timing, Frost/Heat/Chill conditions and movement casts before model changes.",
-                "ko": "P1 해석: 폭딜 창·타격 시간·원소 조건이 바뀝니다. 모델 수정 전 정확한 계수·20타 시간·빙결/열기/냉기 조건·이동 시전을 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "spiritmaster",
-              "type": "adjustment",
-              "subject": {
-                "en": "Spirit cadence and Elemental Fusion",
-                "ko": "정령 주기·원소 융합"
-              },
-              "description": {
-                "en": "Regular spirit summon cooldowns change 15s→10s. Elemental Fusion PvE falls about 35% but gains +100% damage during Spirit’s Descent; the passive becomes 5.3% All Element Damage Boost at Lv.1, +0.3% per level.",
-                "ko": "일반 정령 소환 쿨다운은 15초→10초입니다. 원소 융합 PvE는 약 35% 감소하지만 정령 강림 중 피해 100% 증가를 얻고, 패시브는 1레벨 모든 원소 피해 증폭 5.3%·레벨당 0.3%가 됩니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: uptime and conditional damage move in opposite directions. Verify summon replacement, Descent duration, delayed damage, Ancient Spirit interactions and actual coefficients.",
-                "ko": "P1 해석: 가동률과 조건부 피해가 반대 방향으로 바뀝니다. 정령 교체·강림 지속·지연 피해·고대 정령 상호작용·실제 계수를 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "chanter",
-              "type": "adjustment",
-              "subject": {
-                "en": "Storm Spell and support trade-offs",
-                "ko": "폭풍 주문·지원 상쇄"
-              },
-              "description": {
-                "en": "New Storm Spell grants 10% Attack for 10s (+0.5s per skill level) while setting Heal Boost to 0%. Several attacks gain about 10–20% PvE damage, but Power of the Storm party Combat Speed falls 20%→10% and Lv.1 Undefeated Mantra PvE values fall 10.5%→5.5%.",
-                "ko": "새 폭풍 주문은 10초간 공격력 10%(스킬 레벨당 +0.5초)를 주는 동안 치유력 증폭을 0%로 만듭니다. 여러 공격 PvE는 약 10~20% 증가하지만 폭풍의 힘 파티 전투 속도는 20%→10%, 불패 진언 1레벨 PvE 수치는 10.5%→5.5%입니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: personal offense rises with explicit healing/support trade-offs. Verify Storm Spell level duration, zero-heal window, party buff attribution and rotation; do not add party damage to personal DPS.",
-                "ko": "P1 해석: 개인 공격은 오르지만 치유/지원 상쇄가 명시됩니다. 폭풍 주문 레벨별 시간·치유 0 구간·파티 버프 귀속·로테이션을 확인하며 파티 피해를 개인 DPS에 더하지 않습니다."
-              }
-            },
-            {
-              "classId": "cleric",
-              "type": "adjustment",
-              "subject": {
-                "en": "Offense buffs and healing scaling",
-                "ko": "치유성 공격 버프·치유 스케일"
-              },
-              "description": {
-                "en": "Named PvE attacks rise about 20–60%, while Healing Enhancement Lv.1 falls from 22.4% to 15.4% (+0.4% per level) and Light of Protection Lv.1 PvE values fall from 10.5% to 5.5%. Nightmare separately grants Cleric +15% PvE Damage Boost.",
-                "ko": "지정 PvE 공격이 약 20~60% 증가하는 한편 치유 강화 1레벨은 22.4%→15.4%(레벨당 +0.4%), 보호의 빛 1레벨 PvE 수치는 10.5%→5.5%입니다. 악몽에서는 별도로 치유성 PvE 피해 증폭 +15%가 적용됩니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: solo offense rises but healing/support scaling changes, and the Nightmare bonus is mode-only. Verify skill levels, rotations, healing output and mode scope; do not turn the Nightmare buff into an evergreen eDPS input.",
-                "ko": "P1 해석: 솔로 공격은 오르지만 치유/지원 스케일이 바뀌고 악몽 보너스는 모드 전용입니다. 스킬 레벨·로테이션·치유량·모드 범위를 확인하며 악몽 버프를 상시 eDPS에 넣지 않습니다."
-              }
-            }
-          ],
-          "classScopeReviewed": true,
-          "reviewedAt": "2026-12-16T08:59:19Z",
-          "displayTitle": {
-            "en": "December 16 · North America",
-            "ko": "12월 16일 북미 패치"
-          },
-          "detail": {
-            "coverage": "highlights",
-            "sections": [
-              {
-                "title": {
-                  "en": "Region, publication and effective date",
-                  "ko": "지역·발표·시행일"
-                },
-                "sourceSection": "December 16 NA patch and maintenance notice",
-                "notes": [
-                  {
-                    "en": "NA source published December 16 08:00 UTC for the United States and Canada. Changes are announced for after maintenance beginning December 15 22:30 PST / December 16 07:30 CET with a scheduled 3h30 duration; the notice did not yet confirm reopening during this review.",
-                    "ko": "북미 원문은 미국·캐나다 대상으로 12월 16일 08:00 UTC에 게시됐습니다. 변경은 12월 15일 22:30 PST / 16일 07:30 CET 시작, 예정 3시간 30분 점검 후 적용되며 검토 시점에는 점검 공지가 재오픈을 확정하지 않았습니다."
-                  },
-                  {
-                    "en": "Review is bound to source hash 0f31a0bf…. Editorial time is separate from collection time. No NA change is copied to KR and no patch percentage rewrites historical measured records or final tiers.",
-                    "ko": "검토는 원문 해시 0f31a0bf…에 묶이고 편집 시각은 수집 시각과 구분합니다. 북미 변경을 한국에 복사하지 않으며 패치 비율로 과거 실측 기록·최종 티어를 다시 쓰지 않습니다."
-                  }
-                ],
-                "tables": []
-              },
-              {
-                "title": {
-                  "en": "Exact public and source targets",
-                  "ko": "정확한 공개·소스 대상"
-                },
-                "sourceSection": "Guide impact review",
-                "notes": [
-                  {
-                    "en": "P0 target: the Global/NA class catalog and /classes/ lack Brawler. P1 public targets are /updates/na-6b224500b91033e0fd9468f2/, /start/, /endgame/, /routines/, /dungeons/, /gear/, /maps/, /guides/abyss-outland/, all eight existing /classes/<class>/ pages and named skill routes, plus Korean-language counterparts where they describe NA.",
-                    "ko": "P0 대상: 글로벌/북미 직업 목록과 /classes/에 권성이 없습니다. P1 공개 대상은 /updates/na-6b224500b91033e0fd9468f2/·/start/·/endgame/·/routines/·/dungeons/·/gear/·/maps/·/guides/abyss-outland/·기존 8직업 /classes/<class>/·지정 스킬 경로와 북미 내용을 설명하는 한국어 대응 페이지입니다."
-                  },
-                  {
-                    "en": "Current source targets are data/patch-reviews.json, data/skill-snapshot.json and data/coverage-audit.json. Full Brawler data additionally requires data/skills.json and class/page generation only after official IDs, tooltips, icons and level effects are captured.",
-                    "ko": "현재 소스 대상은 data/patch-reviews.json·data/skill-snapshot.json·data/coverage-audit.json입니다. 권성 전체 자료는 공식 ID·툴팁·아이콘·레벨 효과 확보 뒤 data/skills.json과 직업/페이지 생성까지 필요합니다."
-                  }
-                ],
-                "tables": []
-              },
-              {
-                "title": {
-                  "en": "Direct verification and coverage limits",
-                  "ko": "직접 검증·검토 한계"
-                },
-                "sourceSection": "Classes, systems and Season 2",
-                "notes": [
-                  {
-                    "en": "Verify Brawler skill IDs/tooltips/icons/rotations; every listed coefficient, cooldown, level effect and condition for the eight classes; new-dungeon bosses/difficulties/triggers/telegraphs/rewards; Growth Support unlock/cost/rewards; Sprout graduation; weekly counters/resets; Abyss keys/time; map icons, coordinates/spawns; and item expiries in the NA client.",
-                    "ko": "북미 클라이언트에서 권성 스킬 ID/툴팁/아이콘/로테이션, 8직업의 지정 계수/쿨다운/레벨 효과/조건, 신규 던전 보스/난도/발동/전조/보상, 성장 지원 해금/비용/보상, 새싹 졸업, 주간 횟수/초기화, 어비스 열쇠/시간, 지도 아이콘/좌표/스폰, 아이템 만료를 확인해야 합니다."
-                  },
-                  {
-                    "en": "Coverage is highlights. Full event, promotion, reward and shop tables were not re-audited. In-game verification is unavailable here, so final builds and class tiers stay blocked.",
-                    "ko": "검토 범위는 highlights입니다. 이벤트·프로모션·보상·상점 표 전체를 다시 검토하지 않았습니다. 이 환경에서는 인게임 검증이 불가능하므로 최종 빌드·직업 티어는 계속 보류합니다."
-                  }
-                ],
-                "tables": []
-              }
-            ]
-          },
+          "reviewState": "revised",
+          "summary": {},
+          "changes": [],
+          "classScopeReviewed": false,
+          "reviewedAt": null,
+          "displayTitle": {},
+          "detail": {},
           "followups": []
         },
         {
@@ -14259,11 +13994,51 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-16T09:16:44Z",
-      "lastSuccessAt": "2026-12-16T09:16:44Z",
+      "checkedAt": "2026-12-16T18:53:38Z",
+      "lastSuccessAt": "2026-12-16T18:53:38Z",
       "error": null,
       "fromCache": false,
       "items": [
+        {
+          "id": "6b1293eb60d368c4bc960e57",
+          "title": "Twitch Drops: December 16 to January 5 (PST)",
+          "region": "NA",
+          "kind": "news",
+          "source": "na-notice",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1293eb60d368c4bc960e57",
+          "publishedAt": "2026-12-16T13:50:00.001Z",
+          "sourceUpdatedAt": "2026-12-16T13:52:40.247Z",
+          "contentHash": null,
+          "bodyState": "not-required",
+          "reviewState": "official",
+          "summary": {},
+          "changes": [],
+          "classScopeReviewed": false,
+          "reviewedAt": null,
+          "displayTitle": {},
+          "detail": {},
+          "followups": []
+        },
+        {
+          "id": "6b2163b3aed1d8f879da6f46",
+          "title": "Season 2 Known Issues [Updated Dec 16, 5:30 PST]",
+          "region": "NA",
+          "kind": "news",
+          "source": "na-notice",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2163b3aed1d8f879da6f46",
+          "publishedAt": "2026-12-16T13:30:00.001Z",
+          "sourceUpdatedAt": "2026-12-16T15:05:46.725Z",
+          "contentHash": null,
+          "bodyState": "not-required",
+          "reviewState": "official",
+          "summary": {},
+          "changes": [],
+          "classScopeReviewed": false,
+          "reviewedAt": null,
+          "displayTitle": {},
+          "detail": {},
+          "followups": []
+        },
         {
           "id": "6b2245004e6662e14249ee39",
           "title": "[Notice] December 16 (Wed) New Skin Products",
@@ -14293,6 +14068,26 @@
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0f2feb5ca59dd72427130c",
           "publishedAt": "2026-12-16T08:00:00.001Z",
           "sourceUpdatedAt": "2026-12-16T08:00:25.347Z",
+          "contentHash": null,
+          "bodyState": "not-required",
+          "reviewState": "official",
+          "summary": {},
+          "changes": [],
+          "classScopeReviewed": false,
+          "reviewedAt": null,
+          "displayTitle": {},
+          "detail": {},
+          "followups": []
+        },
+        {
+          "id": "6b218e301661b6444b4d8929",
+          "title": "[Notice] 2026 Holiday & New Year Celebration Coupon",
+          "region": "NA",
+          "kind": "news",
+          "source": "na-notice",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b218e301661b6444b4d8929",
+          "publishedAt": "2026-12-16T07:00:00.001Z",
+          "sourceUpdatedAt": "2026-12-16T11:26:09.841Z",
           "contentHash": null,
           "bodyState": "not-required",
           "reviewState": "official",
@@ -14673,66 +14468,6 @@
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b070e6bfdccdafa176086ef",
           "publishedAt": "2026-12-05T10:00:00.001Z",
           "sourceUpdatedAt": "2026-12-05T10:00:34.663Z",
-          "contentHash": null,
-          "bodyState": "not-required",
-          "reviewState": "official",
-          "summary": {},
-          "changes": [],
-          "classScopeReviewed": false,
-          "reviewedAt": null,
-          "displayTitle": {},
-          "detail": {},
-          "followups": []
-        },
-        {
-          "id": "6b134cf84acdd7e9ce42c1f7",
-          "title": "Account Restrictions | Dec 4",
-          "region": "NA",
-          "kind": "news",
-          "source": "na-notice",
-          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b134cf84acdd7e9ce42c1f7",
-          "publishedAt": "2026-12-04T23:30:00.001Z",
-          "sourceUpdatedAt": "2026-12-04T23:47:30.595Z",
-          "contentHash": null,
-          "bodyState": "not-required",
-          "reviewState": "official",
-          "summary": {},
-          "changes": [],
-          "classScopeReviewed": false,
-          "reviewedAt": null,
-          "displayTitle": {},
-          "detail": {},
-          "followups": []
-        },
-        {
-          "id": "6b12870f080aa64695eff4f6",
-          "title": "[Notice] Client Patch (Dec 4)",
-          "region": "NA",
-          "kind": "news",
-          "source": "na-notice",
-          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b12870f080aa64695eff4f6",
-          "publishedAt": "2026-12-04T09:25:34.915Z",
-          "sourceUpdatedAt": "2026-12-04T09:25:56.909Z",
-          "contentHash": null,
-          "bodyState": "not-required",
-          "reviewState": "official",
-          "summary": {},
-          "changes": [],
-          "classScopeReviewed": false,
-          "reviewedAt": null,
-          "displayTitle": {},
-          "detail": {},
-          "followups": []
-        },
-        {
-          "id": "6b0fd0009b036f1605abc9c0",
-          "title": "[Notice] 12/2 (Wed) New Skin Info",
-          "region": "NA",
-          "kind": "news",
-          "source": "na-notice",
-          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0fd0009b036f1605abc9c0",
-          "publishedAt": "2026-12-02T08:00:00.001Z",
-          "sourceUpdatedAt": "2026-12-02T08:00:35.763Z",
           "contentHash": null,
           "bodyState": "not-required",
           "reviewState": "official",
