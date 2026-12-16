@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-15T20:57:28Z",
+  "reviewedAt": "2026-12-16T08:59:19Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -786,21 +786,68 @@
     {
       "id": "kr-20261216-corridor-tracker-class-fixes",
       "region": "KR",
-      "reviewedAt": "2026-12-15T20:57:28Z",
+      "reviewedAt": "2026-12-16T08:55:09Z",
       "title": {
         "en": "December 16 KR · corridor, tracker and class fixes",
         "ko": "12월 16일 한국 · 회랑·추적기·직업 수정"
       },
       "finding": {
-        "en": "P1 class/combat/growth and P2 convenience. Official KR facts for after the December 16 maintenance: Abyss Corridors become one per lower/middle Chaos layer with result-based keys and AP/bound-Kina chests; middle/upper Outland poison falls slightly while gas-mask efficiency falls; one-time per-character Daeva and Stigma growth orders are added; a cooldown/buff/debuff HUD tracker replaces older class-specific displays; Spiritmaster Siphon is fixed from the bugged 45s to intended 30s; Sorcerer Cold Storm level 1–4 Slow and level 1–14 field-duration bugs are fixed without publishing corrected durations; dungeon close countdowns and three named telegraphs improve; Nightmare block/retry and PvP stat calculations are fixed. A temporary KR Christmas buff gives +25 PvE Attack and +50 PvE Accuracy for 60 minutes through December 30 maintenance and is not an evergreen eDPS input. Exact public targets are /updates/kr-6b219538b91033e0fd946860/, named class/skill pages, /guides/abyss-outland/, /dungeons/, /guides/dungeon-rewards/, /start/, /endgame/, /routines/, /maps/ and /start/?view=settings#field-tips plus Korean counterparts; source targets are data/patch-reviews.json, data/skill-snapshot.json, outland.py, progression.py, routines.py, onboarding.py, fieldtips.py, worldmap.py, encounters.py and fieldnotes.py. Direct verification remains for all tooltips/timers/conditions/rotations, corridor keys/chests/rewards/reset, growth-order cost/prerequisites/threshold/result, tracker timing/save scope, dungeon difficulty/close flow/telegraphs, poison/mask values, blocking/stat calculations, Hidden Cube positions/sound, event buff and housing features. Coverage is highlights; full event/product tables are not complete. Nothing changes NA PvE, historical records/rankings or final tiers, and qualitative fixes receive no invented percentage.",
-        "ko": "P1 직업·전투·성장 및 P2 편의입니다. 12월 16일 한국 점검 후 공식 확인 사항: 어비스 회랑은 혼돈 하층·중층 각 1개와 점령 결과별 열쇠·AP/각인 키나 상자로 개편되고, 중층·상층 독기는 소폭 약화되는 한편 방독면 효율도 낮아집니다. 캐릭터별 1회 데바니온·스티그마 성장 지령서가 추가되고 기존 직업 전용 표시를 대체하는 쿨다운·버프·디버프 HUD 추적기가 생깁니다. 정령성 흡인은 오류값 45초에서 의도값 30초로 수정되고, 마도성 냉기 폭풍 1~4레벨 둔화와 1~14레벨 장판 시간 오류는 수정 후 수치를 공개하지 않은 채 고쳐집니다. 던전 마감 카운트와 지정 3개 던전 전조가 개선되고 악몽 막기/재도전·PvP 능력치 계산도 수정됩니다. 12월 30일 점검 전까지 60분 한국 크리스마스 버프는 PvE 공격력 +25·명중 +50을 주지만 상시 eDPS 입력이 아닙니다. 정확한 공개 대상은 /updates/kr-6b219538b91033e0fd946860/·지정 직업/스킬 페이지·/guides/abyss-outland/·/dungeons/·/guides/dungeon-rewards/·/start/·/endgame/·/routines/·/maps/·/start/?view=settings#field-tips와 한국어 대응 페이지이고 소스는 data/patch-reviews.json·data/skill-snapshot.json·outland.py·progression.py·routines.py·onboarding.py·fieldtips.py·worldmap.py·encounters.py·fieldnotes.py입니다. 모든 툴팁/시간/조건/로테이션, 회랑 열쇠/상자/보상/초기화, 성장 지령서 비용/선행/기준점/결과, 추적기 시간/저장 범위, 던전 난도/마감/전조, 독기/방독면 수치, 막기/능력치 계산, 히든 큐브 위치/소리, 이벤트 버프와 영지 기능은 직접 검증 대기입니다. 검토 범위는 highlights이고 이벤트·상품 표 전체는 complete가 아닙니다. 북미 PvE·과거 기록/순위·최종 티어는 유지하며 정성적 수정에 임의 비율을 넣지 않습니다."
+        "en": "P1 class/combat/growth and P2 convenience. Official KR facts are live after the completed December 16 07:30 KST maintenance. The revised patch delays retroactive progress for new server equipment-acquisition achievements without a replacement date; the maintenance notice also grants a one-time redesigned-corridor reuse to characters that entered before maintenance. Corridor keys/chests, Outland poison/mask adjustment, one-time growth orders, HUD tracker, Siphon 45→30 fix, non-numeric Cold Storm fixes, dungeon close/telegraphs, Nightmare/PvP fixes and the temporary Christmas buff remain as previously reviewed. Exact public targets are /updates/kr-6b219538b91033e0fd946860/, /guides/abyss-outland/, /routines/, /start/, /endgame/ and the named class/skill/dungeon/map/settings pages plus Korean counterparts; source targets are data/patch-reviews.json, data/skill-snapshot.json, data/coverage-audit.json, outland.py, progression.py, routines.py, onboarding.py, fieldtips.py, worldmap.py, encounters.py and fieldnotes.py. Direct verification remains for client tooltips/timers/rotations, corridor keys/chests/replay/reset, achievement backfill scope/date/Marketplace purchases, growth orders, tracker, dungeon telegraphs, poison/mask values, blocking/stats, event conditions and housing. Coverage is highlights; NA PvE, historical records/rankings and final tiers remain unchanged.",
+        "ko": "P1 직업·전투·성장 및 P2 편의입니다. 공식 한국 변경은 12월 16일 07:30 KST 점검 완료 뒤 적용됐습니다. 수정 패치는 새 서버 장비 획득 업적의 진행도 소급 적용을 대체 일정 없이 연기했고, 점검 공지는 점검 전 회랑 이용 캐릭터에게 이번에 한해 개편 회랑 재이용을 허용했습니다. 회랑 열쇠/상자, 아웃랜드 독기/방독면 조정, 1회 성장 지령서, HUD 추적기, 흡인 45→30 수정, 수치 없는 냉기 폭풍 수정, 던전 마감/전조, 악몽/PvP 수정, 기간제 크리스마스 버프는 기존 검토와 같습니다. 정확한 공개 대상은 /updates/kr-6b219538b91033e0fd946860/·/guides/abyss-outland/·/routines/·/start/·/endgame/ 및 지정 직업/스킬/던전/지도/설정 페이지와 한국어 대응 페이지이고, 소스 대상은 data/patch-reviews.json·data/skill-snapshot.json·data/coverage-audit.json·outland.py·progression.py·routines.py·onboarding.py·fieldtips.py·worldmap.py·encounters.py·fieldnotes.py입니다. 클라이언트 툴팁/시간/로테이션, 회랑 열쇠/상자/재이용/초기화, 업적 소급 범위/일정/거래소 구매, 성장 지령서, 추적기, 던전 전조, 독기/방독면 수치, 막기/능력치, 이벤트 조건, 영지 기능은 직접 검증 대기입니다. 검토 범위는 highlights이며 북미 PvE·과거 기록/순위·최종 티어는 유지합니다."
       },
       "status": "needs-evidence",
       "sources": [
         {
-          "title": "NC · 12/16(수) 업데이트 노트",
+          "title": "NC · 12/16(수) 업데이트 노트 (수정 12/16 6:23)",
           "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b219538b91033e0fd946860",
-          "contentHash": "46372662bceee437af9ab5e698d3c7498d8f692bfb4a9c5379ee8cf7eb9c0c38"
+          "contentHash": "8fc828c51c24bf82dae634db8a9c6f8eedfea3b2f857d9470e85b52c3938f008"
+        },
+        {
+          "title": "NC · 12/16(수) AION2 정기점검 안내 (완료)",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b211db0b91033e0fd9467c5",
+          "contentHash": "015c8264a937a1bdf1d0475d8346e821831c4ce8c41bc589006772e7c673bf25"
+        }
+      ]
+    },
+    {
+      "id": "kr-20261216-chapter1-item-expiry",
+      "region": "KR",
+      "reviewedAt": "2026-12-16T08:55:09Z",
+      "title": {
+        "en": "December 23 KR · Chapter 1 first-half item expiry",
+        "ko": "12월 23일 한국 · Chapter 1 전반부 아이템 만료"
+      },
+      "finding": {
+        "en": "P1 growth-route deadline. Official fact: at the Chapter 1 first-half close on December 23 05:00 KST, items whose own tooltip expires then are deleted automatically. NC lists only examples: Small/regular Odyle Energy, Stigma, Content Use Recharge Selection Chest, lower/middle Abyss Rift Stones, Shugo Festival Reward Key, Unknown Fissure/Nightmare/Ascension challenge tickets and Daeva Special Supply Chest. The list is incomplete and same-named items may have different expiry dates by acquisition time. Guide-impact interpretation: /routines/ and /ko/routines/ now tell KR players to inspect each tooltip and spend only items showing that expiry; source targets are routines.py, data/news.json and data/coverage-audit.json. Direct verification pending: each inventory tooltip, item binding, conversion/use eligibility, exact deletion, server/character storage and whether NC revises the plan. No NA, class, skill, eDPS, historical ranking or tier change.",
+        "ko": "P1 성장 동선 마감입니다. 공식 확인: Chapter 1 전반부가 끝나는 12월 23일 05:00 KST에 각 아이템 툴팁상 유효기간이 끝나면 자동 삭제됩니다. NC가 든 예시는 작은/일반 오드 에너지·성흔·콘텐츠 이용 충전권 선택 상자·어비스 하층/중층 균열석·슈고 페스타 보상 열쇠·미지의 틈새/악몽/각성전 도전권·데바의 특별 보급 상자입니다. 목록은 일부이며 같은 이름도 획득 시점에 따라 만료일이 다를 수 있습니다. 공략 영향 해석: /routines/·/ko/routines/에서 한국 이용자가 각 툴팁을 확인하고 실제 해당 만료가 표시된 아이템만 먼저 쓰도록 안내합니다. 소스 대상은 routines.py·data/news.json·data/coverage-audit.json입니다. 직접 검증 대기: 각 인벤토리 툴팁·귀속·변환/사용 자격·실제 삭제·서버/캐릭터 창고·후속 공지 수정 여부입니다. 북미·직업·스킬·eDPS·과거 순위·티어는 바꾸지 않습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · Chapter 1. 전반부 종료 및 아이템 삭제 안내",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6820bb701661b6444b4d892f",
+          "contentHash": "55ee96986e6984b2dd307eca77e2ac638dd353ef02ecd6b8a40a31dde9cfb125"
+        }
+      ]
+    },
+    {
+      "id": "na-20261216-season2-brawler-class-rework",
+      "region": "NA",
+      "reviewedAt": "2026-12-16T08:59:19Z",
+      "title": {
+        "en": "December 16 NA · Season 2, Brawler and class rework",
+        "ko": "12월 16일 북미 · 시즌 2·권성·직업 개편"
+      },
+      "finding": {
+        "en": "P0 catalog gap and P1 combat/growth/map changes. Official facts: NA launches Brawler, two new dungeons, Season 2 growth/support and extensive numeric changes for Gladiator, Templar, Assassin, Ranger, Sorcerer, Spiritmaster, Chanter and Cleric; Abyss, weekly counters, Hidden Cubes, field-boss map state and timed items also change. Guide interpretation and exact targets are recorded in the hash-bound highlights review. Direct verification remains for Brawler IDs/tooltips/icons/rotations, all class coefficients/conditions, new bosses, unlocks/costs/rewards, counters/resets, coordinates/spawns and expiries. data/skills.json stays unchanged because the official notice provides no compatible Brawler skill IDs or full level tooltips. Historical records and final tiers are preserved.",
+        "ko": "P0 직업 목록 공백과 P1 전투·성장·지도 변경입니다. 공식 확인: 북미에 권성·신규 던전 2종·시즌 2 성장/지원이 추가되고 검성·수호성·살성·궁성·마도성·정령성·호법성·치유성에 대규모 수치 변경이 적용됩니다. 어비스·주간 횟수·히든 큐브·필드 보스 지도 상태·기간 아이템도 바뀝니다. 공략 해석과 정확한 대상은 해시에 묶인 highlights 검토에 기록했습니다. 권성 ID/툴팁/아이콘/로테이션, 모든 직업 계수/조건, 신규 보스, 해금/비용/보상, 횟수/초기화, 좌표/스폰, 만료는 직접 검증 대기입니다. 공식 공지에 호환 가능한 권성 스킬 ID와 전체 레벨 툴팁이 없어 data/skills.json은 바꾸지 않았습니다. 과거 기록·최종 티어는 보존합니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · Patch Notes | December 16",
+          "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2",
+          "contentHash": "0f31a0bf91aec4f93987fb36b78c8409d091011ed2bfd08e5a443d32b334a16a"
         }
       ]
     }

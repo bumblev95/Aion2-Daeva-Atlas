@@ -67,8 +67,9 @@ async function contained(page, label) {
       await page.locator('#routine-conquest a[href="#routine-source-global"]').click();
       await page.waitForURL('**/#routine-source-global');
       assert.equal(await page.locator('#routine-source-global').isVisible(), true);
-      assert.equal(await page.locator('#routine-sources li').count(), 16);
+      assert.equal(await page.locator('#routine-sources li').count(), 17);
       assert.equal(await page.locator('#routine-source-na-dec8').count(), 1);
+      assert.equal(await page.locator('#routine-source-kr-dec16-expiry').count(), 1);
       await page.locator('.reader-tabs a[href="#reward-uses"]').click();
       await page.waitForURL('**/#reward-uses');
       assert.equal(await page.locator('#reward-ap').isVisible(), true);

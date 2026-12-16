@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTICLE_ID = "6b219538b91033e0fd946860"
-SOURCE_HASH = "46372662bceee437af9ab5e698d3c7498d8f692bfb4a9c5379ee8cf7eb9c0c38"
+SOURCE_HASH = "8fc828c51c24bf82dae634db8a9c6f8eedfea3b2f857d9470e85b52c3938f008"
 
 
 def load(path):
@@ -33,7 +33,22 @@ class December16KrUpdateTests(unittest.TestCase):
         self.assertEqual("KR", fixed["region"])
         self.assertEqual(45, fixed["skills"]["siphon"]["beforeCooldownSeconds"])
         self.assertEqual(30, fixed["skills"]["siphon"]["cooldownSeconds"])
+        self.assertTrue(fixed["skills"]["siphon"]["officialFixLive"])
         self.assertTrue(fixed["skills"]["siphon"]["directVerificationPending"])
+
+    def test_source_revision_records_delay_and_corridor_replay(self):
+        review = load("data/patch-reviews.json")[ARTICLE_ID]
+        achievement = next(
+            change for change in review["changes"]
+            if change["subject"]["en"] == "Retroactive achievement progress delayed"
+        )
+        corridor = next(
+            change for change in review["changes"]
+            if change["subject"]["en"] == "Abyss Corridor keys and chests"
+        )
+        self.assertEqual("system", achievement["type"])
+        self.assertIn("one extra", review["summary"]["en"])
+        self.assertIn("rollout only", corridor["description"]["en"])
 
     def test_qualitative_fixes_do_not_create_damage_inputs(self):
         review = load("data/patch-reviews.json")[ARTICLE_ID]
