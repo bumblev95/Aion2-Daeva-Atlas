@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-17T23:35:17Z",
+  "checkedAt": "2026-12-18T05:10:06Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-17T23:35:17Z",
-      "lastSuccessAt": "2026-12-17T23:35:17Z",
+      "checkedAt": "2026-12-18T05:10:06Z",
+      "lastSuccessAt": "2026-12-18T05:10:06Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -10166,11 +10166,31 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-17T23:35:17Z",
-      "lastSuccessAt": "2026-12-17T23:35:17Z",
+      "checkedAt": "2026-12-18T05:10:06Z",
+      "lastSuccessAt": "2026-12-18T05:10:06Z",
       "error": null,
       "fromCache": false,
       "items": [
+        {
+          "id": "6b24bb781252642c842ded10",
+          "title": "[안내] 운영정책 위반 및 임시보호 계정들에 대한 게임 이용제한 안내 [364차]",
+          "region": "KR",
+          "kind": "news",
+          "source": "kr-notice",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b24bb781252642c842ded10",
+          "publishedAt": "2026-12-18T04:50:00.205Z",
+          "sourceUpdatedAt": "2026-12-18T04:50:18.723Z",
+          "contentHash": null,
+          "bodyState": "not-required",
+          "reviewState": "official",
+          "summary": {},
+          "changes": [],
+          "classScopeReviewed": false,
+          "reviewedAt": null,
+          "displayTitle": {},
+          "detail": {},
+          "followups": []
+        },
         {
           "id": "6b22462c1252642c842decc5",
           "title": "[당첨자 안내] AION2 크리스마스 선물 대방출! 특집 방송 경품 당첨자",
@@ -10711,26 +10731,6 @@
           "followups": []
         },
         {
-          "id": "6b17e3302882fec9dc91af37",
-          "title": "[안내] 12/9(수) AION2 정기점검 안내 (완료)",
-          "region": "KR",
-          "kind": "news",
-          "source": "kr-notice",
-          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b17e3302882fec9dc91af37",
-          "publishedAt": "2026-12-08T11:00:00.409Z",
-          "sourceUpdatedAt": "2026-12-09T01:00:29.634Z",
-          "contentHash": null,
-          "bodyState": "not-required",
-          "reviewState": "official",
-          "summary": {},
-          "changes": [],
-          "classScopeReviewed": false,
-          "reviewedAt": null,
-          "displayTitle": {},
-          "detail": {},
-          "followups": []
-        },
-        {
           "id": "6b0f51702f6f863e479f6cf5",
           "title": "[안내] 12월 1주차 알려진 이슈 및 조치 안내 (수정 12/3 14:32)",
           "region": "KR",
@@ -11174,8 +11174,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-17T23:35:17Z",
-      "lastSuccessAt": "2026-12-17T23:35:17Z",
+      "checkedAt": "2026-12-18T05:10:06Z",
+      "lastSuccessAt": "2026-12-18T05:10:06Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -14263,8 +14263,8 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-17T23:35:17Z",
-      "lastSuccessAt": "2026-12-17T23:35:17Z",
+      "checkedAt": "2026-12-18T05:10:06Z",
+      "lastSuccessAt": "2026-12-18T05:10:06Z",
       "error": null,
       "fromCache": false,
       "items": [
