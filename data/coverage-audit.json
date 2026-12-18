@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-16T20:58:17Z",
+  "reviewedAt": "2026-12-18T20:53:55Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -868,6 +868,27 @@
         {
           "title": "NC · Season 2 Known Issues [Updated Dec 16, 5:30 PST]",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2163b3aed1d8f879da6f46"
+        }
+      ]
+    },
+    {
+      "id": "na-20261223-dramata-system-class-preview",
+      "region": "NA",
+      "reviewedAt": "2026-12-18T20:53:55Z",
+      "title": {
+        "en": "December 23 NA · Dramata, progression and class preview",
+        "ko": "12월 23일 북미 · 드라마타·성장·직업 변경 예고"
+      },
+      "finding": {
+        "en": "P1 combat, dungeon and progression preview for the December 22 PST / December 23 CET update. Official facts: Dying Dramata's Nest opens; Heroic Guards, Greaves and Helms recipes are added; Odyle Gathering counts toward the Growth Support Feather Gathering requirement; opposing factions can add each other as friends; cooldown/status displays improve; and Outer Abyss Commands count toward Abyss Season Missions. Sorcerer damage, Spiritmaster skills/Spirits and Brawler skills receive unspecified adjustments, while Chanter loses the Tempest's Call healing penalty. No coefficient, cooldown or level effect is stated. Guide-impact interpretation: retain current live rules and numerical models until the implementation patch and client checks. Exact existing public targets are /dungeons/, /guides/dungeon-rewards/, /guides/endgame-crafts/, /routines/, /endgame/, /start/?view=settings#field-tips, /classes/sorcerer/, /classes/chanter/, /classes/spiritmaster/ and their Korean counterparts, plus the /classes/ catalog because no Brawler class route exists. Source targets are fieldnotes.py, progression.py, advancedguides.py, routines.py, poststory.py, onboarding.py, fieldtips.py, data/news.json, data/coverage-audit.json and research/na-december23-preview-review-2026-12-18.json. Direct verification pending: Dramata difficulty/region/unlock/gate/pattern triggers/telegraphs/responses/enrage/rewards/reset; recipe unlock/material/cost/binding/output; gathering counters/prerequisites/resets; cross-faction friend scope; UI labels/timers/save behavior; mission counters/reset; every affected class tooltip/coefficient/cooldown/condition/level effect/animation/rotation; Tempest's Call healing scope; and compatible Brawler IDs/icons. This preview is not live yet, does not resolve the known mission issue until applied, and does not change skill/eDPS inputs, historical records, rankings or final tiers.",
+        "ko": "P1 전투·던전·성장 변경 예고이며 적용 예정은 PST 12월 22일/CET 12월 23일입니다. 공식 확인 사실: 죽어가는 드라마타의 둥지가 열리고 영웅 등급 완갑·하의·투구 제작식이 추가됩니다. 성장 지원의 깃털 채집 조건에는 오딜 채집도 집계되고, 상대 종족 친구 추가·쿨다운/상태 효과 표시 개선·외곽 어비스 사명의 어비스 시즌 미션 집계가 예고됐습니다. 마도성 피해·정령성 스킬/정령 능력·권성 스킬은 대상과 방향이 없는 조정이며, 호법성은 폭풍의 부름 사용 시 치유 페널티가 제거됩니다. 계수·쿨타임·레벨 효과는 공개되지 않았습니다. 공략 영향 해석: 적용 패치와 클라이언트 확인 전까지 현재 상시 규칙과 수치 모델을 유지합니다. 실제 존재하는 공개 대상은 /dungeons/·/guides/dungeon-rewards/·/guides/endgame-crafts/·/routines/·/endgame/·/start/?view=settings#field-tips·/classes/sorcerer/·/classes/chanter/·/classes/spiritmaster/ 및 한국어 대응 페이지이고, 권성 직업 경로가 없으므로 /classes/ 목록의 데이터 공백을 대상으로 둡니다. 소스 대상은 fieldnotes.py·progression.py·advancedguides.py·routines.py·poststory.py·onboarding.py·fieldtips.py·data/news.json·data/coverage-audit.json·research/na-december23-preview-review-2026-12-18.json입니다. 직접 검증 대기: 드라마타 난도/지역/해금/입장/패턴 발동/전조/대응/광폭화/보상/초기화, 제작식 해금/재료/비용/귀속/결과, 채집 집계/선행/초기화, 상대 종족 친구 범위, UI 문구/타이머/저장, 사명 집계/초기화, 영향 직업의 툴팁/계수/쿨타임/조건/레벨 효과/동작/로테이션, 폭풍의 부름 치유 범위, 권성 호환 ID/아이콘입니다. 아직 적용 전이므로 알려진 사명 문제의 해결로 확정하지 않으며 스킬/eDPS 입력·과거 기록·순위·최종 티어를 바꾸지 않습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · [Notice] December 23 (Wed) Update Preview",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b25135b67990ceee566b990",
+          "contentHash": "9d94cc4a60d9502f0150ba89ceb54a0b6623b973248ca04046dcb789a39ca599"
         }
       ]
     }
