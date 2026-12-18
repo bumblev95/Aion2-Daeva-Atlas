@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "reviewedAt": "2026-12-18T20:53:55Z",
+  "article": {
+    "id": "6b25135b67990ceee566b990",
+    "title": "[Notice] December 23 (Wed) Update Preview",
+    "region": "NA",
+    "kind": "news",
+    "publishedAt": "2026-12-18T20:00:00.001Z",
+    "sourceUpdatedAt": "2026-12-18T20:09:23.840Z",
+    "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b25135b67990ceee566b990",
+    "contentHash": "9d94cc4a60d9502f0150ba89ceb54a0b6623b973248ca04046dcb789a39ca599",
+    "hashScope": "SHA-256 of the official title, a newline, and the normalized official article body",
+    "pageMarkupHash": "3aac109d0c47c37ce3fa0ec434c4bbfa64eb85fe8984e9624ec6e3a7e50856a8",
+    "reviewState": "official",
+    "revisionNote": "This source-bound editorial review is separate from the official headline card. A later source timestamp or body hash requires a new review; collection time is not used as the review date."
+  },
+  "coverage": "highlights",
+  "classification": [
+    "buff",
+    "adjustment",
+    "system"
+  ],
+  "classIds": [
+    "sorcerer",
+    "chanter",
+    "spiritmaster",
+    "brawler"
+  ],
+  "effectiveAt": {
+    "pst": "2026-12-22",
+    "cet": "2026-12-23",
+    "state": "announced"
+  },
+  "summary": {
+    "en": "The NA December 22 PST / December 23 CET preview announces Dying Dramata's Nest, three Heroic armor recipes, progression and social/UI changes, an Outer Abyss mission-count fix, and qualitative adjustments for Sorcerer, Chanter, Spiritmaster and Brawler. It gives no skill coefficients, cooldowns or level effects.",
+    "ko": "북미 12월 22일 PST/23일 CET 업데이트 예고는 죽어가는 드라마타의 둥지, 영웅 방어구 제작식 3종, 성장·친구·UI 변경, 외곽 어비스 사명 집계 수정과 마도성·치유성·정령성·권성의 정성적 조정을 알립니다. 스킬 계수·쿨타임·레벨 효과는 공개하지 않았습니다."
+  },
+  "announcedFacts": [
+    {
+      "classification": "system",
+      "effectiveAt": "2026-12-22 PST / 2026-12-23 CET",
+      "en": "Expedition Dying Dramata's Nest will open. The notice does not state its difficulty, entry gate, mechanics, rewards or reset.",
+      "ko": "원정 죽어가는 드라마타의 둥지가 열립니다. 공지는 난도·입장 조건·기믹·보상·초기화를 밝히지 않았습니다."
+    },
+    {
+      "classification": "system",
+      "effectiveAt": "2026-12-22 PST / 2026-12-23 CET",
+      "en": "Crafting recipes will be added for Heroic-grade Guards, Greaves and Helms.",
+      "ko": "영웅 등급 완갑·하의·투구 제작식이 추가됩니다."
+    },
+    {
+      "classification": "system",
+      "effectiveAt": "2026-12-22 PST / 2026-12-23 CET",
+      "en": "Odyle Gathering will also count toward the Growth Support Feather Gathering requirement, and opposing-faction characters can be added as friends.",
+      "ko": "성장 지원의 깃털 채집 조건에 오딜 채집도 집계되고 상대 종족 캐릭터를 친구로 추가할 수 있게 됩니다."
+    },
+    {
+      "classification": "system",
+      "effectiveAt": "2026-12-22 PST / 2026-12-23 CET",
+      "en": "Skill cooldown and status-effect displays will be improved. The notice gives no exact layout or behavior.",
+      "ko": "스킬 재사용 대기시간과 상태 효과 표시가 개선됩니다. 정확한 화면 구성이나 동작은 공개하지 않았습니다."
+    },
+    {
+      "classification": "system",
+      "effectiveAt": "2026-12-22 PST / 2026-12-23 CET",
+      "en": "Completed Outer Abyss Command missions will count toward Abyss-related Season Missions, addressing the currently listed Season 2 progression issue.",
+      "ko": "외곽 어비스 사명 완료가 어비스 관련 시즌 미션에 집계되어 현재 알려진 시즌 2 진행 문제를 해소할 예정입니다."
+    },
+    {
+      "classification": "adjustment",
+      "classId": "sorcerer",
+      "effectiveAt": "2026-12-22 PST / 2026-12-23 CET",
+      "en": "Damage for unspecified Sorcerer skills will be adjusted. Direction and values are not announced.",
+      "ko": "일부 마도성 스킬 피해가 조정됩니다. 대상·방향·수치는 공개되지 않았습니다."
+    },
+    {
+      "classification": "buff",
+      "classId": "chanter",
+      "effectiveAt": "2026-12-22 PST / 2026-12-23 CET",
+      "en": "The healing penalty applied when Chanter uses Tempest's Call will be removed.",
+      "ko": "호법성이 폭풍의 부름을 사용할 때 적용되던 치유 페널티가 제거됩니다."
+    },
+    {
+      "classification": "adjustment",
+      "classId": "spiritmaster",
+      "effectiveAt": "2026-12-22 PST / 2026-12-23 CET",
+      "en": "Unspecified Spiritmaster skills and Spirit abilities will be adjusted. Direction and values are not announced.",
+      "ko": "일부 정령성 스킬과 정령 능력이 조정됩니다. 대상·방향·수치는 공개되지 않았습니다."
+    },
+    {
+      "classification": "adjustment",
+      "classId": "brawler",
+      "effectiveAt": "2026-12-22 PST / 2026-12-23 CET",
+      "en": "Unspecified Brawler skills will be adjusted. Direction and values are not announced.",
+      "ko": "일부 권성 스킬이 조정됩니다. 대상·방향·수치는 공개되지 않았습니다."
+    }
+  ],
+  "impact": {
+    "priority": "P1",
+    "reason": {
+      "en": "The notice changes next week's combat, dungeon, crafting and progression behavior, but it is a preview and omits the details required to rewrite evergreen boss tactics or eDPS inputs.",
+      "ko": "다음 주 전투·던전·제작·성장 동작에 영향을 주지만 예고 공지이며 상시 보스 공략이나 eDPS 입력을 수정할 세부 정보가 없습니다."
+    },
+    "interpretation": {
+      "en": "Keep the current NA guides and numerical models unchanged until the implementation notes and client checks confirm the exact skills, values, conditions and system behavior. The Chanter penalty removal is a directional buff; the other class lines are neutral adjustments because direction is not stated.",
+      "ko": "적용 패치와 클라이언트 확인으로 정확한 스킬·수치·조건·시스템 동작이 확인될 때까지 현재 북미 공략과 수치 모델을 유지합니다. 치유성 페널티 제거는 방향이 확인된 버프이며 나머지 직업 문구는 방향이 없어 중립 조정으로 분류합니다."
+    },
+    "publicTargets": [
+      "/updates/",
+      "/ko/updates/",
+      "/dungeons/",
+      "/ko/dungeons/",
+      "/guides/dungeon-rewards/",
+      "/ko/guides/dungeon-rewards/",
+      "/guides/endgame-crafts/",
+      "/ko/guides/endgame-crafts/",
+      "/routines/",
+      "/ko/routines/",
+      "/endgame/",
+      "/ko/endgame/",
+      "/start/?view=settings#field-tips",
+      "/ko/start/?view=settings#field-tips",
+      "/classes/sorcerer/",
+      "/ko/classes/sorcerer/",
+      "/classes/chanter/",
+      "/ko/classes/chanter/",
+      "/classes/spiritmaster/",
+      "/ko/classes/spiritmaster/",
+      "/classes/",
+      "/ko/classes/"
+    ],
+    "sourceTargets": [
+      "data/news.json",
+      "data/coverage-audit.json",
+      "research/na-december23-preview-review-2026-12-18.json",
+      "fieldnotes.py",
+      "progression.py",
+      "advancedguides.py",
+      "routines.py",
+      "poststory.py",
+      "onboarding.py",
+      "fieldtips.py"
+    ]
+  },
+  "directVerification": [
+    "Dying Dramata's Nest NA difficulty, region, unlock, entry gate, boss phases, pattern triggers, telegraphs, responses, enrage, rewards and reset",
+    "Heroic Guards, Greaves and Helms recipe unlock, materials, cost, binding, output, item level and crafting limits",
+    "Odyle Gathering and Feather Gathering counter behavior, eligible nodes, account/character scope, prerequisite and reset",
+    "cross-faction friend request, acceptance, visibility, interaction, block and server scope",
+    "skill cooldown and status-effect UI labels, position, timers, stacking, save scope and combat behavior",
+    "Outer Abyss Command counter before and after each mission, eligible Season Mission objective and weekly reset",
+    "Sorcerer, Chanter, Spiritmaster and Brawler tooltips, coefficients, cooldowns, level effects, condition gates, animation time and reproducible rotations after the update",
+    "Tempest's Call healing penalty removal, affected healing sources, self/party scope and status display",
+    "Brawler compatible IDs, icons and a public class/skill data route, which the current catalog does not contain"
+  ],
+  "notSupported": [
+    "Treating the preview as applied before the December 22 PST / December 23 CET update",
+    "Inventing a coefficient, cooldown, skill-level effect, damage percentage or eDPS change from qualitative class wording",
+    "Applying this NA preview to KR or applying unrelated KR balance values to NA",
+    "Changing historical DPS observations, rankings or publishing a final class tier",
+    "Claiming complete review of event, reward or product tables that are outside this highlights notice"
+  ]
+}
