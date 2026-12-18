@@ -29,7 +29,7 @@ class NADecember23PreviewTest(unittest.TestCase):
         self.assertEqual(review['article']['sourceUpdatedAt'], '2026-12-18T20:09:23.840Z')
         self.assertEqual(review['article']['reviewState'], 'official')
         self.assertEqual(review['coverage'], 'highlights')
-        self.assertEqual(review['classification'], ['buff', 'adjustment', 'system'])
+        self.assertEqual(review['classification'], ['buff', 'adjustment', 'bugfix', 'system'])
         self.assertEqual(review['effectiveAt']['state'], 'announced')
 
     def test_audit_separates_official_facts_from_pending_verification(self):

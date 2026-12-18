@@ -19,6 +19,7 @@
   "classification": [
     "buff",
     "adjustment",
+    "bugfix",
     "system"
   ],
   "classIds": [
@@ -62,7 +63,7 @@
       "ko": "스킬 재사용 대기시간과 상태 효과 표시가 개선됩니다. 정확한 화면 구성이나 동작은 공개하지 않았습니다."
     },
     {
-      "classification": "system",
+      "classification": "bugfix",
       "effectiveAt": "2026-12-22 PST / 2026-12-23 CET",
       "en": "Completed Outer Abyss Command missions will count toward Abyss-related Season Missions, addressing the currently listed Season 2 progression issue.",
       "ko": "외곽 어비스 사명 완료가 어비스 관련 시즌 미션에 집계되어 현재 알려진 시즌 2 진행 문제를 해소할 예정입니다."
