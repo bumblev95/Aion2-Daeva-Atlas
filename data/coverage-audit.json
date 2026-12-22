@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-18T20:53:55Z",
+  "reviewedAt": "2026-12-22T20:54:42Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -889,6 +889,27 @@
           "title": "NC · [Notice] December 23 (Wed) Update Preview",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b25135b67990ceee566b990",
           "contentHash": "9d94cc4a60d9502f0150ba89ceb54a0b6623b973248ca04046dcb789a39ca599"
+        }
+      ]
+    },
+    {
+      "id": "kr-20261223-content-abyss-rift-class-update",
+      "region": "KR",
+      "reviewedAt": "2026-12-22T20:54:42Z",
+      "title": {
+        "en": "December 23 KR · content, Abyss, Rift and class changes",
+        "ko": "12월 23일 한국 · 콘텐츠·어비스·균열·직업 변경"
+      },
+      "finding": {
+        "en": "P1 combat, dungeon, progression and route changes plus P2 convenience. Official facts: after the announced December 23 maintenance, KR adds Arcanis of the Void, Frostwind Valley and Nightmare VI targets; moves Abyss occupations earlier, rematches 21 groups and deletes unused keys; reduces Outland medium/high chest spawns; consolidates front/rear stats; changes Rift protection/missions; and changes Gladiator, Templar, Brawler, Spiritmaster and Ranger. Guide-impact interpretation: new encounter, weekly, gear/stat and class advice must wait for client reproduction; KR PvP/control inputs stay region-bound and do not change NA PvE, eDPS, historical records, rankings or tiers. Exact public targets are /updates/kr-6b2acfb8792f576aeb65654b/, /dungeons/, /guides/abyss-outland/, /maps/, /start/, /endgame/, /routines/, the four existing class pages, named skill pages and /classes/ for the missing Brawler route; source targets are data/patch-reviews.json, data/skill-snapshot.json, data/coverage-audit.json and the named guide modules. Direct verification pending: maintenance reopening; every boss difficulty/gate/pattern/reward/reset; Abyss schedule/group/HP/keys; Outland spawns/fall; stat conversion; Rift targets/missions; housing costs/refund; recipes; map coordinates/spawns; and all class tooltips/PvP values/conditions/specializations/trackers/animations/rotations. Coverage is highlights; full event, pass, reward, product and server-group tables were not re-audited, and final builds/tiers remain blocked.",
+        "ko": "P1 전투·던전·성장·동선 및 P2 편의 변경입니다. 공식 확인 사실: 12월 23일 점검 후 한국에 공허의 아르카니스·서리바람 협곡·악몽 VI 대상이 추가되고, 어비스 점령 일정이 앞당겨져 21개 그룹을 재매칭하며 미사용 열쇠를 삭제합니다. 아웃랜드 중급/상급 상자 출현은 감소하고 전후방 능력치가 통합되며 시공의 균열 보호/미션과 검성·수호성·권성·정령성·궁성이 바뀝니다. 공략 영향 해석: 신규 보스·주간 동선·장비/능력치·직업 조언은 클라이언트 재현 후 수정해야 하며 한국 PvP/제어 입력은 지역에 묶어 북미 PvE·eDPS·과거 기록·순위·티어를 바꾸지 않습니다. 정확한 공개 대상은 /updates/kr-6b2acfb8792f576aeb65654b/·/dungeons/·/guides/abyss-outland/·/maps/·/start/·/endgame/·/routines/·기존 4직업 페이지·지정 스킬 페이지와 권성 경로가 없는 /classes/이고, 소스 대상은 data/patch-reviews.json·data/skill-snapshot.json·data/coverage-audit.json 및 지정 공략 모듈입니다. 직접 검증 대기: 점검 재오픈, 보스별 난도/입장/패턴/보상/초기화, 어비스 일정/그룹/생명력/열쇠, 아웃랜드 스폰/추락, 능력치 변환, 균열 대상/미션, 영지 비용/차액, 제작식, 지도 좌표/스폰, 직업별 툴팁/PvP 수치/조건/특화/추적/동작/로테이션입니다. 검토 범위는 highlights이며 이벤트·패스·보상·상품·서버 그룹 표 전체를 다시 검토하지 않았고 최종 빌드/티어는 계속 보류합니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · 12/23(수) 업데이트 노트",
+          "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b2acfb8792f576aeb65654b",
+          "contentHash": "cc4bf4c4abd414e8e73a7780f61c4c2fc822df9cc94ef166dc1825e341b84285"
         }
       ]
     }
