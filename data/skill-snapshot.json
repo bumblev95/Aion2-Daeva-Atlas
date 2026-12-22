@@ -1156,7 +1156,41 @@
           "pveBoostAndTolerancePercentPerLevel": 0.5
         }
       }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-12-23",
+      "effectiveState": "announced-after-maintenance",
+      "reviewedAt": "2026-12-22T20:54:42Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b2acfb8792f576aeb65654b",
+      "sourceUpdatedAt": "2026-12-22T19:30:21.049Z",
+      "sourceHash": "cc4bf4c4abd414e8e73a7780f61c4c2fc822df9cc94ef166dc1825e341b84285",
+      "calculationState": "KR-only PvP/control inputs announced for after December 23 maintenance; reopening and client reproduction remain pending; not applied to Global/NA PvE, eDPS, historical observations, rankings or final tiers",
+      "skills": {
+        "overhead-slam": {
+          "pvpDamageChangePercent": -10,
+          "directVerificationPending": true
+        },
+        "shield-smite": {
+          "pvpStunChanceChangePercent": -10,
+          "finalAbsoluteChanceNotStated": true,
+          "directVerificationPending": true
+        },
+        "summon-earth-spirit": {
+          "beforeTauntHitChancePercent": 30,
+          "tauntHitChancePercent": 10,
+          "affectsControlNotEdps": true,
+          "directVerificationPending": true
+        }
+      },
+      "unmatchedSkillInputs": {
+        "gladiator-upward-strike": {
+          "officialNameKo": "올려 치기",
+          "pvpDamageChangePercent": -10,
+          "reason": "The official KR notice names a derived/uncatalogued skill without a compatible Global base skill record."
+        }
+      }
     }
   ],
-  "lastOfficialOverrideReviewedAt": "2026-12-16T20:58:17Z"
+  "lastOfficialOverrideReviewedAt": "2026-12-22T20:54:42Z"
 }
