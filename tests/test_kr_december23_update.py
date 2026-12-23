@@ -5,7 +5,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTICLE_ID = "6b2acfb8792f576aeb65654b"
-SOURCE_HASH = "cc4bf4c4abd414e8e73a7780f61c4c2fc822df9cc94ef166dc1825e341b84285"
+SOURCE_HASH = "a1d44aeb9e7d0774dc7336fe3ce7ee2db0dcd1dbfbef5cf072d7508c63c9cadc"
+OLD_SOURCE_HASH = "cc4bf4c4abd414e8e73a7780f61c4c2fc822df9cc94ef166dc1825e341b84285"
 
 
 def load(path):
@@ -19,6 +20,7 @@ class December23KrUpdateTests(unittest.TestCase):
         self.assertEqual("highlights", review["detail"]["coverage"])
         self.assertTrue(review["classScopeReviewed"])
         self.assertNotIn("complete", review["summary"]["en"].lower())
+        self.assertIn("two counts", review["summary"]["en"])
 
     def test_kr_inputs_are_separate_and_do_not_invent_final_templar_chance(self):
         snapshot = load("data/skill-snapshot.json")
@@ -30,6 +32,7 @@ class December23KrUpdateTests(unittest.TestCase):
         self.assertEqual(30, override["skills"]["summon-earth-spirit"]["beforeTauntHitChancePercent"])
         self.assertEqual(10, override["skills"]["summon-earth-spirit"]["tauntHitChancePercent"])
         self.assertIn("not applied to Global/NA PvE", override["calculationState"])
+        self.assertTrue(any(x.get("sourceHash") == OLD_SOURCE_HASH for x in snapshot["officialOverrides"]))
 
     def test_non_numeric_fixes_do_not_create_damage_values(self):
         review = load("data/patch-reviews.json")[ARTICLE_ID]
@@ -49,6 +52,13 @@ class December23KrUpdateTests(unittest.TestCase):
             self.assertIn(token, item["finding"]["en"])
         for token in ("공식 확인 사실:", "공략 영향 해석:", "직접 검증 대기:"):
             self.assertIn(token, item["finding"]["ko"])
+
+    def test_temporary_maintenance_fix_has_no_invented_damage_value(self):
+        audit = load("data/coverage-audit.json")
+        item = next(x for x in audit["items"] if x["id"] == "kr-20261223-temporary-maintenance-spiritmaster-armael")
+        self.assertEqual("needs-evidence", item["status"])
+        self.assertIn("No damage percentage is inferred", item["finding"]["en"])
+        self.assertIn("실제 재오픈", item["finding"]["ko"])
 
 
 if __name__ == "__main__":

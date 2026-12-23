@@ -13433,8 +13433,8 @@
   "6b2acfb8792f576aeb65654b": {
     "kind": "patch",
     "source": "NC KR",
-    "contentHash": "cc4bf4c4abd414e8e73a7780f61c4c2fc822df9cc94ef166dc1825e341b84285",
-    "reviewedAt": "2026-12-22T20:54:42Z",
+    "contentHash": "a1d44aeb9e7d0774dc7336fe3ce7ee2db0dcd1dbfbef5cf072d7508c63c9cadc",
+    "reviewedAt": "2026-12-23T09:04:14Z",
     "classScopeReviewed": true,
     "sourceUrl": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b2acfb8792f576aeb65654b",
     "title": {
@@ -13442,8 +13442,8 @@
       "ko": "12월 23일 한국 패치"
     },
     "summary": {
-      "en": "KR adds Arcanis of the Void and Frostwind Valley, expands Nightmare VI, advances Abyss occupation schedules and rematches servers, consolidates front/rear combat stats, changes Rift protections, and adjusts or fixes Gladiator, Templar, Brawler, Spiritmaster and Ranger. Coverage is highlights: full event, pass, reward and 21-group server tables were not re-audited. The announced KR PvP/control inputs stay separate from NA PvE, historical records, rankings and final tiers.",
-      "ko": "한국은 공허의 아르카니스·서리바람 협곡과 악몽 VI 대상을 추가하고 어비스 점령 일정을 앞당겨 서버를 재매칭하며 전방/후방 전투 능력치를 통합하고 시공의 균열 보호 규칙을 바꿉니다. 검성·수호성·권성·정령성·궁성도 조정 또는 오류 수정됩니다. 이벤트·패스·보상·21개 서버 그룹 표 전체를 다시 정리하지 않은 highlights 검토입니다. 한국 PvP/제어 수치는 북미 PvE·과거 기록·순위·최종 티어와 분리합니다."
+      "en": "KR adds Arcanis of the Void and Frostwind Valley, expands Nightmare VI, advances Abyss occupation schedules and rematches servers, consolidates front/rear combat stats, changes Rift protections, and adjusts or fixes Gladiator, Templar, Brawler, Spiritmaster and Ranger. The revised source clarifies that each acquisition advances the listed equipment achievements, including one count for an immediately splendid craft or two counts when a normal craft is later inherited into splendid gear. Coverage is highlights: full event, pass, reward and 21-group server tables were not re-audited. KR PvP/control inputs stay separate from NA PvE, historical records, rankings and final tiers.",
+      "ko": "한국은 공허의 아르카니스·서리바람 협곡과 악몽 VI 대상을 추가하고 어비스 점령 일정을 앞당겨 서버를 재매칭하며 전방/후방 전투 능력치를 통합하고 시공의 균열 보호 규칙을 바꿉니다. 검성·수호성·권성·정령성·궁성도 조정 또는 오류 수정됩니다. 수정 원문은 지정 장비 업적이 부위별 1회가 아니라 획득할 때마다 증가하며, 최초 빛나는 제작은 1회, 일반 제작 뒤 빛나는 장비로 계승 제작하면 총 2회 반영된다고 명확히 했습니다. 이벤트·패스·보상·21개 서버 그룹 표 전체를 다시 정리하지 않은 highlights 검토입니다. 한국 PvP/제어 수치는 북미 PvE·과거 기록·순위·최종 티어와 분리합니다."
     },
     "changes": [
       {
@@ -13702,12 +13702,12 @@
           "ko": "아웃랜드 추락 임시 조치·기타 수정"
         },
         "description": {
-          "en": "As an interim December 23 measure, characters who fall at the Outland start point die after a delay if they do not move; the actual fall correction is planned for December 30. Reward/audio/season-label/appearance/storage/tracker fixes and retroactive server-equipment achievement progress are also announced.",
-          "ko": "12월 23일 임시 조치로 아웃랜드 시작 지점에서 추락한 뒤 이동하지 않으면 일정 시간 후 사망하며 실제 추락 수정은 12월 30일로 예고됐습니다. 보상·음향·시즌 표기·외형·창고·추적 용어 수정과 과거 장비 획득 이력 기반 서버 업적 진행도 반영도 발표됐습니다."
+          "en": "As an interim December 23 measure, characters who fall at the Outland start point die after a delay if they do not move; the actual fall correction is planned for December 30. Reward/audio/season-label/appearance/storage/tracker fixes and retroactive server-equipment achievement progress are also announced. The revised source clarifies that progress increases on every acquisition rather than once per slot: an immediately splendid craft counts once, while a normal craft later inherited into splendid gear counts twice.",
+          "ko": "12월 23일 임시 조치로 아웃랜드 시작 지점에서 추락한 뒤 이동하지 않으면 일정 시간 후 사망하며 실제 추락 수정은 12월 30일로 예고됐습니다. 보상·음향·시즌 표기·외형·창고·추적 용어 수정과 과거 장비 획득 이력 기반 서버 업적 진행도 반영도 발표됐습니다. 수정 원문은 부위별 1회가 아니라 획득마다 진행도가 오르고, 최초 빛나는 제작은 1회, 일반 제작 뒤 빛나는 장비로 계승 제작하면 총 2회 반영된다고 명확히 했습니다."
         },
         "impact": {
-          "en": "P1/P2 interpretation: the fall workaround is temporary and achievement backfill may change progression state. Verify fall trigger/delay/recovery, December 30 replacement, acquisition/Marketplace history scope and resulting rewards; no unstated timing or damage value is inferred.",
-          "ko": "P1/P2 해석: 추락 조치는 임시이며 업적 소급이 진행 상태를 바꿀 수 있습니다. 추락 조건·지연·복구·12월 30일 후속 수정·획득/거래소 이력 범위·보상을 확인하며 공개되지 않은 시간이나 피해값을 추정하지 않습니다."
+          "en": "P1/P2 interpretation: the fall workaround is temporary and the clarified achievement counting can change progression state. Verify fall trigger/delay/recovery, the December 30 replacement, acquisition/Marketplace/crafting/inheritance history scope, per-acquisition counts and resulting rewards; no unstated timing or damage value is inferred.",
+          "ko": "P1/P2 해석: 추락 조치는 임시이며 명확해진 업적 집계 방식이 진행 상태를 바꿀 수 있습니다. 추락 조건·지연·복구·12월 30일 후속 수정, 획득/거래소/제작/계승 이력 범위·획득별 집계·보상을 확인하며 공개되지 않은 시간이나 피해값을 추정하지 않습니다."
         }
       }
     ],
@@ -13722,12 +13722,16 @@
           "sourceSection": "12/23 KR update note",
           "notes": [
             {
-              "en": "KR-only source published December 23 at 04:30 KST and revised at 04:30:21 KST. Changes are announced for after the December 23 regular maintenance; reopening was not confirmed during this review, so the effective state remains announced rather than client-verified.",
-              "ko": "한국 전용 원문은 12월 23일 04:30 KST에 게시되고 04:30:21 KST에 수정됐습니다. 변경은 12월 23일 정기점검 후 적용 예정이며 이번 검토 시점에는 재오픈을 확인하지 못했으므로 시행 상태는 클라이언트 검증 완료가 아닌 발표됨으로 둡니다."
+              "en": "KR-only source published December 23 at 04:30 KST and materially revised at 12:45 KST. Regular maintenance completed at 09:30 KST; a separate temporary maintenance later ran from 17:00 and was extended to 18:30 KST. The implementation is official, while direct client reproduction remains pending.",
+              "ko": "한국 전용 원문은 12월 23일 04:30 KST에 게시되고 12:45 KST에 실질적으로 수정됐습니다. 정기점검은 09:30 KST에 완료됐고 별도 임시점검은 17:00부터 진행되어 18:30 KST까지 연장됐습니다. 공식 적용 사실은 확인했지만 직접 클라이언트 재현은 대기합니다."
             },
             {
-              "en": "This editorial review is bound to source hash cc4bf4c4…. Review time is the actual editorial time, not collection time. No matching NA implementation patch was copied into this KR review or vice versa.",
-              "ko": "편집 검토는 원문 해시 cc4bf4c4…에 묶이고 검토 시각은 실제 편집 시각이며 수집 시각이 아닙니다. 대응 북미 적용 패치를 이 한국 검토에 복사하거나 한국 패치를 북미에 적용하지 않았습니다."
+              "en": "This editorial review is bound to revised source hash a1d44aeb…. Review time is the actual editorial time, not collection time. The previous cc4bf4c4… override is retained as history. No KR change is copied into NA.",
+              "ko": "편집 검토는 수정 원문 해시 a1d44aeb…에 묶이고 검토 시각은 실제 편집 시각이며 수집 시각이 아닙니다. 이전 cc4bf4c4… 입력은 이력으로 보존합니다. 한국 변경을 북미에 적용하지 않습니다."
+            },
+            {
+              "en": "The source revision adds only the acquisition-count rules for the listed server equipment achievements; it does not revise the published class values.",
+              "ko": "원문 정정은 지정 서버 장비 업적의 획득 횟수 집계 기준만 보강했으며 공지된 직업 수치는 바꾸지 않았습니다."
             }
           ],
           "tables": []
@@ -13764,6 +13768,295 @@
             {
               "en": "Verify every affected class tooltip, PvP value, condition, specialization, tracker, animation and rotation. In-game verification is unavailable here. Coverage is highlights; full events, Daeva Pass, rewards, products and the 21-group table were not re-audited, so final builds and class tiers stay blocked.",
               "ko": "영향 직업별 툴팁·PvP 수치·조건·특화·추적·동작·로테이션을 확인해야 합니다. 이 환경에서는 인게임 검증이 불가능합니다. 검토 범위는 highlights이며 이벤트·데바 패스·보상·상품·21개 그룹 표 전체를 다시 검토하지 않았으므로 최종 빌드와 직업 티어는 계속 보류합니다."
+            }
+          ],
+          "tables": []
+        }
+      ]
+    }
+  },
+  "6b2b7f80792f576aeb6565a1": {
+    "kind": "patch",
+    "source": "NC NA",
+    "contentHash": "40d9c62d25d48a6be5b6e6492408301a8e22ab02542b6ce3044146b33b8a10aa",
+    "reviewedAt": "2026-12-23T09:04:14Z",
+    "classScopeReviewed": true,
+    "sourceUrl": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b2b7f80792f576aeb6565a1",
+    "title": {
+      "en": "December 23 · North America",
+      "ko": "12월 23일 북미 패치"
+    },
+    "summary": {
+      "en": "NA adds Dying Dramata's Nest, Heroic gear and transfer crafting, expands Stigma slots and the Combat Info Tracker, and changes Templar, Sorcerer, Spiritmaster, Chanter, Cleric and Brawler. Coverage is highlights: full item, reward and recipe tables were not re-audited. Explicit official class values are stored for NA only; historical records, measured DPS, rankings and final tiers remain unchanged.",
+      "ko": "북미는 죽어가는 드라마타의 둥지·영웅 장비·계승 제작을 추가하고 성흔 슬롯과 전투 정보 추적을 확장하며 수호성·마도성·정령성·호법성·치유성·권성을 변경합니다. 아이템·보상·제작식 표 전체를 다시 정리하지 않은 highlights 검토입니다. 공식 수치는 북미 입력으로만 기록하며 과거 기록·실측 DPS·순위·최종 티어는 바꾸지 않습니다."
+    },
+    "changes": [
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Dying Dramata's Nest",
+          "ko": "죽어가는 드라마타의 둥지"
+        },
+        "description": {
+          "en": "Normal has a 5-minute Frenzy timer. Hard has a 4-minute Frenzy timer and limits each player to three revives during the final boss. Both modes provide listed Heroic gear and guaranteed substance-change and Marchutan fragments, with additional chance rewards.",
+          "ko": "보통 난도 광폭화 제한은 5분입니다. 어려움은 4분이며 최종 보스전에서 인당 부활 3회로 제한됩니다. 두 난도 모두 공지된 영웅 장비와 확정 물질 변환권·마르쿠탄 파편을 제공하고 추가 확률 보상이 있습니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: a new dungeon route, hard-mode execution limit and reward path are live in the implementation note. Verify region, unlock, entry cost, every pattern trigger/telegraph/response, Frenzy timing, revive counting, loot, binding and reset before publishing mechanics or animations.",
+          "ko": "P1 해석: 신규 던전 동선·어려움 실행 제한·보상 경로가 적용 공지에 들어갔습니다. 패턴·애니메이션 게시 전 지역·해금·입장 비용·모든 패턴 발동/전조/대응·광폭화 시각·부활 집계·전리품·귀속·초기화를 확인해야 합니다."
+        },
+        "after": {
+          "en": "Normal Frenzy 5m; Hard Frenzy 4m and 3 revives per player",
+          "ko": "보통 광폭화 5분·어려움 4분 및 인당 부활 3회"
+        }
+      },
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Heroic gear, morphing and transfer crafting",
+          "ko": "영웅 장비·물질 변환·계승 제작"
+        },
+        "description": {
+          "en": "Ancient Spirit, Noble Dragon Lord and Horned Dragon Lord pieces and two transfer-crafting stages are added. Celestial/Demonic Dragon Lord intermediate gear is Heroic item level 110, has no combo system or Splendent grade, and feeds the later Noble/Horned recipes.",
+          "ko": "고대 정령·고귀한 용제·뿔 달린 용제 장비 일부와 2단계 계승 제작이 추가됩니다. 중간 단계 천상의/마족 용제 장비는 영웅 아이템 레벨 110이며 콤보 체계와 빛나는 등급이 없고 이후 고귀한/뿔 달린 제작식 재료가 됩니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: the gearing investment path changes. Verify every recipe unlock, exact material quantity, eligible slot/weapon, enhancement transfer, binding, output and whether existing beginner/endgame advice remains cost-effective.",
+          "ko": "P1 해석: 장비 투자 경로가 바뀝니다. 제작식별 해금·정확한 재료량·허용 부위/무기·강화 계승·귀속·결과와 기존 초보/엔드게임 투자가 여전히 효율적인지 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Potion, Stigma and Combat Info Tracker",
+          "ko": "물약·성흔·전투 정보 추적"
+        },
+        "description": {
+          "en": "Superior Life Potion (Bound) costs 500 Kina with a weekly server limit of 100. Up to six Stigma skills can be equipped. The new tracker displays selected cooldowns, buffs and target harmful effects with configurable alerts; three older class-specific display features are removed.",
+          "ko": "상급 생명 물약(귀속)은 개당 500키나, 서버당 주 100개 한도로 판매됩니다. 성흔은 최대 6개까지 장착할 수 있습니다. 새 추적기는 선택한 쿨다운·버프·대상 디버프와 알림을 표시하며 기존 직업별 표시 기능 3종은 제거됩니다."
+        },
+        "impact": {
+          "en": "P1/P2 interpretation: consumable cost, build slots and rotation HUD change. Verify merchant tab, reset, account/server scope, Stigma unlock and saved loadouts, tracker labels/timers/sounds/layout and migration of old settings.",
+          "ko": "P1/P2 해석: 소모품 비용·빌드 슬롯·로테이션 HUD가 바뀝니다. 상점 탭·초기화·계정/서버 범위·성흔 해금/저장 세팅·추적 문구/타이머/소리/배치·기존 설정 이전을 확인해야 합니다."
+        },
+        "after": {
+          "en": "Potion: 500 Kina, 100/server/week; Stigma: up to 6",
+          "ko": "물약 500키나·서버당 주 100개, 성흔 최대 6개"
+        }
+      },
+      {
+        "classId": "all",
+        "type": "nerf",
+        "subject": {
+          "en": "Common PvP damage",
+          "ko": "공통 PvP 피해"
+        },
+        "description": {
+          "en": "The NA note says PvP damage is reduced by approximately 50%. The approximation is preserved and is not converted into an exact coefficient.",
+          "ko": "북미 공지는 PvP 피해가 약 50% 감소한다고 밝힙니다. 근삿값을 그대로 보존하며 정확한 계수로 바꾸지 않습니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: burst pressure should fall broadly. Verify mode boundaries, player/pet/summon handling, skill exceptions and observed damage; do not apply this approximate PvP modifier to PvE or historical records.",
+          "ko": "P1 해석: 전반적인 순간 압박이 낮아질 수 있습니다. 모드 범위·플레이어/펫/소환수 판정·예외 스킬·실제 피해를 확인하고 이 근사 PvP 보정을 PvE나 과거 기록에 적용하지 않습니다."
+        },
+        "after": {
+          "en": "Approximately 50% lower PvP damage",
+          "ko": "PvP 피해 약 50% 감소"
+        }
+      },
+      {
+        "classId": "templar",
+        "type": "fix",
+        "subject": {
+          "en": "Debilitating Smash block activation",
+          "ko": "쇠약의 맹타 막기 발동"
+        },
+        "description": {
+          "en": "Fixes Debilitating Smash failing to activate after a successful block. No damage, cooldown or proc percentage is announced.",
+          "ko": "막기 성공 뒤 쇠약의 맹타가 발동하지 않던 문제를 수정합니다. 피해·쿨타임·발동 확률 수치는 발표되지 않았습니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: the intended block response is restored without an invented damage gain. Verify block event, activation window, target state, tooltip and rotation.",
+          "ko": "P1 해석: 임의 피해 증가율 없이 의도된 막기 대응이 복구됩니다. 막기 이벤트·발동 창·대상 상태·툴팁·로테이션을 확인해야 합니다."
+        }
+      },
+      {
+        "classId": "sorcerer",
+        "type": "adjustment",
+        "subject": {
+          "en": "Sorcerer PvE damage redistribution",
+          "ko": "마도성 PvE 피해 재분배"
+        },
+        "description": {
+          "en": "Hellfire and Bittercold Wind lose 20% PvE damage; Frost gains 20%; Delayed Explosion gains 10%; Flame Arrow, Burst and Pyroclasm each gain 5%.",
+          "ko": "지옥의 화염과 혹한의 바람 PvE 피해는 20% 감소하고 서리는 20%, 지연 폭발은 10%, 불꽃 화살·버스트·파이로클라즘은 각각 5% 증가합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: damage shifts away from two burst skills toward a wider rotation. Verify exact localized IDs, tooltips, hit counts, specialization interactions and a reproduced rotation before changing measured eDPS or tiers.",
+          "ko": "P1 해석: 피해 비중이 두 집중 스킬에서 더 넓은 로테이션으로 이동합니다. 실측 eDPS나 티어 변경 전 정확한 현지화 ID·툴팁·타수·특화 상호작용·재현 로테이션을 확인해야 합니다."
+        },
+        "before": {
+          "en": "Published pre-change relative damage",
+          "ko": "공지 전 상대 피해"
+        },
+        "after": {
+          "en": "Hellfire/Bittercold −20%; Frost +20%; Delayed Explosion +10%; Flame Arrow/Burst/Pyroclasm +5% PvE",
+          "ko": "지옥의 화염/혹한의 바람 −20%, 서리 +20%, 지연 폭발 +10%, 불꽃 화살/버스트/파이로클라즘 +5% PvE"
+        }
+      },
+      {
+        "classId": "spiritmaster",
+        "type": "buff",
+        "subject": {
+          "en": "Spirit Combat Speed inheritance",
+          "ko": "정령 전투 속도 계승"
+        },
+        "description": {
+          "en": "Fire, Water, Earth, Wind and Ancient Spirits now inherit 130% of the summoner’s Combat Speed. A separate Corrode follow-up hit-registration bug is fixed.",
+          "ko": "불·물·땅·바람·고대 정령이 소환자의 전투 속도를 130% 계승합니다. 별도로 부식 직후 다른 스킬을 쓸 때 타격이 제대로 등록되지 않던 문제도 수정됩니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: spirit action cadence can improve, while the Corrode fix restores intended hits without a stated damage percentage. Verify tooltip meaning, cap/rounding, each spirit, attack cadence, Corrode timing and rotation before eDPS changes.",
+          "ko": "P1 해석: 정령 행동 주기가 개선될 수 있고 부식 수정은 발표 수치 없이 의도된 타격을 복구합니다. eDPS 변경 전 툴팁 의미·상한/반올림·정령별 공격 주기·부식 타이밍·로테이션을 확인해야 합니다."
+        },
+        "after": {
+          "en": "130% of summoner Combat Speed inherited",
+          "ko": "소환자 전투 속도 130% 계승"
+        }
+      },
+      {
+        "classId": "chanter",
+        "type": "buff",
+        "subject": {
+          "en": "Tempest's Call and Recuperation healing",
+          "ko": "폭풍의 부름·쾌유의 주문 치유"
+        },
+        "description": {
+          "en": "Tempest's Call no longer lowers Heal Boost, and Recuperation base healing increases by 50%.",
+          "ko": "폭풍의 부름 사용 시 치유 증폭이 더 이상 감소하지 않고 쾌유의 주문 기본 치유량이 50% 증가합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: support reliability improves. Verify the removed penalty, base-versus-final healing scope, skill level, specialization, party modifiers, tooltip and reproduced healing before ranking builds.",
+          "ko": "P1 해석: 지원 안정성이 개선됩니다. 빌드 평가 전 제거된 페널티·기본/최종 치유 범위·스킬 레벨·특화·파티 보정·툴팁·재현 치유량을 확인해야 합니다."
+        },
+        "after": {
+          "en": "No Heal Boost penalty; Recuperation base healing +50%",
+          "ko": "치유 증폭 페널티 제거·쾌유의 주문 기본 치유 +50%"
+        }
+      },
+      {
+        "classId": "cleric",
+        "type": "buff",
+        "subject": {
+          "en": "Noble Aura PvE damage",
+          "ko": "고결한 기운 PvE 피해"
+        },
+        "description": {
+          "en": "Noble Aura PvE damage increases by 50%.",
+          "ko": "고결한 기운 PvE 피해가 50% 증가합니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: Cleric PvE contribution can increase. Verify tooltip, hit count, target cap, specializations and rotation before changing measured eDPS or tiers.",
+          "ko": "P1 해석: 치유성 PvE 기여가 늘 수 있습니다. 실측 eDPS나 티어 변경 전 툴팁·타수·대상 수·특화·로테이션을 확인해야 합니다."
+        },
+        "after": {
+          "en": "50% higher PvE damage",
+          "ko": "PvE 피해 50% 증가"
+        }
+      },
+      {
+        "classId": "brawler",
+        "type": "adjustment",
+        "subject": {
+          "en": "Brawler Martial Spirit and PvE redistribution",
+          "ko": "권성 무예 정신·PvE 피해 재분배"
+        },
+        "description": {
+          "en": "During Martial Spirit, Exploding Fist and Ascending Blow use a 120% damage increase. Full Force loses 15% PvE damage; Ground Smash gains 20%; Roundhouse, Cross Hook and Haymaker gain 10%. Follow-up hit registration is also fixed without a stated percentage.",
+          "ko": "무예 정신 중 폭발권과 상승격 피해 증가가 120%로 조정됩니다. 전력은 PvE 피해 15% 감소, 지면 강타는 20% 증가, 회전차기·크로스 훅·헤이메이커는 10% 증가합니다. 후속 스킬 타격 등록 오류도 별도 수치 없이 수정됩니다."
+        },
+        "impact": {
+          "en": "P1 interpretation: Martial Spirit and core-skill weighting changes. Compatible Brawler IDs are absent from the current dataset, so verify localized names, final-versus-delta meaning of 120%, state activation, tooltips, hits and rotation before adding model records or tiers.",
+          "ko": "P1 해석: 무예 정신과 핵심 스킬 비중이 바뀝니다. 현재 데이터셋에 호환 권성 ID가 없으므로 모델이나 티어 추가 전 현지화명·120%의 최종값/증감 의미·상태 발동·툴팁·타수·로테이션을 확인해야 합니다."
+        },
+        "after": {
+          "en": "Martial Spirit increase 120%; Full Force −15%; Ground Smash +20%; Roundhouse/Cross Hook/Haymaker +10% PvE",
+          "ko": "무예 정신 증가 120%, 전력 −15%, 지면 강타 +20%, 회전차기/크로스 훅/헤이메이커 +10% PvE"
+        }
+      },
+      {
+        "classId": "all",
+        "type": "system",
+        "subject": {
+          "en": "Growth, friends, missions and retroactive fixes",
+          "ko": "성장·친구·미션·소급 수정"
+        },
+        "description": {
+          "en": "Opposing factions can be added as friends; field/Abyss Odyle counts for Growth Support feather gathering; character-switch resources are easier to inspect; Rare Chaotic Outer Reshanta commands now count for the weekly mission. Express-voucher and artwork achievement backfills are scheduled for December 30.",
+          "ko": "상대 진영 캐릭터를 친구로 추가할 수 있고 필드/어비스 오딜이 성장 지원 깃털 채집에 집계되며 캐릭터 전환 화면의 자원을 확인하기 쉬워집니다. 희귀 혼돈 외곽 레샨타 사명이 주간 미션에 집계됩니다. 익스프레스 이용권·작품 업적 소급은 12월 30일 예정입니다."
+        },
+        "impact": {
+          "en": "P1/P2 interpretation: beginner counters and weekly priorities change, while two historical corrections are not due until December 30. Verify prerequisites, counter increments, reset, friend restrictions, ticket/currency scope and later backfill results.",
+          "ko": "P1/P2 해석: 초보 집계와 주간 우선순위가 바뀌지만 과거 이력 수정 2건은 12월 30일 예정입니다. 선행조건·집계 증가·초기화·친구 제한·이용권/화폐 범위·후속 소급 결과를 확인해야 합니다."
+        }
+      }
+    ],
+    "detail": {
+      "coverage": "highlights",
+      "sections": [
+        {
+          "title": {
+            "en": "Region, publication and effective date",
+            "ko": "지역·발표·시행일"
+          },
+          "sourceSection": "December 23 NA patch notes",
+          "notes": [
+            {
+              "en": "This is the North America implementation patch for the United States and Canada, published December 23 at 08:00 UTC. Direct maintenance-completion and client reproduction evidence was not available during review, so implementation-note facts are distinguished from in-game verification.",
+              "ko": "미국·캐나다에 함께 적용하는 북미 실제 패치 원문으로 12월 23일 08:00 UTC에 게시됐습니다. 검토 시점에 점검 완료·클라이언트 재현 근거는 없어 적용 공지 사실과 인게임 검증을 구분합니다."
+            },
+            {
+              "en": "The editorial review is bound to source hash 40d9c62d… and uses the actual editorial time. No KR patch value is applied to NA.",
+              "ko": "편집 검토는 원문 해시 40d9c62d…와 실제 편집 시각에 묶입니다. 한국 패치 수치를 북미에 적용하지 않습니다."
+            }
+          ],
+          "tables": []
+        },
+        {
+          "title": {
+            "en": "Exact public and source targets",
+            "ko": "정확한 공개·소스 대상"
+          },
+          "sourceSection": "Guide impact review",
+          "notes": [
+            {
+              "en": "P1 public targets are /updates/na-6b2b7f80792f576aeb6565a1/, /dungeons/, /guides/dungeon-rewards/, /guides/endgame-crafts/, /routines/, /endgame/, /start/?view=settings#field-tips, existing Templar/Sorcerer/Spiritmaster/Chanter/Cleric class and named skill pages, plus /classes/ for the missing Brawler route, with Korean counterparts.",
+              "ko": "P1 공개 대상은 /updates/na-6b2b7f80792f576aeb6565a1/·/dungeons/·/guides/dungeon-rewards/·/guides/endgame-crafts/·/routines/·/endgame/·/start/?view=settings#field-tips·기존 수호성/마도성/정령성/호법성/치유성 직업 및 지정 스킬 페이지와 권성 경로가 없는 /classes/ 및 한국어 대응 페이지입니다."
+            },
+            {
+              "en": "Source targets are data/patch-reviews.json, data/skill-snapshot.json, data/coverage-audit.json and fieldnotes.py, progression.py, advancedguides.py, routines.py, poststory.py, onboarding.py and fieldtips.py after direct checks.",
+              "ko": "소스 대상은 data/patch-reviews.json·data/skill-snapshot.json·data/coverage-audit.json이며 직접 검증 뒤 fieldnotes.py·progression.py·advancedguides.py·routines.py·poststory.py·onboarding.py·fieldtips.py를 수정해야 합니다."
+            }
+          ],
+          "tables": []
+        },
+        {
+          "title": {
+            "en": "Direct verification and coverage limits",
+            "ko": "직접 검증·검토 한계"
+          },
+          "sourceSection": "Content, systems, classes and fixes",
+          "notes": [
+            {
+              "en": "Verify Dramata difficulty/region/unlock/gate/pattern triggers/telegraphs/responses/Frenzy/revives/rewards/reset; every gear recipe unlock/material/cost/binding/output; map/resource coordinates or spawn conditions where relevant; potion and Stigma reset/unlock; tracker behavior; growth counters and prerequisites.",
+              "ko": "드라마타 난도·지역·해금·입장·패턴 발동/전조/대응·광폭화·부활·보상·초기화, 장비 제작식별 해금/재료/비용/귀속/결과, 해당 지도/자원 좌표·스폰 조건, 물약/성흔 초기화·해금, 추적기 동작, 성장 집계·선행조건을 확인해야 합니다."
+            },
+            {
+              "en": "Verify every affected tooltip, coefficient, condition, level effect, animation, hit count and rotation. In-game verification is unavailable here. Full item/reward/recipe tables were not re-audited, compatible Brawler IDs remain missing, and final builds/tiers remain blocked.",
+              "ko": "영향 스킬의 툴팁·계수·조건·레벨 효과·동작·타수·로테이션을 확인해야 합니다. 이 환경에서는 인게임 검증이 불가능합니다. 아이템/보상/제작식 표 전체는 다시 검토하지 않았고 호환 권성 ID도 없어 최종 빌드/티어는 계속 보류합니다."
             }
           ],
           "tables": []

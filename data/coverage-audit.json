@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-22T20:54:42Z",
+  "reviewedAt": "2026-12-23T09:04:14Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -880,8 +880,8 @@
         "ko": "12월 23일 북미 · 드라마타·성장·직업 변경 예고"
       },
       "finding": {
-        "en": "P1 combat, dungeon and progression preview for the December 22 PST / December 23 CET update. Official facts: Dying Dramata's Nest opens; Heroic Guards, Greaves and Helms recipes are added; Odyle Gathering counts toward the Growth Support Feather Gathering requirement; opposing factions can add each other as friends; cooldown/status displays improve; and Outer Abyss Commands count toward Abyss Season Missions. Sorcerer damage, Spiritmaster skills/Spirits and Brawler skills receive unspecified adjustments, while Chanter loses the Tempest's Call healing penalty. No coefficient, cooldown or level effect is stated. Guide-impact interpretation: retain current live rules and numerical models until the implementation patch and client checks. Exact existing public targets are /dungeons/, /guides/dungeon-rewards/, /guides/endgame-crafts/, /routines/, /endgame/, /start/?view=settings#field-tips, /classes/sorcerer/, /classes/chanter/, /classes/spiritmaster/ and their Korean counterparts, plus the /classes/ catalog because no Brawler class route exists. Source targets are fieldnotes.py, progression.py, advancedguides.py, routines.py, poststory.py, onboarding.py, fieldtips.py, data/news.json, data/coverage-audit.json and research/na-december23-preview-review-2026-12-18.json. Direct verification pending: Dramata difficulty/region/unlock/gate/pattern triggers/telegraphs/responses/enrage/rewards/reset; recipe unlock/material/cost/binding/output; gathering counters/prerequisites/resets; cross-faction friend scope; UI labels/timers/save behavior; mission counters/reset; every affected class tooltip/coefficient/cooldown/condition/level effect/animation/rotation; Tempest's Call healing scope; and compatible Brawler IDs/icons. This preview is not live yet, does not resolve the known mission issue until applied, and does not change skill/eDPS inputs, historical records, rankings or final tiers.",
-        "ko": "P1 전투·던전·성장 변경 예고이며 적용 예정은 PST 12월 22일/CET 12월 23일입니다. 공식 확인 사실: 죽어가는 드라마타의 둥지가 열리고 영웅 등급 완갑·하의·투구 제작식이 추가됩니다. 성장 지원의 깃털 채집 조건에는 오딜 채집도 집계되고, 상대 종족 친구 추가·쿨다운/상태 효과 표시 개선·외곽 어비스 사명의 어비스 시즌 미션 집계가 예고됐습니다. 마도성 피해·정령성 스킬/정령 능력·권성 스킬은 대상과 방향이 없는 조정이며, 호법성은 폭풍의 부름 사용 시 치유 페널티가 제거됩니다. 계수·쿨타임·레벨 효과는 공개되지 않았습니다. 공략 영향 해석: 적용 패치와 클라이언트 확인 전까지 현재 상시 규칙과 수치 모델을 유지합니다. 실제 존재하는 공개 대상은 /dungeons/·/guides/dungeon-rewards/·/guides/endgame-crafts/·/routines/·/endgame/·/start/?view=settings#field-tips·/classes/sorcerer/·/classes/chanter/·/classes/spiritmaster/ 및 한국어 대응 페이지이고, 권성 직업 경로가 없으므로 /classes/ 목록의 데이터 공백을 대상으로 둡니다. 소스 대상은 fieldnotes.py·progression.py·advancedguides.py·routines.py·poststory.py·onboarding.py·fieldtips.py·data/news.json·data/coverage-audit.json·research/na-december23-preview-review-2026-12-18.json입니다. 직접 검증 대기: 드라마타 난도/지역/해금/입장/패턴 발동/전조/대응/광폭화/보상/초기화, 제작식 해금/재료/비용/귀속/결과, 채집 집계/선행/초기화, 상대 종족 친구 범위, UI 문구/타이머/저장, 사명 집계/초기화, 영향 직업의 툴팁/계수/쿨타임/조건/레벨 효과/동작/로테이션, 폭풍의 부름 치유 범위, 권성 호환 ID/아이콘입니다. 아직 적용 전이므로 알려진 사명 문제의 해결로 확정하지 않으며 스킬/eDPS 입력·과거 기록·순위·최종 티어를 바꾸지 않습니다."
+        "en": "P1 combat, dungeon and progression preview for the December 22 PST / December 23 CET update. Official facts: Dying Dramata's Nest opens; Heroic Guards, Greaves and Helms recipes are added; Odyle Gathering counts toward the Growth Support Feather Gathering requirement; opposing factions can add each other as friends; cooldown/status displays improve; and Outer Abyss Commands count toward Abyss Season Missions. Sorcerer damage, Spiritmaster skills/Spirits and Brawler skills receive unspecified adjustments, while Chanter loses the Tempest's Call healing penalty. No coefficient, cooldown or level effect is stated. Guide-impact interpretation: retain current live rules and numerical models until the implementation patch and client checks. Exact existing public targets are /dungeons/, /guides/dungeon-rewards/, /guides/endgame-crafts/, /routines/, /endgame/, /start/?view=settings#field-tips, /classes/sorcerer/, /classes/chanter/, /classes/spiritmaster/ and their Korean counterparts, plus the /classes/ catalog because no Brawler class route exists. Source targets are fieldnotes.py, progression.py, advancedguides.py, routines.py, poststory.py, onboarding.py, fieldtips.py, data/news.json, data/coverage-audit.json and research/na-december23-preview-review-2026-12-18.json. Direct verification pending: Dramata difficulty/region/unlock/gate/pattern triggers/telegraphs/responses/enrage/rewards/reset; recipe unlock/material/cost/binding/output; gathering counters/prerequisites/resets; cross-faction friend scope; UI labels/timers/save behavior; mission counters/reset; every affected class tooltip/coefficient/cooldown/condition/level effect/animation/rotation; Tempest's Call healing scope; and compatible Brawler IDs/icons. This preview is not live yet, does not resolve the known mission issue until applied, and does not change skill/eDPS inputs, historical records, rankings or final tiers. Superseded by the reviewed implementation patch 6b2b7f80792f576aeb6565a1 on December 23; the preview remains historical evidence.",
+        "ko": "P1 전투·던전·성장 변경 예고이며 적용 예정은 PST 12월 22일/CET 12월 23일입니다. 공식 확인 사실: 죽어가는 드라마타의 둥지가 열리고 영웅 등급 완갑·하의·투구 제작식이 추가됩니다. 성장 지원의 깃털 채집 조건에는 오딜 채집도 집계되고, 상대 종족 친구 추가·쿨다운/상태 효과 표시 개선·외곽 어비스 사명의 어비스 시즌 미션 집계가 예고됐습니다. 마도성 피해·정령성 스킬/정령 능력·권성 스킬은 대상과 방향이 없는 조정이며, 호법성은 폭풍의 부름 사용 시 치유 페널티가 제거됩니다. 계수·쿨타임·레벨 효과는 공개되지 않았습니다. 공략 영향 해석: 적용 패치와 클라이언트 확인 전까지 현재 상시 규칙과 수치 모델을 유지합니다. 실제 존재하는 공개 대상은 /dungeons/·/guides/dungeon-rewards/·/guides/endgame-crafts/·/routines/·/endgame/·/start/?view=settings#field-tips·/classes/sorcerer/·/classes/chanter/·/classes/spiritmaster/ 및 한국어 대응 페이지이고, 권성 직업 경로가 없으므로 /classes/ 목록의 데이터 공백을 대상으로 둡니다. 소스 대상은 fieldnotes.py·progression.py·advancedguides.py·routines.py·poststory.py·onboarding.py·fieldtips.py·data/news.json·data/coverage-audit.json·research/na-december23-preview-review-2026-12-18.json입니다. 직접 검증 대기: 드라마타 난도/지역/해금/입장/패턴 발동/전조/대응/광폭화/보상/초기화, 제작식 해금/재료/비용/귀속/결과, 채집 집계/선행/초기화, 상대 종족 친구 범위, UI 문구/타이머/저장, 사명 집계/초기화, 영향 직업의 툴팁/계수/쿨타임/조건/레벨 효과/동작/로테이션, 폭풍의 부름 치유 범위, 권성 호환 ID/아이콘입니다. 아직 적용 전이므로 알려진 사명 문제의 해결로 확정하지 않으며 스킬/eDPS 입력·과거 기록·순위·최종 티어를 바꾸지 않습니다. 12월 23일 검토된 실제 패치 6b2b7f80792f576aeb6565a1로 대체됐으며 이 예고는 과거 근거로 보존합니다."
       },
       "status": "needs-evidence",
       "sources": [
@@ -895,21 +895,66 @@
     {
       "id": "kr-20261223-content-abyss-rift-class-update",
       "region": "KR",
-      "reviewedAt": "2026-12-22T20:54:42Z",
+      "reviewedAt": "2026-12-23T09:04:14Z",
       "title": {
         "en": "December 23 KR · content, Abyss, Rift and class changes",
         "ko": "12월 23일 한국 · 콘텐츠·어비스·균열·직업 변경"
       },
       "finding": {
-        "en": "P1 combat, dungeon, progression and route changes plus P2 convenience. Official facts: after the announced December 23 maintenance, KR adds Arcanis of the Void, Frostwind Valley and Nightmare VI targets; moves Abyss occupations earlier, rematches 21 groups and deletes unused keys; reduces Outland medium/high chest spawns; consolidates front/rear stats; changes Rift protection/missions; and changes Gladiator, Templar, Brawler, Spiritmaster and Ranger. Guide-impact interpretation: new encounter, weekly, gear/stat and class advice must wait for client reproduction; KR PvP/control inputs stay region-bound and do not change NA PvE, eDPS, historical records, rankings or tiers. Exact public targets are /updates/kr-6b2acfb8792f576aeb65654b/, /dungeons/, /guides/abyss-outland/, /maps/, /start/, /endgame/, /routines/, the four existing class pages, named skill pages and /classes/ for the missing Brawler route; source targets are data/patch-reviews.json, data/skill-snapshot.json, data/coverage-audit.json and the named guide modules. Direct verification pending: maintenance reopening; every boss difficulty/gate/pattern/reward/reset; Abyss schedule/group/HP/keys; Outland spawns/fall; stat conversion; Rift targets/missions; housing costs/refund; recipes; map coordinates/spawns; and all class tooltips/PvP values/conditions/specializations/trackers/animations/rotations. Coverage is highlights; full event, pass, reward, product and server-group tables were not re-audited, and final builds/tiers remain blocked.",
-        "ko": "P1 전투·던전·성장·동선 및 P2 편의 변경입니다. 공식 확인 사실: 12월 23일 점검 후 한국에 공허의 아르카니스·서리바람 협곡·악몽 VI 대상이 추가되고, 어비스 점령 일정이 앞당겨져 21개 그룹을 재매칭하며 미사용 열쇠를 삭제합니다. 아웃랜드 중급/상급 상자 출현은 감소하고 전후방 능력치가 통합되며 시공의 균열 보호/미션과 검성·수호성·권성·정령성·궁성이 바뀝니다. 공략 영향 해석: 신규 보스·주간 동선·장비/능력치·직업 조언은 클라이언트 재현 후 수정해야 하며 한국 PvP/제어 입력은 지역에 묶어 북미 PvE·eDPS·과거 기록·순위·티어를 바꾸지 않습니다. 정확한 공개 대상은 /updates/kr-6b2acfb8792f576aeb65654b/·/dungeons/·/guides/abyss-outland/·/maps/·/start/·/endgame/·/routines/·기존 4직업 페이지·지정 스킬 페이지와 권성 경로가 없는 /classes/이고, 소스 대상은 data/patch-reviews.json·data/skill-snapshot.json·data/coverage-audit.json 및 지정 공략 모듈입니다. 직접 검증 대기: 점검 재오픈, 보스별 난도/입장/패턴/보상/초기화, 어비스 일정/그룹/생명력/열쇠, 아웃랜드 스폰/추락, 능력치 변환, 균열 대상/미션, 영지 비용/차액, 제작식, 지도 좌표/스폰, 직업별 툴팁/PvP 수치/조건/특화/추적/동작/로테이션입니다. 검토 범위는 highlights이며 이벤트·패스·보상·상품·서버 그룹 표 전체를 다시 검토하지 않았고 최종 빌드/티어는 계속 보류합니다."
+        "en": "P1 combat, dungeon, progression and route changes plus P2 convenience. Official facts: after the completed December 23 regular maintenance, KR adds Arcanis of the Void, Frostwind Valley and Nightmare VI targets; moves Abyss occupations earlier, rematches 21 groups and deletes unused keys; reduces Outland medium/high chest spawns; consolidates front/rear stats; changes Rift protection/missions; and changes Gladiator, Templar, Brawler, Spiritmaster and Ranger. Guide-impact interpretation: new encounter, weekly, gear/stat and class advice must wait for client reproduction; KR PvP/control inputs stay region-bound and do not change NA PvE, eDPS, historical records, rankings or tiers. Exact public targets are /updates/kr-6b2acfb8792f576aeb65654b/, /dungeons/, /guides/abyss-outland/, /maps/, /start/, /endgame/, /routines/, the four existing class pages, named skill pages and /classes/ for the missing Brawler route; source targets are data/patch-reviews.json, data/skill-snapshot.json, data/coverage-audit.json and the named guide modules. Direct verification pending: post-temporary-maintenance access; every boss difficulty/gate/pattern/reward/reset; Abyss schedule/group/HP/keys; Outland spawns/fall; stat conversion; Rift targets/missions; housing costs/refund; recipes; map coordinates/spawns; and all class tooltips/PvP values/conditions/specializations/trackers/animations/rotations. Coverage is highlights; full event, pass, reward, product and server-group tables were not re-audited, and final builds/tiers remain blocked. Official source revision: equipment-achievement progress increments per acquisition, with one count for an immediately splendid craft and two total counts for a normal craft later inherited into splendid gear. The later temporary maintenance does not change the published class inputs.",
+        "ko": "P1 전투·던전·성장·동선 및 P2 편의 변경입니다. 공식 확인 사실: 12월 23일 정기점검 완료 후 한국에 공허의 아르카니스·서리바람 협곡·악몽 VI 대상이 추가되고, 어비스 점령 일정이 앞당겨져 21개 그룹을 재매칭하며 미사용 열쇠를 삭제합니다. 아웃랜드 중급/상급 상자 출현은 감소하고 전후방 능력치가 통합되며 시공의 균열 보호/미션과 검성·수호성·권성·정령성·궁성이 바뀝니다. 공략 영향 해석: 신규 보스·주간 동선·장비/능력치·직업 조언은 클라이언트 재현 후 수정해야 하며 한국 PvP/제어 입력은 지역에 묶어 북미 PvE·eDPS·과거 기록·순위·티어를 바꾸지 않습니다. 정확한 공개 대상은 /updates/kr-6b2acfb8792f576aeb65654b/·/dungeons/·/guides/abyss-outland/·/maps/·/start/·/endgame/·/routines/·기존 4직업 페이지·지정 스킬 페이지와 권성 경로가 없는 /classes/이고, 소스 대상은 data/patch-reviews.json·data/skill-snapshot.json·data/coverage-audit.json 및 지정 공략 모듈입니다. 직접 검증 대기: 임시점검 뒤 접속, 보스별 난도/입장/패턴/보상/초기화, 어비스 일정/그룹/생명력/열쇠, 아웃랜드 스폰/추락, 능력치 변환, 균열 대상/미션, 영지 비용/차액, 제작식, 지도 좌표/스폰, 직업별 툴팁/PvP 수치/조건/특화/추적/동작/로테이션입니다. 검토 범위는 highlights이며 이벤트·패스·보상·상품·서버 그룹 표 전체를 다시 검토하지 않았고 최종 빌드/티어는 계속 보류합니다. 공식 원문 정정: 장비 업적 진행도는 획득마다 증가하며 최초 빛나는 제작은 1회, 일반 제작 뒤 빛나는 장비로 계승하면 총 2회 반영됩니다. 후속 임시점검은 공지된 직업 입력 수치를 바꾸지 않습니다."
       },
       "status": "needs-evidence",
       "sources": [
         {
-          "title": "NC · 12/23(수) 업데이트 노트",
+          "title": "NC · 12/23(수) 업데이트 노트 (12/23 10:30 수정)",
           "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b2acfb8792f576aeb65654b",
-          "contentHash": "cc4bf4c4abd414e8e73a7780f61c4c2fc822df9cc94ef166dc1825e341b84285"
+          "contentHash": "a1d44aeb9e7d0774dc7336fe3ce7ee2db0dcd1dbfbef5cf072d7508c63c9cadc"
+        }
+      ]
+    },
+    {
+      "id": "na-20261223-dramata-system-class-implementation",
+      "region": "NA",
+      "reviewedAt": "2026-12-23T09:04:14Z",
+      "title": {
+        "en": "December 23 NA · Dramata, progression and class implementation",
+        "ko": "12월 23일 북미 · 드라마타·성장·직업 실제 패치"
+      },
+      "finding": {
+        "en": "P1 combat, dungeon and progression implementation plus P2 convenience. Official facts: Dying Dramata normal/hard use 5/4-minute Frenzy timers and hard limits final-boss revives to three per player; Heroic item-level-110 transfer paths, potion limits, six Stigma slots and the tracker are added; common PvP damage is reduced by approximately 50%; explicit Templar, Sorcerer, Spiritmaster, Chanter, Cleric and Brawler changes are published. Guide-impact interpretation: NA skill inputs are stored regionally, but measured eDPS, history, rankings and tiers remain unchanged until client reproduction. Exact public targets are /updates/na-6b2b7f80792f576aeb6565a1/, /dungeons/, /guides/dungeon-rewards/, /guides/endgame-crafts/, /routines/, /endgame/, /start/?view=settings#field-tips, affected class/skill pages and /classes/ for Brawler; source targets are data/patch-reviews.json, data/skill-snapshot.json, data/coverage-audit.json and the named guide modules. Direct verification pending: every boss gate/pattern/telegraph/response/Frenzy/revive/reward/reset; recipe unlock/material/cost/binding/output; growth counters, reset and prerequisites; tracker migration; each affected tooltip/coefficient/condition/level effect/hit/animation/rotation; localized Brawler IDs; and whether the common PvP approximation has exceptions. Coverage is highlights, not a complete item/reward/recipe audit.",
+        "ko": "P1 전투·던전·성장 실제 패치와 P2 편의 변경입니다. 공식 확인 사실: 드라마타 보통/어려움 광폭화는 5분/4분이고 어려움 최종 보스 부활은 인당 3회입니다. 영웅 아이템 레벨 110 계승 경로·물약 한도·성흔 6칸·추적기가 추가되고 공통 PvP 피해는 약 50% 감소하며 수호성·마도성·정령성·호법성·치유성·권성 수치가 공개됐습니다. 공략 영향 해석: 북미 스킬 입력은 지역별로 저장하지만 클라이언트 재현 전까지 실측 eDPS·과거 기록·순위·티어는 유지합니다. 정확한 공개 대상은 /updates/na-6b2b7f80792f576aeb6565a1/·/dungeons/·/guides/dungeon-rewards/·/guides/endgame-crafts/·/routines/·/endgame/·/start/?view=settings#field-tips·영향 직업/스킬 페이지와 권성용 /classes/이고, 소스 대상은 data/patch-reviews.json·data/skill-snapshot.json·data/coverage-audit.json 및 지정 공략 모듈입니다. 직접 검증 대기: 보스별 입장/패턴/전조/대응/광폭화/부활/보상/초기화, 제작 해금/재료/비용/귀속/결과, 성장 집계/초기화/선행조건, 추적 설정 이전, 영향 스킬별 툴팁/계수/조건/레벨 효과/타수/동작/로테이션, 권성 현지화 ID, 공통 PvP 근사값의 예외입니다. 검토는 highlights이며 아이템/보상/제작식 전체 검토가 아닙니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · Patch Notes | December 23",
+          "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b2b7f80792f576aeb6565a1",
+          "contentHash": "40d9c62d25d48a6be5b6e6492408301a8e22ab02542b6ce3044146b33b8a10aa"
+        }
+      ]
+    },
+    {
+      "id": "kr-20261223-temporary-maintenance-spiritmaster-armael",
+      "region": "KR",
+      "reviewedAt": "2026-12-23T09:04:14Z",
+      "title": {
+        "en": "December 23 KR · extended temporary maintenance and targeted fixes",
+        "ko": "12월 23일 한국 · 임시점검 연장·대상 수정"
+      },
+      "finding": {
+        "en": "P0 temporary access interruption and P1 combat fixes. Official facts: KR temporary maintenance was extended from 18:00 to 18:30 KST. It targets Spirit's Descent missing from Combat Info Tracker, a reapplication gap that temporarily lowers damage, Armael's Mirror Spear color sometimes missing, and Assassin Evasion Stance incorrectly avoiding a jump-response pattern that should not be blockable or evadable. Guide-impact interpretation: Spiritmaster rotation visibility/damage continuity and Armael telegraph/response advice cannot be treated as stable until reopening and reproduction. Exact public targets are /updates/kr-6b2acfb8792f576aeb65654b/, /classes/spiritmaster/, the corresponding tracker/skill guidance and /dungeons/; source targets are data/news.json and data/coverage-audit.json. Direct verification pending: actual reopening, tracker icon/effect continuity, damage gap, identical-effect refresh timing, Nightmare VI difficulty/region, Mirror Spear trigger/color, jump trigger and every block/evasion skill. No damage percentage is inferred.",
+        "ko": "P0 임시 접속 중단과 P1 전투 수정입니다. 공식 확인 사실: 한국 임시점검 종료가 18:00에서 18:30 KST로 연장됐습니다. 전투 정보 추적에 정령 강림 효과가 빠지는 문제, 같은 효과 재적용 사이에 피해가 잠시 낮아지는 문제, 아르마엘 거울의 창 색이 간헐적으로 보이지 않는 문제, 막기/회피 불가 점프 대응 패턴을 살성 회피 자세로 피하던 문제를 수정 대상으로 명시했습니다. 공략 영향 해석: 재오픈과 재현 전까지 정령성 로테이션 표시/피해 연속성과 아르마엘 전조/대응 조언을 안정 상태로 볼 수 없습니다. 정확한 공개 대상은 /updates/kr-6b2acfb8792f576aeb65654b/·/classes/spiritmaster/·해당 추적/스킬 안내·/dungeons/이고 소스 대상은 data/news.json·data/coverage-audit.json입니다. 직접 검증 대기: 실제 재오픈, 추적 아이콘/효과 연속성, 피해 공백, 같은 효과 갱신 타이밍, 악몽 VI 난도/지역, 거울의 창 발동/색상, 점프 발동 및 모든 막기/회피 스킬입니다. 피해 증가율은 추정하지 않습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · 12/23(수) AION2 임시점검 안내 (연장)",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b2b4740792f576aeb65658e"
+        },
+        {
+          "title": "NC · 12월 4주차 알려진 이슈 및 조치 안내",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b2b2b20792f576aeb65658c"
         }
       ]
     }
