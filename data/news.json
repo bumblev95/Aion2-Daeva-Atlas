@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-23T01:16:21Z",
+  "checkedAt": "2026-12-23T02:19:31Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,358 +8,29 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-23T01:16:21Z",
-      "lastSuccessAt": "2026-12-23T01:16:21Z",
+      "checkedAt": "2026-12-23T02:19:31Z",
+      "lastSuccessAt": "2026-12-23T02:19:31Z",
       "error": null,
       "fromCache": false,
       "items": [
         {
           "id": "6b2acfb8792f576aeb65654b",
-          "title": "[안내] 12/23(수) 업데이트 노트",
+          "title": "[안내] 12/23(수) 업데이트 노트 (12/23 10:30 수정)",
           "region": "KR",
           "kind": "patch",
           "source": "kr-update",
           "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b2acfb8792f576aeb65654b",
           "publishedAt": "2026-12-22T19:30:00.241Z",
-          "sourceUpdatedAt": "2026-12-22T19:30:21.049Z",
-          "contentHash": "cc4bf4c4abd414e8e73a7780f61c4c2fc822df9cc94ef166dc1825e341b84285",
+          "sourceUpdatedAt": "2026-12-23T01:30:59.936Z",
+          "contentHash": "2ca1fe6611e6a84c13d38483e9f07ba19cd45563436cba5a95cdaa46eac290f3",
           "bodyState": "ready",
-          "reviewState": "reviewed",
-          "summary": {
-            "en": "KR adds Arcanis of the Void and Frostwind Valley, expands Nightmare VI, advances Abyss occupation schedules and rematches servers, consolidates front/rear combat stats, changes Rift protections, and adjusts or fixes Gladiator, Templar, Brawler, Spiritmaster and Ranger. Coverage is highlights: full event, pass, reward and 21-group server tables were not re-audited. The announced KR PvP/control inputs stay separate from NA PvE, historical records, rankings and final tiers.",
-            "ko": "한국은 공허의 아르카니스·서리바람 협곡과 악몽 VI 대상을 추가하고 어비스 점령 일정을 앞당겨 서버를 재매칭하며 전방/후방 전투 능력치를 통합하고 시공의 균열 보호 규칙을 바꿉니다. 검성·수호성·권성·정령성·궁성도 조정 또는 오류 수정됩니다. 이벤트·패스·보상·21개 서버 그룹 표 전체를 다시 정리하지 않은 highlights 검토입니다. 한국 PvP/제어 수치는 북미 PvE·과거 기록·순위·최종 티어와 분리합니다."
-          },
-          "changes": [
-            {
-              "classId": "all",
-              "type": "system",
-              "subject": {
-                "en": "Arcanis of the Void and Frostwind Valley",
-                "ko": "공허의 아르카니스·서리바람 협곡"
-              },
-              "description": {
-                "en": "KR adds the level-55 Arcanis of the Void Expedition and three-stage Frostwind Valley Transcendence. The source prints recommended CP as 950.0K/1,150M and 950.0K/1,150M/1,300M respectively; Frostwind Valley shares final-boss kill count with Eracus Ruins.",
-                "ko": "한국에 55레벨 원정 공허의 아르카니스와 3단계 초월 서리바람 협곡이 추가됩니다. 원문 표기 권장 전투력은 각각 950.0K/1,150M, 950.0K/1,150M/1,300M이며 서리바람 협곡은 에라쿠스 유적과 최종 보스 처치 횟수를 공유합니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: dungeon and weekly routes gain new gates and a shared counter. Verify the displayed CP units, region, unlock, boss phases, telegraphs, rewards, shared count and reset before publishing mechanics or animations.",
-                "ko": "P1 해석: 던전·주간 동선에 새 입장 기준과 공유 횟수가 생깁니다. 패턴·애니메이션 게시 전 표시 전투력 단위·지역·해금·보스 페이즈·전조·보상·공유 횟수·초기화를 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "system",
-              "subject": {
-                "en": "Nightmare VI and Sanctuary changes",
-                "ko": "악몽 VI·성역 변경"
-              },
-              "description": {
-                "en": "Nightmare VI adds second-grade Huginon and Chloris at a printed 1,000M recommendation and third-grade Armael at 1,200M. The Ludra refinement challenge ends, and Muspel's Chalice gains the Steps Toward the Chalice achievement with Kaldrix's Brooch as its reward.",
-                "ko": "악몽 VI에 원문 권장 전투력 1,000M의 2급 후기논·클로리스와 1,200M의 3급 아르마엘이 추가됩니다. 루드라 심연의 재련 도전은 종료되고 무스펠의 성배에는 칼드릭스의 브로치를 주는 성배를 향한 발걸음 업적이 추가됩니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: Nightmare and Sanctuary progression/rewards change. Verify exact difficulty labels, CP units, unlocks, boss behavior, achievement conditions, reward binding and reset.",
-                "ko": "P1 해석: 악몽·성역 진행과 보상이 바뀝니다. 정확한 난도명·전투력 단위·해금·보스 동작·업적 조건·보상 귀속·초기화를 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "adjustment",
-              "subject": {
-                "en": "Shugo's Dilemma reward threshold",
-                "ko": "슈고의 딜레마 보상 기준"
-              },
-              "description": {
-                "en": "The reward threshold in Shugo's Dilemma changes from 100 points to 50 points; two separate Shugo Festa display/timing issues are also fixed.",
-                "ko": "슈고의 딜레마 보상 기준이 100점에서 50점으로 바뀌고 슈고 페스타의 표시·시간 관련 오류 2건도 수정됩니다."
-              },
-              "impact": {
-                "en": "P2 interpretation: the stated reward becomes easier to reach, but reward contents and reset behavior still require client confirmation.",
-                "ko": "P2 해석: 해당 보상 도달 기준은 낮아지지만 보상 구성과 초기화 동작은 클라이언트 확인이 필요합니다."
-              },
-              "before": {
-                "en": "100 points",
-                "ko": "100점"
-              },
-              "after": {
-                "en": "50 points",
-                "ko": "50점"
-              }
-            },
-            {
-              "classId": "all",
-              "type": "system",
-              "subject": {
-                "en": "Earlier Abyss occupation schedule and rematching",
-                "ko": "어비스 점령 일정 조정·재매칭"
-              },
-              "description": {
-                "en": "Artifact Occupation on Wednesday/Saturday and Nahma on Friday/Sunday move from 22:00 starts at 30-minute intervals to 21:20 starts at 20-minute intervals. Servers are rematched into 21 published groups, boss HP scales by group, occupation results reset and unused Abyss Keys are deleted.",
-                "ko": "수·토 아티팩트 점령전과 금·일 나흐마 시작이 22:00부터 30분 간격에서 21:20부터 20분 간격으로 바뀝니다. 서버는 공지된 21개 그룹으로 재매칭되고 그룹별 보스 생명력이 달라지며 점령 결과가 초기화되고 미사용 심연의 열쇠가 삭제됩니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: schedule, opponents, boss durability, corridor keys and weekly planning change together. Verify server group, faction, exact local clock, boss HP, occupation reset, key deletion and new key delivery after reopening.",
-                "ko": "P1 해석: 일정·상대 서버·보스 내구도·회랑 열쇠·주간 계획이 함께 바뀝니다. 재오픈 뒤 서버 그룹·세력·실제 시각·보스 생명력·점령 초기화·열쇠 삭제·새 열쇠 지급을 확인해야 합니다."
-              },
-              "before": {
-                "en": "22:00 start; 30-minute intervals",
-                "ko": "22:00 시작·30분 간격"
-              },
-              "after": {
-                "en": "21:20 start; 20-minute intervals",
-                "ko": "21:20 시작·20분 간격"
-              }
-            },
-            {
-              "classId": "all",
-              "type": "nerf",
-              "subject": {
-                "en": "Outland medium/high chest spawn chance",
-                "ko": "아웃랜드 중급·상급 상자 출현 확률"
-              },
-              "description": {
-                "en": "The spawn probability of medium- and high-grade Treasure Hunter chests in Abyss Outland is reduced. NC publishes no percentage.",
-                "ko": "어비스 아웃랜드 도굴꾼 중급·상급 보물 상자 출현 확률이 낮아집니다. NC는 비율을 공개하지 않았습니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: chest farming efficiency may fall. Measure spawn count, grade, location, interval and reset; no probability or reward-loss percentage is invented.",
-                "ko": "P1 해석: 상자 파밍 효율이 낮아질 수 있습니다. 출현 수·등급·위치·주기·초기화를 측정하며 확률이나 보상 감소율은 임의로 넣지 않습니다."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "system",
-              "subject": {
-                "en": "Equipment, housing, switch UI and Marketplace",
-                "ko": "장비·영지·캐릭터 전환·거래소"
-              },
-              "description": {
-                "en": "New dungeon/crafting/Abyss equipment and set-weapon handling are added; housing crafting component prices fall with a later purchase-history refund planned; the character-switch UI shows four shared tickets and supports ten pins; Marketplace gains a tradable-pet category. The Transcendence stigma reward loses its expiry.",
-                "ko": "신규 던전/제작/어비스 장비와 세트 무기 처리가 추가됩니다. 영지 제작 부품 가격은 인하되고 구매 이력 차액 지급이 예고됐으며 캐릭터 전환 UI는 공유 이용권 4종을 표시하고 고정 한도를 10개로 늘립니다. 거래소에는 거래 가능 펫 분류가 추가되고 초월 보상 성흔의 유효기간이 제거됩니다."
-              },
-              "impact": {
-                "en": "P1/P2 interpretation: investment cost, item expiry and account navigation change, but full item/refund tables were not re-audited. Verify recipes, costs, binding, refund scope/date, ticket counts, pin persistence, pet eligibility and the exact stigma item.",
-                "ko": "P1/P2 해석: 투자 비용·아이템 만료·계정 이동이 바뀌지만 아이템/차액 표 전체는 다시 검토하지 않았습니다. 제작식·비용·귀속·차액 범위/지급일·이용권 수량·고정 저장·펫 자격·정확한 성흔 아이템을 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "system",
-              "subject": {
-                "en": "Front/rear stat consolidation",
-                "ko": "전방·후방 능력치 통합"
-              },
-              "description": {
-                "en": "Front Damage Amplification and Rear Damage Amplification are consolidated into Front-and-Rear Damage Amplification; the matching resistance stats are consolidated the same way.",
-                "ko": "전방 피해 증폭과 후방 피해 증폭이 전후방 피해 증폭으로 통합되고 해당 내성 능력치도 같은 방식으로 통합됩니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: gear/stat comparisons and positional advice may change. Verify conversion values, stacking, caps, tooltip labels and actual front/rear damage before rewriting investment guidance.",
-                "ko": "P1 해석: 장비/능력치 비교와 위치 공략이 달라질 수 있습니다. 투자 안내 수정 전 변환 수치·중첩·상한·툴팁명·실제 전후방 피해를 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "system",
-              "subject": {
-                "en": "Spacetime Rift PvE and protection rules",
-                "ko": "시공의 균열 PvE·보호 규칙"
-              },
-              "description": {
-                "en": "Field PvE remains enabled and the combat-state toggle is removed. Rift travelers cannot attack opposing players, civilians, merchants, guards or Kisks. Related achievements and weekly missions change or are removed; Minimum Morality expands from step 3 to step 11.",
-                "ko": "필드 PvE가 항상 활성화되고 전투 상태 전환 버튼이 제거됩니다. 균열 이동자는 상대 종족 플레이어·민간인·상인·경비병·키스크를 공격할 수 없습니다. 관련 업적·주간 미션이 변경 또는 삭제되고 최소한의 도덕은 3단계에서 11단계로 늘어납니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: Rift route objectives and attack eligibility change. Verify traveler/host scope, every protected target, mission progress, prerequisites, rewards and reset before updating weekly priorities.",
-                "ko": "P1 해석: 균열 동선 목표와 공격 가능 대상이 바뀝니다. 주간 우선순위 수정 전 이동자/호스트 범위·보호 대상·미션 진행·선행조건·보상·초기화를 확인해야 합니다."
-              },
-              "before": {
-                "en": "Minimum Morality: 3 steps",
-                "ko": "최소한의 도덕 3단계"
-              },
-              "after": {
-                "en": "Minimum Morality: 11 steps",
-                "ko": "최소한의 도덕 11단계"
-              }
-            },
-            {
-              "classId": "gladiator",
-              "type": "nerf",
-              "subject": {
-                "en": "Overhead Slam and Upward Strike PvP damage",
-                "ko": "내려찍기·올려 치기 PvP 피해"
-              },
-              "description": {
-                "en": "Overhead Slam and Upward Strike deal 10% less damage in PvP in KR. The notice does not change PvE damage.",
-                "ko": "한국 PvP에서 내려찍기와 올려 치기 피해가 10% 감소합니다. 공지는 PvE 피해를 바꾸지 않습니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: KR PvP pressure falls for these attacks. Verify tooltips, mode detection, derived-chain identity, hit count and rotation; do not apply this to NA PvE or historical DPS.",
-                "ko": "P1 해석: 해당 공격의 한국 PvP 압박이 낮아집니다. 툴팁·모드 판정·파생 연계 식별·타수·로테이션을 확인하고 북미 PvE나 과거 DPS에는 적용하지 않습니다."
-              },
-              "after": {
-                "en": "10% lower PvP damage",
-                "ko": "PvP 피해 10% 감소"
-              }
-            },
-            {
-              "classId": "templar",
-              "type": "nerf",
-              "subject": {
-                "en": "Shield Smite PvP stun chance",
-                "ko": "방패 강타 PvP 기절 적중률"
-              },
-              "description": {
-                "en": "Shield Smite's stun chance is reduced by 10% in PvP in KR. NC does not state a final absolute PvP chance.",
-                "ko": "한국 PvP에서 방패 강타 기절 적중 확률이 10% 하향됩니다. NC는 변경 후 절대 확률을 공개하지 않았습니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: KR PvP control reliability falls. Verify whether the change is percentage-point or relative, NPC handling, specializations and observed proc rate; no final chance is derived.",
-                "ko": "P1 해석: 한국 PvP 제어 신뢰도가 낮아집니다. 퍼센트포인트/상대 비율 여부·NPC 판정·특화·실제 발동률을 확인하며 최종 확률을 추정하지 않습니다."
-              },
-              "after": {
-                "en": "10% lower PvP stun chance; final absolute chance not stated",
-                "ko": "PvP 기절 적중 확률 10% 하향·최종 절대 확률 미공개"
-              }
-            },
-            {
-              "classId": "brawler",
-              "type": "fix",
-              "subject": {
-                "en": "Brawler buff, resistance and tracker fixes",
-                "ko": "권성 버프·저항·추적 오류 수정"
-              },
-              "description": {
-                "en": "Fixes the missing Gale Strike debuff alert with specializations 2+5, missing stage-2 Fighting Spirit from Explosive Fist with specializations 4+5, missing crowd-control resistance stacking from Revitalization Contract, and Focused Block failing to apply the preceding skill effect after named skills.",
-                "ko": "질풍격 특화 2+5의 디버프 알림 누락, 폭렬권 특화 4+5의 2단계 투지 버프 누락, 회생의 계약의 상태 이상 적중 저항 중첩 누락, 지정 스킬 뒤 집중 막기가 이전 스킬 효과를 적용하지 못하던 문제를 수정합니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: intended buffs, resistance and tracker feedback are restored; this is not an announced damage percentage. Verify exact IDs, specializations, stacks, timing, preceding-skill list and rotation in the KR client.",
-                "ko": "P1 해석: 의도된 버프·저항·추적 표시를 복구하는 수정이며 발표된 피해 증가율이 아닙니다. 한국 클라이언트에서 정확한 ID·특화·중첩·시간·선행 스킬 목록·로테이션을 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "spiritmaster",
-              "type": "nerf",
-              "subject": {
-                "en": "Earth Spirit taunt hit chance",
-                "ko": "땅의 정령 도발 적중률"
-              },
-              "description": {
-                "en": "Summon: Earth Spirit's taunt hit chance changes from 30% to 10%. A separate display bug that always showed Spirit's Descent passive as level 1 is fixed.",
-                "ko": "소환: 땅의 정령의 도발 적중 확률이 30%에서 10%로 바뀝니다. 정령 강림 패시브가 실제 레벨과 무관하게 1레벨로 표시되던 오류도 수정됩니다."
-              },
-              "impact": {
-                "en": "P1 interpretation: KR threat/control reliability falls while the passive display is corrected. Verify target type, taunt immunity, spirit level, passive tooltip and observed proc rate; this control value does not change eDPS.",
-                "ko": "P1 해석: 한국 위협/제어 신뢰도는 낮아지고 패시브 표시는 정상화됩니다. 대상 유형·도발 면역·정령 레벨·패시브 툴팁·실제 발동률을 확인하며 이 제어 수치는 eDPS를 바꾸지 않습니다."
-              },
-              "before": {
-                "en": "30% taunt hit chance",
-                "ko": "도발 적중 확률 30%"
-              },
-              "after": {
-                "en": "10% taunt hit chance",
-                "ko": "도발 적중 확률 10%"
-              }
-            },
-            {
-              "classId": "ranger",
-              "type": "fix",
-              "subject": {
-                "en": "Marking Shot Precision tracker",
-                "ko": "표적 화살 정밀 추적"
-              },
-              "description": {
-                "en": "Fixes the combat tracker not activating for Marking Shot's Precision effect with specializations 2+4+5.",
-                "ko": "표적 화살 특화 2+4+5 조합에서 정밀 효과의 전투 정보 추적이 활성화되지 않던 문제를 수정합니다."
-              },
-              "impact": {
-                "en": "P2 interpretation: rotation visibility is restored without an announced coefficient change. Verify the specialization combination, effect timing, tracker layout/sound and saved state.",
-                "ko": "P2 해석: 발표된 계수 변화 없이 로테이션 표시가 복구됩니다. 특화 조합·효과 시간·추적기 배치/소리·저장 상태를 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "fix",
-              "subject": {
-                "en": "Outland fall interim behavior and other fixes",
-                "ko": "아웃랜드 추락 임시 조치·기타 수정"
-              },
-              "description": {
-                "en": "As an interim December 23 measure, characters who fall at the Outland start point die after a delay if they do not move; the actual fall correction is planned for December 30. Reward/audio/season-label/appearance/storage/tracker fixes and retroactive server-equipment achievement progress are also announced.",
-                "ko": "12월 23일 임시 조치로 아웃랜드 시작 지점에서 추락한 뒤 이동하지 않으면 일정 시간 후 사망하며 실제 추락 수정은 12월 30일로 예고됐습니다. 보상·음향·시즌 표기·외형·창고·추적 용어 수정과 과거 장비 획득 이력 기반 서버 업적 진행도 반영도 발표됐습니다."
-              },
-              "impact": {
-                "en": "P1/P2 interpretation: the fall workaround is temporary and achievement backfill may change progression state. Verify fall trigger/delay/recovery, December 30 replacement, acquisition/Marketplace history scope and resulting rewards; no unstated timing or damage value is inferred.",
-                "ko": "P1/P2 해석: 추락 조치는 임시이며 업적 소급이 진행 상태를 바꿀 수 있습니다. 추락 조건·지연·복구·12월 30일 후속 수정·획득/거래소 이력 범위·보상을 확인하며 공개되지 않은 시간이나 피해값을 추정하지 않습니다."
-              }
-            }
-          ],
-          "classScopeReviewed": true,
-          "reviewedAt": "2026-12-22T20:54:42Z",
-          "displayTitle": {
-            "en": "December 23 · Korea",
-            "ko": "12월 23일 한국 패치"
-          },
-          "detail": {
-            "coverage": "highlights",
-            "sections": [
-              {
-                "title": {
-                  "en": "Region, publication and effective date",
-                  "ko": "지역·발표·시행일"
-                },
-                "sourceSection": "12/23 KR update note",
-                "notes": [
-                  {
-                    "en": "KR-only source published December 23 at 04:30 KST and revised at 04:30:21 KST. Changes are announced for after the December 23 regular maintenance; reopening was not confirmed during this review, so the effective state remains announced rather than client-verified.",
-                    "ko": "한국 전용 원문은 12월 23일 04:30 KST에 게시되고 04:30:21 KST에 수정됐습니다. 변경은 12월 23일 정기점검 후 적용 예정이며 이번 검토 시점에는 재오픈을 확인하지 못했으므로 시행 상태는 클라이언트 검증 완료가 아닌 발표됨으로 둡니다."
-                  },
-                  {
-                    "en": "This editorial review is bound to source hash cc4bf4c4…. Review time is the actual editorial time, not collection time. No matching NA implementation patch was copied into this KR review or vice versa.",
-                    "ko": "편집 검토는 원문 해시 cc4bf4c4…에 묶이고 검토 시각은 실제 편집 시각이며 수집 시각이 아닙니다. 대응 북미 적용 패치를 이 한국 검토에 복사하거나 한국 패치를 북미에 적용하지 않았습니다."
-                  }
-                ],
-                "tables": []
-              },
-              {
-                "title": {
-                  "en": "Exact public and source targets",
-                  "ko": "정확한 공개·소스 대상"
-                },
-                "sourceSection": "Guide impact review",
-                "notes": [
-                  {
-                    "en": "P1 public targets are /updates/kr-6b2acfb8792f576aeb65654b/, /dungeons/, /guides/abyss-outland/, /maps/, /start/, /endgame/, /routines/, /classes/gladiator/, /classes/templar/, /classes/spiritmaster/, /classes/ranger/, /skills/overhead-slam/, /skills/shield-smite/, /skills/summon-earth-spirit/ and /skills/marking-shot/ plus Korean counterparts. Brawler has no current public class route, so /classes/ remains the exact catalog target.",
-                    "ko": "P1 공개 대상은 /updates/kr-6b2acfb8792f576aeb65654b/·/dungeons/·/guides/abyss-outland/·/maps/·/start/·/endgame/·/routines/·/classes/gladiator/·/classes/templar/·/classes/spiritmaster/·/classes/ranger/·/skills/overhead-slam/·/skills/shield-smite/·/skills/summon-earth-spirit/·/skills/marking-shot/ 및 한국어 대응 페이지입니다. 권성 공개 직업 경로가 없어 /classes/가 정확한 목록 보강 대상입니다."
-                  },
-                  {
-                    "en": "Current source targets are data/patch-reviews.json, data/skill-snapshot.json and data/coverage-audit.json. Guide edits in fieldnotes.py, outland.py, progression.py, routines.py, poststory.py, onboarding.py, worldmap.py and encounters.py remain pending until the client checks below.",
-                    "ko": "현재 소스 대상은 data/patch-reviews.json·data/skill-snapshot.json·data/coverage-audit.json입니다. 아래 클라이언트 검증 전까지 fieldnotes.py·outland.py·progression.py·routines.py·poststory.py·onboarding.py·worldmap.py·encounters.py의 공략 수정은 대기합니다."
-                  }
-                ],
-                "tables": []
-              },
-              {
-                "title": {
-                  "en": "Direct verification and coverage limits",
-                  "ko": "직접 검증·검토 한계"
-                },
-                "sourceSection": "Content, systems, classes and fixes",
-                "notes": [
-                  {
-                    "en": "Verify each new boss difficulty/region/gate/pattern trigger/telegraph/response/reward/reset; Abyss group/schedule/HP/key deletion; Outland chest spawn and fall behavior; stat conversion; Rift protections; housing costs/refund; equipment recipes; and map/event-cube coordinates, spawn, acquisition and reset where applicable.",
-                    "ko": "신규 보스별 난도·지역·입장·패턴 발동·전조·대응·보상·초기화, 어비스 그룹/일정/생명력/열쇠 삭제, 아웃랜드 상자 출현/추락 동작, 능력치 변환, 균열 보호, 영지 비용/차액, 장비 제작식, 해당 지도/이벤트 큐브 좌표·스폰·획득·초기화를 확인해야 합니다."
-                  },
-                  {
-                    "en": "Verify every affected class tooltip, PvP value, condition, specialization, tracker, animation and rotation. In-game verification is unavailable here. Coverage is highlights; full events, Daeva Pass, rewards, products and the 21-group table were not re-audited, so final builds and class tiers stay blocked.",
-                    "ko": "영향 직업별 툴팁·PvP 수치·조건·특화·추적·동작·로테이션을 확인해야 합니다. 이 환경에서는 인게임 검증이 불가능합니다. 검토 범위는 highlights이며 이벤트·데바 패스·보상·상품·21개 그룹 표 전체를 다시 검토하지 않았으므로 최종 빌드와 직업 티어는 계속 보류합니다."
-                  }
-                ],
-                "tables": []
-              }
-            ]
-          },
+          "reviewState": "revised",
+          "summary": {},
+          "changes": [],
+          "classScopeReviewed": false,
+          "reviewedAt": null,
+          "displayTitle": {},
+          "detail": {},
           "followups": []
         },
         {
@@ -10515,8 +10186,8 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-23T01:16:21Z",
-      "lastSuccessAt": "2026-12-23T01:16:21Z",
+      "checkedAt": "2026-12-23T02:19:31Z",
+      "lastSuccessAt": "2026-12-23T02:19:31Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -11563,8 +11234,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-23T01:16:21Z",
-      "lastSuccessAt": "2026-12-23T01:16:21Z",
+      "checkedAt": "2026-12-23T02:19:31Z",
+      "lastSuccessAt": "2026-12-23T02:19:31Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -14652,8 +14323,8 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-23T01:16:21Z",
-      "lastSuccessAt": "2026-12-23T01:16:21Z",
+      "checkedAt": "2026-12-23T02:19:31Z",
+      "lastSuccessAt": "2026-12-23T02:19:31Z",
       "error": null,
       "fromCache": false,
       "items": [
