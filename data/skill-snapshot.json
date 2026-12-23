@@ -1190,7 +1190,152 @@
           "reason": "The official KR notice names a derived/uncatalogued skill without a compatible Global base skill record."
         }
       }
+    },
+    {
+      "region": "KR",
+      "effectiveAt": "2026-12-23",
+      "effectiveState": "live-after-regular-maintenance-temporary-maintenance-interrupted",
+      "reviewedAt": "2026-12-23T09:04:14Z",
+      "source": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b2acfb8792f576aeb65654b",
+      "sourceUpdatedAt": "2026-12-23T03:45:05.445Z",
+      "sourceHash": "a1d44aeb9e7d0774dc7336fe3ce7ee2db0dcd1dbfbef5cf072d7508c63c9cadc",
+      "calculationState": "KR-only PvP/control inputs official after completed December 23 regular maintenance; source revision only clarifies achievement counting; later temporary maintenance interrupted access and direct reproduction remains pending; not applied to Global/NA PvE, eDPS, historical observations, rankings or final tiers",
+      "skills": {
+        "overhead-slam": {
+          "pvpDamageChangePercent": -10,
+          "directVerificationPending": true
+        },
+        "shield-smite": {
+          "pvpStunChanceChangePercent": -10,
+          "finalAbsoluteChanceNotStated": true,
+          "directVerificationPending": true
+        },
+        "summon-earth-spirit": {
+          "beforeTauntHitChancePercent": 30,
+          "tauntHitChancePercent": 10,
+          "affectsControlNotEdps": true,
+          "directVerificationPending": true
+        }
+      },
+      "unmatchedSkillInputs": {
+        "gladiator-upward-strike": {
+          "officialNameKo": "올려 치기",
+          "pvpDamageChangePercent": -10,
+          "reason": "The official KR notice names a derived/uncatalogued skill without a compatible Global base skill record."
+        }
+      }
+    },
+    {
+      "region": "NA",
+      "effectiveAt": "2026-12-23",
+      "effectiveState": "official-implementation-note",
+      "reviewedAt": "2026-12-23T09:04:14Z",
+      "source": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b2b7f80792f576aeb6565a1",
+      "sourceUpdatedAt": "2026-12-23T08:00:19.120Z",
+      "sourceHash": "40d9c62d25d48a6be5b6e6492408301a8e22ab02542b6ce3044146b33b8a10aa",
+      "calculationState": "NA-only explicit December 23 class inputs from the official implementation patch; direct client reproduction remains pending; approximate common PvP reduction is not converted to an exact model coefficient; historical observations, measured DPS, rankings and final tiers remain unchanged",
+      "skills": {
+        "hellfire": {
+          "approximatePveDamageChangePercent": -20,
+          "directVerificationPending": true
+        },
+        "bittercold-wind": {
+          "approximatePveDamageChangePercent": -20,
+          "directVerificationPending": true
+        },
+        "frost": {
+          "approximatePveDamageChangePercent": 20,
+          "directVerificationPending": true
+        },
+        "delayed-explosion": {
+          "approximatePveDamageChangePercent": 10,
+          "directVerificationPending": true
+        },
+        "flame-arrow": {
+          "approximatePveDamageChangePercent": 5,
+          "directVerificationPending": true
+        },
+        "summon-fire-spirit": {
+          "summonerCombatSpeedInheritancePercent": 130,
+          "directVerificationPending": true
+        },
+        "summon-water-spirit": {
+          "summonerCombatSpeedInheritancePercent": 130,
+          "directVerificationPending": true
+        },
+        "summon-earth-spirit": {
+          "summonerCombatSpeedInheritancePercent": 130,
+          "directVerificationPending": true
+        },
+        "summon-wind-spirit": {
+          "summonerCombatSpeedInheritancePercent": 130,
+          "directVerificationPending": true
+        },
+        "summon-ancient-spirit": {
+          "summonerCombatSpeedInheritancePercent": 130,
+          "directVerificationPending": true
+        },
+        "storm-spell": {
+          "healBoostPercentWhileActive": 0,
+          "directVerificationPending": true
+        },
+        "recuperation": {
+          "baseHealingChangePercent": 50,
+          "directVerificationPending": true
+        },
+        "noble-aura": {
+          "approximatePveDamageChangePercent": 50,
+          "directVerificationPending": true
+        }
+      },
+      "unmatchedSkillInputs": {
+        "sorcerer-burst": {
+          "officialNameEn": "Burst",
+          "approximatePveDamageChangePercent": 5,
+          "reason": "The official NA name has no compatible skill ID in the current dataset."
+        },
+        "sorcerer-pyroclasm": {
+          "officialNameEn": "Pyroclasm",
+          "approximatePveDamageChangePercent": 5,
+          "reason": "The official NA name has no compatible skill ID in the current dataset."
+        },
+        "brawler-exploding-fist": {
+          "officialNameEn": "Exploding Fist",
+          "martialSpiritDamageIncreasePercent": 120,
+          "reason": "Brawler lacks compatible official skill IDs in the current dataset; 120% is preserved as the stated final increase."
+        },
+        "brawler-ascending-blow": {
+          "officialNameEn": "Ascending Blow",
+          "martialSpiritDamageIncreasePercent": 120,
+          "reason": "Brawler lacks compatible official skill IDs in the current dataset; 120% is preserved as the stated final increase."
+        },
+        "brawler-full-force": {
+          "officialNameEn": "Full Force",
+          "approximatePveDamageChangePercent": -15,
+          "reason": "Brawler lacks compatible official skill IDs in the current dataset."
+        },
+        "brawler-ground-smash": {
+          "officialNameEn": "Ground Smash",
+          "approximatePveDamageChangePercent": 20,
+          "reason": "Brawler lacks compatible official skill IDs in the current dataset."
+        },
+        "brawler-roundhouse": {
+          "officialNameEn": "Roundhouse",
+          "approximatePveDamageChangePercent": 10,
+          "reason": "Brawler lacks compatible official skill IDs in the current dataset."
+        },
+        "brawler-cross-hook": {
+          "officialNameEn": "Cross Hook",
+          "approximatePveDamageChangePercent": 10,
+          "reason": "Brawler lacks compatible official skill IDs in the current dataset."
+        },
+        "brawler-haymaker": {
+          "officialNameEn": "Haymaker",
+          "approximatePveDamageChangePercent": 10,
+          "reason": "Brawler lacks compatible official skill IDs in the current dataset."
+        }
+      }
     }
   ],
-  "lastOfficialOverrideReviewedAt": "2026-12-22T20:54:42Z"
+  "lastOfficialOverrideReviewedAt": "2026-12-23T09:04:14Z"
 }
