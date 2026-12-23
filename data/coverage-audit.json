@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-23T09:04:14Z",
+  "reviewedAt": "2026-12-23T20:54:28Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -895,14 +895,14 @@
     {
       "id": "kr-20261223-content-abyss-rift-class-update",
       "region": "KR",
-      "reviewedAt": "2026-12-23T09:04:14Z",
+      "reviewedAt": "2026-12-23T20:54:28Z",
       "title": {
         "en": "December 23 KR · content, Abyss, Rift and class changes",
         "ko": "12월 23일 한국 · 콘텐츠·어비스·균열·직업 변경"
       },
       "finding": {
-        "en": "P1 combat, dungeon, progression and route changes plus P2 convenience. Official facts: after the completed December 23 regular maintenance, KR adds Arcanis of the Void, Frostwind Valley and Nightmare VI targets; moves Abyss occupations earlier, rematches 21 groups and deletes unused keys; reduces Outland medium/high chest spawns; consolidates front/rear stats; changes Rift protection/missions; and changes Gladiator, Templar, Brawler, Spiritmaster and Ranger. Guide-impact interpretation: new encounter, weekly, gear/stat and class advice must wait for client reproduction; KR PvP/control inputs stay region-bound and do not change NA PvE, eDPS, historical records, rankings or tiers. Exact public targets are /updates/kr-6b2acfb8792f576aeb65654b/, /dungeons/, /guides/abyss-outland/, /maps/, /start/, /endgame/, /routines/, the four existing class pages, named skill pages and /classes/ for the missing Brawler route; source targets are data/patch-reviews.json, data/skill-snapshot.json, data/coverage-audit.json and the named guide modules. Direct verification pending: post-temporary-maintenance access; every boss difficulty/gate/pattern/reward/reset; Abyss schedule/group/HP/keys; Outland spawns/fall; stat conversion; Rift targets/missions; housing costs/refund; recipes; map coordinates/spawns; and all class tooltips/PvP values/conditions/specializations/trackers/animations/rotations. Coverage is highlights; full event, pass, reward, product and server-group tables were not re-audited, and final builds/tiers remain blocked. Official source revision: equipment-achievement progress increments per acquisition, with one count for an immediately splendid craft and two total counts for a normal craft later inherited into splendid gear. The later temporary maintenance does not change the published class inputs.",
-        "ko": "P1 전투·던전·성장·동선 및 P2 편의 변경입니다. 공식 확인 사실: 12월 23일 정기점검 완료 후 한국에 공허의 아르카니스·서리바람 협곡·악몽 VI 대상이 추가되고, 어비스 점령 일정이 앞당겨져 21개 그룹을 재매칭하며 미사용 열쇠를 삭제합니다. 아웃랜드 중급/상급 상자 출현은 감소하고 전후방 능력치가 통합되며 시공의 균열 보호/미션과 검성·수호성·권성·정령성·궁성이 바뀝니다. 공략 영향 해석: 신규 보스·주간 동선·장비/능력치·직업 조언은 클라이언트 재현 후 수정해야 하며 한국 PvP/제어 입력은 지역에 묶어 북미 PvE·eDPS·과거 기록·순위·티어를 바꾸지 않습니다. 정확한 공개 대상은 /updates/kr-6b2acfb8792f576aeb65654b/·/dungeons/·/guides/abyss-outland/·/maps/·/start/·/endgame/·/routines/·기존 4직업 페이지·지정 스킬 페이지와 권성 경로가 없는 /classes/이고, 소스 대상은 data/patch-reviews.json·data/skill-snapshot.json·data/coverage-audit.json 및 지정 공략 모듈입니다. 직접 검증 대기: 임시점검 뒤 접속, 보스별 난도/입장/패턴/보상/초기화, 어비스 일정/그룹/생명력/열쇠, 아웃랜드 스폰/추락, 능력치 변환, 균열 대상/미션, 영지 비용/차액, 제작식, 지도 좌표/스폰, 직업별 툴팁/PvP 수치/조건/특화/추적/동작/로테이션입니다. 검토 범위는 highlights이며 이벤트·패스·보상·상품·서버 그룹 표 전체를 다시 검토하지 않았고 최종 빌드/티어는 계속 보류합니다. 공식 원문 정정: 장비 업적 진행도는 획득마다 증가하며 최초 빛나는 제작은 1회, 일반 제작 뒤 빛나는 장비로 계승하면 총 2회 반영됩니다. 후속 임시점검은 공지된 직업 입력 수치를 바꾸지 않습니다."
+        "en": "P1 combat, dungeon, progression and route changes plus P2 convenience. Official facts: after the completed December 23 regular maintenance, KR adds Arcanis of the Void, Frostwind Valley and Nightmare VI targets; moves Abyss occupations earlier, rematches 21 groups and deletes unused keys; reduces Outland medium/high chest spawns; consolidates front/rear stats; changes Rift protection/missions; and changes Gladiator, Templar, Brawler, Spiritmaster and Ranger. Guide-impact interpretation: new encounter, weekly, gear/stat and class advice must wait for client reproduction; KR PvP/control inputs stay region-bound and do not change NA PvE, eDPS, historical records, rankings or tiers. Exact public targets are /updates/kr-6b2acfb8792f576aeb65654b/, /dungeons/, /guides/abyss-outland/, /maps/, /start/, /endgame/, /routines/, the four existing class pages, named skill pages and /classes/ for the missing Brawler route; source targets are data/patch-reviews.json, data/skill-snapshot.json, data/coverage-audit.json and the named guide modules. Direct verification pending: every boss difficulty/gate/pattern/reward/reset; Abyss schedule/group/HP/keys; Outland spawns/fall; stat conversion; Rift targets/missions; housing costs/refund; recipes; map coordinates/spawns; and all class tooltips/PvP values/conditions/specializations/trackers/animations/rotations. Coverage is highlights; full event, pass, reward, product and server-group tables were not re-audited, and final builds/tiers remain blocked. Official source revision: equipment-achievement progress increments per acquisition, with one count for an immediately splendid craft and two total counts for a normal craft later inherited into splendid gear. The later temporary maintenance does not change the published class inputs.",
+        "ko": "P1 전투·던전·성장·동선 및 P2 편의 변경입니다. 공식 확인 사실: 12월 23일 정기점검 완료 후 한국에 공허의 아르카니스·서리바람 협곡·악몽 VI 대상이 추가되고, 어비스 점령 일정이 앞당겨져 21개 그룹을 재매칭하며 미사용 열쇠를 삭제합니다. 아웃랜드 중급/상급 상자 출현은 감소하고 전후방 능력치가 통합되며 시공의 균열 보호/미션과 검성·수호성·권성·정령성·궁성이 바뀝니다. 공략 영향 해석: 신규 보스·주간 동선·장비/능력치·직업 조언은 클라이언트 재현 후 수정해야 하며 한국 PvP/제어 입력은 지역에 묶어 북미 PvE·eDPS·과거 기록·순위·티어를 바꾸지 않습니다. 정확한 공개 대상은 /updates/kr-6b2acfb8792f576aeb65654b/·/dungeons/·/guides/abyss-outland/·/maps/·/start/·/endgame/·/routines/·기존 4직업 페이지·지정 스킬 페이지와 권성 경로가 없는 /classes/이고, 소스 대상은 data/patch-reviews.json·data/skill-snapshot.json·data/coverage-audit.json 및 지정 공략 모듈입니다. 직접 검증 대기: 보스별 난도/입장/패턴/보상/초기화, 어비스 일정/그룹/생명력/열쇠, 아웃랜드 스폰/추락, 능력치 변환, 균열 대상/미션, 영지 비용/차액, 제작식, 지도 좌표/스폰, 직업별 툴팁/PvP 수치/조건/특화/추적/동작/로테이션입니다. 검토 범위는 highlights이며 이벤트·패스·보상·상품·서버 그룹 표 전체를 다시 검토하지 않았고 최종 빌드/티어는 계속 보류합니다. 공식 원문 정정: 장비 업적 진행도는 획득마다 증가하며 최초 빛나는 제작은 1회, 일반 제작 뒤 빛나는 장비로 계승하면 총 2회 반영됩니다. 후속 임시점검은 공지된 직업 입력 수치를 바꾸지 않습니다."
       },
       "status": "needs-evidence",
       "sources": [
@@ -937,24 +937,68 @@
     {
       "id": "kr-20261223-temporary-maintenance-spiritmaster-armael",
       "region": "KR",
-      "reviewedAt": "2026-12-23T09:04:14Z",
+      "reviewedAt": "2026-12-23T20:54:28Z",
       "title": {
-        "en": "December 23 KR · extended temporary maintenance and targeted fixes",
-        "ko": "12월 23일 한국 · 임시점검 연장·대상 수정"
+        "en": "December 23 KR · service restored and combat fixes",
+        "ko": "12월 23일 한국 · 접속 복구 및 전투 오류 수정"
       },
       "finding": {
-        "en": "P0 temporary access interruption and P1 combat fixes. Official facts: KR temporary maintenance was extended from 18:00 to 18:30 KST. It targets Spirit's Descent missing from Combat Info Tracker, a reapplication gap that temporarily lowers damage, Armael's Mirror Spear color sometimes missing, and Assassin Evasion Stance incorrectly avoiding a jump-response pattern that should not be blockable or evadable. Guide-impact interpretation: Spiritmaster rotation visibility/damage continuity and Armael telegraph/response advice cannot be treated as stable until reopening and reproduction. Exact public targets are /updates/kr-6b2acfb8792f576aeb65654b/, /classes/spiritmaster/, the corresponding tracker/skill guidance and /dungeons/; source targets are data/news.json and data/coverage-audit.json. Direct verification pending: actual reopening, tracker icon/effect continuity, damage gap, identical-effect refresh timing, Nightmare VI difficulty/region, Mirror Spear trigger/color, jump trigger and every block/evasion skill. No damage percentage is inferred.",
-        "ko": "P0 임시 접속 중단과 P1 전투 수정입니다. 공식 확인 사실: 한국 임시점검 종료가 18:00에서 18:30 KST로 연장됐습니다. 전투 정보 추적에 정령 강림 효과가 빠지는 문제, 같은 효과 재적용 사이에 피해가 잠시 낮아지는 문제, 아르마엘 거울의 창 색이 간헐적으로 보이지 않는 문제, 막기/회피 불가 점프 대응 패턴을 살성 회피 자세로 피하던 문제를 수정 대상으로 명시했습니다. 공략 영향 해석: 재오픈과 재현 전까지 정령성 로테이션 표시/피해 연속성과 아르마엘 전조/대응 조언을 안정 상태로 볼 수 없습니다. 정확한 공개 대상은 /updates/kr-6b2acfb8792f576aeb65654b/·/classes/spiritmaster/·해당 추적/스킬 안내·/dungeons/이고 소스 대상은 data/news.json·data/coverage-audit.json입니다. 직접 검증 대기: 실제 재오픈, 추적 아이콘/효과 연속성, 피해 공백, 같은 효과 갱신 타이밍, 악몽 VI 난도/지역, 거울의 창 발동/색상, 점프 발동 및 모든 막기/회피 스킬입니다. 피해 증가율은 추정하지 않습니다."
+        "en": "Official facts (December 23 KST): NC confirmed normal game access at 18:30 after temporary maintenance. The subsequently revised known-issues article marked both Spirit’s Descent issues (missing HUD buff and temporary damage loss on refresh) and Armael’s missing Mirror Spear color fixed. The maintenance notice also lists removal of Assassin Evasion Stance bypass of Armael’s unblockable, unevadable jump mechanic. P0 access interruption resolved per NC; P1 guide interpretation: the restored cue and removal of the unintended dodge matter for Nightmare VI responses. Targets: /ko/updates/, /ko/updates/kr-6b2acfb8792f576aeb65654b/, /ko/dungeons/, /ko/classes/spiritmaster/, /ko/classes/assassin/ and their English counterparts; evidence in data/coverage-audit.json. Direct verification pending: KR Nightmare VI phase and difficulty, spear color trigger, jump cue/response, block and evasion, Spirit’s Descent HUD and same-buff refresh with a combat log. No numeric damage change was announced.",
+        "ko": "공식 확인 사실(12월 23일 KST): NC는 18:30에 임시점검 완료와 정상 접속을 공지했습니다. 18:43 수정으로 표시된 알려진 이슈는 정령성 정령 강림의 HUD 표시 누락 및 갱신 중 일시적 피해 누락, 아르마엘 거울의 창 색상 누락을 수정 완료로 표시합니다. 임시점검 원문에는 막기·회피 불가 점프를 살성 회피 자세로 피하던 오류 제거도 명시합니다. P0 접속 중단은 NC 기준 해소, P1 공략 영향 해석: 전조 표시 복구와 의도하지 않은 회피 제거는 악몽 VI의 대응에 영향을 줍니다. 대상: /ko/updates/·/ko/updates/kr-6b2acfb8792f576aeb65654b/·/ko/dungeons/·/ko/classes/spiritmaster/·/ko/classes/assassin/ 및 영어 대응 페이지, 근거는 data/coverage-audit.json. 직접 검증 대기: 한국 악몽 VI 난도·페이즈, 거울의 창 색 발동, 점프 전조·대응·막기/회피 판정, 정령 강림 HUD 및 같은 버프 갱신 시 전투 로그입니다. 피해 변화 수치는 발표되지 않았습니다."
       },
       "status": "needs-evidence",
       "sources": [
         {
-          "title": "NC · 12/23(수) AION2 임시점검 안내 (연장)",
-          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b2b4740792f576aeb65658e"
+          "title": "NC · 12/23 임시점검 완료",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b2b4740792f576aeb65658e",
+          "contentHash": "426d73060832758b728fb023cfe300195cf7acb5efafaadea773582d7cab476c"
         },
         {
-          "title": "NC · 12월 4주차 알려진 이슈 및 조치 안내",
-          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b2b2b20792f576aeb65658c"
+          "title": "NC · 12월 4주차 알려진 이슈 및 조치",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b2b2b20792f576aeb65658c",
+          "contentHash": "db3d6380afa7dd6190990c145132192cdad950c559109c28c0537acf5ab569b9"
+        }
+      ]
+    },
+    {
+      "id": "na-20261223-ludra-hunt-title-distribution",
+      "region": "NA",
+      "reviewedAt": "2026-12-23T20:54:28Z",
+      "title": {
+        "en": "December 23 NA · Ludra Hunt title delivery",
+        "ko": "12월 23일 북미 · 루드라 사냥 칭호 지급"
+      },
+      "finding": {
+        "en": "Official facts: NC confirmed the finished event’s title delivery to eligible players’ inventories during December 22 PST / December 23 CET maintenance. The December 23 announcement lists ranked Hard clears and the universal eligible Normal/Hard clear title. P2 guide interpretation: replace the expired goal with inventory claim guidance in /guides/na-ludra/#ludra-rewards and /guides/endgame-crafts/#craft-na-ludra and their Korean counterparts (ludra.py and advancedguides.py). Direct verification pending: character inventory delivery, claim and equip behavior. No boss, gear, skill or DPS input changes.",
+        "ko": "공식 확인 사실: NC는 12월 22일 PST / 23일 CET 점검 중 종료된 이벤트의 칭호를 지급 대상 인벤토리에 넣었다고 12월 23일 공지했습니다. 어려움 순위 칭호와 자격을 갖춘 일반·어려움 클리어 공통 칭호가 대상입니다. P2 공략 영향 해석: /guides/na-ludra/#ludra-rewards·/guides/endgame-crafts/#craft-na-ludra 및 한국어 대응 페이지의 종료된 목표를 인벤토리 수령 안내로 교체합니다(ludra.py·advancedguides.py). 직접 검증 대기: 캐릭터별 인벤토리 지급·수령·장착. 보스·장비·스킬·DPS 입력 변경은 없습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · Ludra Hunt Title Distribution",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2b7131180fd380b8a0c5d7",
+          "contentHash": "1693797ae0ff721aee9f8a43be2d8c9f2b99956e1d6c203b4c2a40fdbb638aba"
+        }
+      ]
+    },
+    {
+      "id": "kr-20261223-pc-bang-membership-cube",
+      "region": "KR",
+      "reviewedAt": "2026-12-23T20:54:28Z",
+      "title": {
+        "en": "December 23 KR · conditional PC café cube benefit",
+        "ko": "12월 23일 한국 · PC방 조건부 큐브 혜택"
+      },
+      "finding": {
+        "en": "Official facts: the December 23 notice describes a premium buff at participating NC Family ZONE PC cafés, subject to an active membership. It lists +5 Attack, +20 Defense, +5% Kina gained and an additional Odyle Energy Cube opening under its Expedition/Transcendence rules, naming Submerged Life Temple and Noyran’s Hidden Legacy. NC relates three openings to the original run count. P2 guide interpretation: track as a conditional reward-planning benefit, not a standard character stat or a universal additional weekly reward. Targets after verification: /ko/routines/#routine-transcendence and /ko/guides/dungeon-rewards/ plus English counterparts (routines.py, progression.py); evidence in data/coverage-audit.json. Direct verification pending: eligible dungeons, subscription and venue requirements, exact counter and energy cost, cap/reset and rollout date (not separately stated in the notice).",
+        "ko": "공식 확인 사실: 12월 23일 공지는 NC Family ZONE 가맹 PC방에서 멤버십 구독 중인 경우 공격력 +5·방어력 +20·키나 획득량 +5%와 조건부 오드 에너지 큐브 추가 개봉 1회를 안내합니다. 원정 및 초월 조건에서 가라앉은 생명의 신전·노이란의 숨겨진 유산을 명시하고 3회 개봉 시 기존 플레이 횟수와 동일하게 집계된다고 설명합니다. P2 공략 영향 해석: 조건부 보상 동선으로 추적하며 일반 캐릭터 능력치나 모든 유저의 주간 추가 보상으로 적용하지 않습니다. 확인 후 대상은 /ko/routines/#routine-transcendence·/ko/guides/dungeon-rewards/ 및 영어 대응 페이지, 근거는 data/coverage-audit.json입니다. 직접 검증 대기: 해당 던전 범위, 구독·매장 조건, 개봉/차감 횟수와 오드 비용, 한도·초기화, 별도로 명시되지 않은 시행일입니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · PC방 프리미엄 혜택 안내",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b2ba08c792f576aeb6565c6",
+          "contentHash": "29f3d21623882db1e56853a82b528b092a5e748c1d0fff5c076e18af44418cbf"
         }
       ]
     }
