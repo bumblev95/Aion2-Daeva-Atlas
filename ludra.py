@@ -2,6 +2,12 @@
 from html import escape
 
 REVIEWED = '2026-12-02'
+EVENT_REVIEWED = '2026-12-23'
+TITLE_DISTRIBUTION = 'https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2b7131180fd380b8a0c5d7'
+EVENT_CLOSED = (
+    'The December 15 deadline (before maintenance PST) has passed. NC says eligible players received their titles in inventory during December 22 PST / December 23 CET maintenance. Check inventory to claim and equip yours. Ranked titles were for eligible Hard parties; other eligible Normal or Hard clears earned Ludra’s Nemesis. Teams with an RMT participant were excluded from the event ranking. A new clear no longer earns an event title.',
+    '기존 마감인 12월 15일 점검 전(PST)이 지났습니다. NC는 12월 22일 PST / 23일 CET 점검 중 대상자의 인벤토리에 칭호를 지급했다고 안내했습니다. 인벤토리에서 수령해 장착하세요. 순위 칭호는 자격을 갖춘 어려움 파티에, Ludra’s Nemesis는 그 밖의 자격을 갖춘 일반·어려움 클리어에 지급됐습니다. RMT 참여자가 포함된 파티는 이벤트 순위에서 제외됐습니다. 지금 새로 클리어해도 이벤트 칭호는 받을 수 없습니다.',
+)
 ENTRY_LEVELS = {'easy': 2800, 'normal': 2800, 'hard': 3000}
 TIME_LIMIT_MINUTES = 120
 VOUCHERS = {'normal_to_bracelet': 6, 'hard_to_bracelet': 3, 'normal_to_hard': 2}
@@ -73,7 +79,7 @@ def render(v):
     rewards += note(v, ('December 2 · Kina reward doubled', '12월 2일 · 키나 보상 2배'), (
         'The current NA patch doubles the amount of Kina rewarded in Abyssal Forge: Ludra. It does not publish the old or new absolute amount, difficulty scope, reward row or binding, so verify the displayed reward before calculating a per-clear budget.',
         '현재 북미 패치는 심연의 재련: 루드라의 키나 보상을 2배로 늘립니다. 기존·변경 후 절대 수량, 난도 범위, 보상 행, 귀속 여부는 공개하지 않았으므로 회당 예산을 계산하기 전에 표시 보상을 확인하세요.'))
-    rewards += '<p>'+v.t('Updated event goal: the November 26 notice extends Normal/Hard clear eligibility for the Ludra’s Nemesis title through December 15 before maintenance (PST). Teams linked to RMT were removed from Ludra Hunt rankings, so ranked-title places are open again; final rankings are published after the event and RMT review. Hall of Fame review is separate: remaining teams are final victors after RMT-linked teams were removed. Do not choose Hard solely for the universal clear title.', '갱신된 기간 한정 목표: 11월 26일 공지는 일반·어려움 클리어의 Ludra’s Nemesis 칭호 기간을 PST 기준 12월 15일 점검 전까지 연장합니다. RMT 연관 팀을 루드라 사냥 순위에서 제외해 순위 칭호 자리가 다시 열렸고 최종 순위는 이벤트 종료와 RMT 검토 뒤 발표됩니다. 명예의 전당은 별도이며 RMT 연관 팀 제외 뒤 남은 팀이 최종 우승 팀입니다. 공통 클리어 칭호만을 위해 어려움을 고를 필요는 없습니다.')+'</p>'
+    rewards += note(v, ('Ludra Hunt ended · check inventory', '루드라 사냥 종료 · 인벤토리 확인'), EVENT_CLOSED)
 
     materials = table(v, [('Input (Bound)', '재료 (귀속)'), ('Result (Bound)', '결과 (귀속)')], [
         ((f"Gear Change Voucher: Ludra [Easy] ×{WEAPON_CHEST['easy_vouchers']} + {WEAPON_CHEST['kina']:,} Kina", f"루드라 쉬움 장비 변경권 ×{WEAPON_CHEST['easy_vouchers']} + {WEAPON_CHEST['kina']:,} 키나"), ('Abyssal Forge: Weapon Selection Chest ×1', '심연의 재련: 무기 선택 상자 ×1')),
@@ -102,4 +108,4 @@ def render(v):
         ('rewards', ('Choose rewards', '보상 선택'), ('Turn a clear into your next upgrade', '클리어 보상을 다음 성장으로'), rewards),
         ('materials', ('Vouchers & crafts', '교환권·제작'), ('Keep the right materials', '필요한 재료를 남기고 변환하기'), materials),
     ]
-    return [((key, label), v.section('ludra-'+key, title, body)) for key, label, title, body in sections], ['na-dec2-patch', 'ludra-na-patch', 'ludra-na-nov11-patch', 'ludra-na-previous-patch', 'ludra-na-current', 'ludra-na-event-update']
+    return [((key, label), v.section('ludra-'+key, title, body)) for key, label, title, body in sections], ['na-dec2-patch', 'ludra-na-patch', 'ludra-na-nov11-patch', 'ludra-na-previous-patch', 'ludra-na-current', 'ludra-na-event-update', 'ludra-na-title-distribution']

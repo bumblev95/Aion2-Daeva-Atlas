@@ -57,8 +57,9 @@ class December23KrUpdateTests(unittest.TestCase):
         audit = load("data/coverage-audit.json")
         item = next(x for x in audit["items"] if x["id"] == "kr-20261223-temporary-maintenance-spiritmaster-armael")
         self.assertEqual("needs-evidence", item["status"])
-        self.assertIn("No damage percentage is inferred", item["finding"]["en"])
-        self.assertIn("실제 재오픈", item["finding"]["ko"])
+        self.assertIn("No numeric damage change was announced", item["finding"]["en"])
+        self.assertIn("임시점검 완료와 정상 접속", item["finding"]["ko"])
+        self.assertIn("직접 검증 대기", item["finding"]["ko"])
 
 
 if __name__ == "__main__":
