@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-23T18:18:24Z",
+  "checkedAt": "2026-12-23T19:15:08Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-23T18:18:24Z",
-      "lastSuccessAt": "2026-12-23T18:18:24Z",
+      "checkedAt": "2026-12-23T19:15:08Z",
+      "lastSuccessAt": "2026-12-23T19:15:08Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -10519,8 +10519,8 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-23T18:18:24Z",
-      "lastSuccessAt": "2026-12-23T18:18:24Z",
+      "checkedAt": "2026-12-23T19:15:08Z",
+      "lastSuccessAt": "2026-12-23T19:15:08Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -11567,8 +11567,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-23T18:18:24Z",
-      "lastSuccessAt": "2026-12-23T18:18:24Z",
+      "checkedAt": "2026-12-23T19:15:08Z",
+      "lastSuccessAt": "2026-12-23T19:15:08Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -14953,20 +14953,20 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-23T18:18:24Z",
-      "lastSuccessAt": "2026-12-23T18:18:24Z",
+      "checkedAt": "2026-12-23T19:15:08Z",
+      "lastSuccessAt": "2026-12-23T19:15:08Z",
       "error": null,
       "fromCache": false,
       "items": [
         {
           "id": "6b2b6613bd9b407bf0d58909",
-          "title": "Account Restrictions | December 23",
+          "title": "Account Restrictions | December 23 (Updated)",
           "region": "NA",
           "kind": "news",
           "source": "na-notice",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2b6613bd9b407bf0d58909",
           "publishedAt": "2026-12-23T07:59:00.001Z",
-          "sourceUpdatedAt": "2026-12-23T07:59:19.128Z",
+          "sourceUpdatedAt": "2026-12-23T18:48:09.412Z",
           "contentHash": null,
           "bodyState": "not-required",
           "reviewState": "official",
