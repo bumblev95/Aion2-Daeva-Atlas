@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-23T20:54:28Z",
+  "reviewedAt": "2026-12-24T08:55:11Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -87,14 +87,14 @@
     {
       "id": "na-20261216-season2-brawler-202701-housing",
       "region": "NA / Global",
-      "reviewedAt": "2026-12-12T08:56:14Z",
+      "reviewedAt": "2026-12-24T08:55:11Z",
       "title": {
         "en": "December 11 revised NA Season 2 preview · Brawler, dungeons, Abyss and Housing",
         "ko": "12월 11일 수정 북미 시즌 2 미리보기 · 권성·던전·어비스·하우징"
       },
       "finding": {
-        "en": "P1 class/combat/growth/system and P2 future convenience. Official facts in the revised image: NA Season 2 starts December 16. Brawler is a pure melee Gauntlet damage dealer using Rage/Rampage; every account gets a fifth free character slot, up to nine with purchased slots. Three Growth Supports are each once per account and premium rewards cost 100,000 Kina. Named character/gear/Arcana/cosmetic/ticket/Energy data carries over while Oath Coins and Daeva Pass Shop Coins reset. Expedition, Transcendence, Sanctuary and Ascension Trial move to Combat Power entry, starting at 180,000. A sixth Arcana slot enables four-piece plus two-piece sets. The roadmap schedules two December Expeditions, new Transcendence, level-45+ 100-player equalized NA Outland and ground-only Middle Abyss, followed by January/February dungeons, a 10-player raid, Brooch gear and Housing. Middle Abyss has an approximately 200,000 planned gate; Housing costs 1,000,000 Bound Kina and grants no stats or Combat Power. Several later gates are planned values, all information can change, and full class/combat changes are deferred to patch notes. Guide-impact interpretation: keep live NA rules unchanged until implementation notes confirm them. The notice remains a reviewState=official title/source card; this is hash-bound highlights, not complete event/product coverage. Exact existing public targets are /updates/, /classes/, /skills/, /dungeons/, /guides/dungeon-rewards/, /guides/abyss-outland/, /start/, /endgame/, /routines/ and /gear/ plus Korean counterparts; the Outland guide is currently KR-only. Source targets are data/news.json, data/coverage-audit.json, data/skills.json, data/skill-snapshot.json, content.py, progression.py, outland.py, onboarding.py and the stored review. Direct verification: December 16 scope; Brawler tooltips/coefficients/cooldowns/conditions/rotation; slots and Growth Support; carryover/reset/mail/transfer; each gate/mode/boss/enrage/reward; Arcana sets; NA Outland and Middle Abyss schedules/routes/rewards; Corridor entry; Housing unlock/cost/scope/crafting/visitors/stat absence. No KR coefficient, eDPS, historical ranking or final tier is applied. The image changed to v2, but the exact visual delta is unknown because v1 was not retained.",
-        "ko": "P1 직업·전투·성장·시스템 및 P2 향후 편의입니다. 수정 이미지 원문의 공식 확인 사실: 북미 시즌 2는 12월 16일 시작합니다. 권성은 분노·폭주와 건틀렛을 사용하는 순수 근접 피해 직업이며 계정마다 무료 다섯 번째 캐릭터 슬롯을 받고 구매 슬롯 포함 최대 9개까지 사용할 수 있습니다. 성장 지원 3종은 각각 계정당 1회이고 프리미엄 보상 비용은 100,000 키나입니다. 명시된 캐릭터·장비·아르카나·외형·이용권·에너지는 유지되고 맹세의 주화와 데바 패스 상점 주화는 초기화됩니다. 원정·초월·성역·각성전은 전투력 입장으로 바뀌며 첫 기준은 180,000입니다. 여섯 번째 아르카나 슬롯으로 4세트+2세트를 구성할 수 있습니다. 로드맵은 12월 원정 2종·초월·45레벨 이상 100인 동기화 북미 아웃랜드·비행 없는 중층 어비스에 이어 1~2월 던전·10인 레이드·브로치·하우징을 예고합니다. 중층 어비스의 계획 입장 전투력은 약 200,000이고 하우징은 귀속 키나 1,000,000이며 능력치와 전투력을 주지 않습니다. 이후 조건 일부는 계획값이고 전체 정보는 변경될 수 있으며 직업·전투 상세는 패치노트에서 공개한다고 했습니다. 공략 영향 해석: 적용 패치가 확정하기 전에는 현재 북미 규칙을 바꾸지 않습니다. 일반 공지는 reviewState=official 제목·원문 카드로 유지하고 해시 기반 highlights만 게시하며 전체 이벤트·상품 표 검토 완료로 표시하지 않습니다. 실제 공개 대상은 /updates/·/classes/·/skills/·/dungeons/·/guides/dungeon-rewards/·/guides/abyss-outland/·/start/·/endgame/·/routines/·/gear/와 한국어 대응 페이지이며 아웃랜드 공략은 현재 한국 전용입니다. 소스 대상은 data/news.json·data/coverage-audit.json·data/skills.json·data/skill-snapshot.json·content.py·progression.py·outland.py·onboarding.py와 저장된 검토 파일입니다. 직접 검증: 12월 16일 적용 범위, 권성 툴팁·계수·쿨타임·조건·로테이션, 슬롯·성장 지원, 이전/초기화/우편/전승, 입장 조건·난도·보스·광폭화·보상, 아르카나 세트, 북미 아웃랜드·중층 일정/동선/보상, 회랑 입장, 하우징 해금·비용·범위·제작·방문·능력치 부재입니다. 한국 계수·eDPS·과거 순위·최종 티어는 적용하지 않습니다. 이미지는 v2로 바뀌었지만 v1을 보관하지 않아 정확한 시각 차이는 주장하지 않습니다."
+        "en": "P1 class/combat/growth/system and P2 future convenience. Official facts in the revised image: NA Season 2 starts December 16. Brawler is a pure melee Gauntlet damage dealer using Rage/Rampage; every account gets a fifth free character slot, up to nine with purchased slots. Three Growth Supports are each once per account and premium rewards cost 100,000 Kina. Named character/gear/Arcana/cosmetic/ticket/Energy data carries over while Oath Coins and Daeva Pass Shop Coins reset. Expedition, Transcendence, Sanctuary and Ascension Trial move to Combat Power entry, starting at 180,000. A sixth Arcana slot enables four-piece plus two-piece sets. The roadmap schedules two December Expeditions, new Transcendence, level-45+ 100-player equalized NA Outland and ground-only Middle Abyss, followed by January/February dungeons, a 10-player raid, Brooch gear and Housing. Middle Abyss has an approximately 200,000 planned gate; Housing costs 1,000,000 Bound Kina and grants no stats or Combat Power. Several later gates are planned values, all information can change, and full class/combat changes are deferred to patch notes. Guide-impact interpretation: keep live NA rules unchanged until implementation notes confirm them. The notice remains a reviewState=official title/source card; this is hash-bound highlights, not complete event/product coverage. Exact existing public targets are /updates/, /classes/, /skills/, /dungeons/, /guides/dungeon-rewards/, /guides/abyss-outland/, /start/, /endgame/, /routines/ and /gear/ plus Korean counterparts; the Outland guide is currently KR-only. Source targets are data/news.json, data/coverage-audit.json, data/skills.json, data/skill-snapshot.json, content.py, progression.py, outland.py, onboarding.py and the stored review. Direct verification: December 16 scope; Brawler tooltips/coefficients/cooldowns/conditions/rotation; slots and Growth Support; carryover/reset/mail/transfer; each gate/mode/boss/enrage/reward; Arcana sets; NA Outland and Middle Abyss schedules/routes/rewards; Corridor entry; Housing unlock/cost/scope/crafting/visitors/stat absence. No KR coefficient, eDPS, historical ranking or final tier is applied. The image changed to v2, but the exact visual delta is unknown because v1 was not retained. The December 21 correction supersedes preview labels (Fist, Epic Arcana and Indomitability) and specifies three Submerged Life Temple stages and a four-minute Cradle Frenzy in the preview. For mode-specific live rules use the December 16 implementation notes: the four-minute timer is for Hard, not Normal. No new live change is announced in the preview edit.",
+        "ko": "P1 직업·전투·성장·시스템 및 P2 향후 편의입니다. 수정 이미지 원문의 공식 확인 사실: 북미 시즌 2는 12월 16일 시작합니다. 권성은 분노·폭주와 건틀렛을 사용하는 순수 근접 피해 직업이며 계정마다 무료 다섯 번째 캐릭터 슬롯을 받고 구매 슬롯 포함 최대 9개까지 사용할 수 있습니다. 성장 지원 3종은 각각 계정당 1회이고 프리미엄 보상 비용은 100,000 키나입니다. 명시된 캐릭터·장비·아르카나·외형·이용권·에너지는 유지되고 맹세의 주화와 데바 패스 상점 주화는 초기화됩니다. 원정·초월·성역·각성전은 전투력 입장으로 바뀌며 첫 기준은 180,000입니다. 여섯 번째 아르카나 슬롯으로 4세트+2세트를 구성할 수 있습니다. 로드맵은 12월 원정 2종·초월·45레벨 이상 100인 동기화 북미 아웃랜드·비행 없는 중층 어비스에 이어 1~2월 던전·10인 레이드·브로치·하우징을 예고합니다. 중층 어비스의 계획 입장 전투력은 약 200,000이고 하우징은 귀속 키나 1,000,000이며 능력치와 전투력을 주지 않습니다. 이후 조건 일부는 계획값이고 전체 정보는 변경될 수 있으며 직업·전투 상세는 패치노트에서 공개한다고 했습니다. 공략 영향 해석: 적용 패치가 확정하기 전에는 현재 북미 규칙을 바꾸지 않습니다. 일반 공지는 reviewState=official 제목·원문 카드로 유지하고 해시 기반 highlights만 게시하며 전체 이벤트·상품 표 검토 완료로 표시하지 않습니다. 실제 공개 대상은 /updates/·/classes/·/skills/·/dungeons/·/guides/dungeon-rewards/·/guides/abyss-outland/·/start/·/endgame/·/routines/·/gear/와 한국어 대응 페이지이며 아웃랜드 공략은 현재 한국 전용입니다. 소스 대상은 data/news.json·data/coverage-audit.json·data/skills.json·data/skill-snapshot.json·content.py·progression.py·outland.py·onboarding.py와 저장된 검토 파일입니다. 직접 검증: 12월 16일 적용 범위, 권성 툴팁·계수·쿨타임·조건·로테이션, 슬롯·성장 지원, 이전/초기화/우편/전승, 입장 조건·난도·보스·광폭화·보상, 아르카나 세트, 북미 아웃랜드·중층 일정/동선/보상, 회랑 입장, 하우징 해금·비용·범위·제작·방문·능력치 부재입니다. 한국 계수·eDPS·과거 순위·최종 티어는 적용하지 않습니다. 이미지는 v2로 바뀌었지만 v1을 보관하지 않아 정확한 시각 차이는 주장하지 않습니다. 12월 21일 정정은 예고 표기를 Fist·Epic 아르카나·Indomitability로 바꾸고 침수된 생명 신전 1~3단계와 공허의 요람 4분을 명시했습니다. 실제 난도는 12월 16일 적용 패치가 기준이며 4분은 어려움에만 해당합니다. 예고 정정 자체가 새 적용 패치를 뜻하지 않습니다."
       },
       "status": "needs-evidence",
       "sources": [
@@ -107,6 +107,11 @@
           "title": "NC · Season 2 Preview · revised image v2",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3",
           "contentHash": "b00f361ec361340e42804d46b079f9d633e18ef26e239f53f5bfdc24b7154f42"
+        },
+        {
+          "title": "NC · Season 2 Preview · December 21 textual correction",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3",
+          "contentHash": "878255c373882cc452d9f934ebc4a615c77a5abfb14cfe8336745ba15264ad0f"
         }
       ]
     },
@@ -812,21 +817,21 @@
     {
       "id": "kr-20261216-chapter1-item-expiry",
       "region": "KR",
-      "reviewedAt": "2026-12-16T08:55:09Z",
+      "reviewedAt": "2026-12-24T08:55:11Z",
       "title": {
         "en": "December 23 KR · Chapter 1 first-half item expiry",
         "ko": "12월 23일 한국 · Chapter 1 전반부 아이템 만료"
       },
       "finding": {
-        "en": "P1 growth-route deadline. Official fact: at the Chapter 1 first-half close on December 23 05:00 KST, items whose own tooltip expires then are deleted automatically. NC lists only examples: Small/regular Odyle Energy, Stigma, Content Use Recharge Selection Chest, lower/middle Abyss Rift Stones, Shugo Festival Reward Key, Unknown Fissure/Nightmare/Ascension challenge tickets and Daeva Special Supply Chest. The list is incomplete and same-named items may have different expiry dates by acquisition time. Guide-impact interpretation: /routines/ and /ko/routines/ now tell KR players to inspect each tooltip and spend only items showing that expiry; source targets are routines.py, data/news.json and data/coverage-audit.json. Direct verification pending: each inventory tooltip, item binding, conversion/use eligibility, exact deletion, server/character storage and whether NC revises the plan. No NA, class, skill, eDPS, historical ranking or tier change.",
-        "ko": "P1 성장 동선 마감입니다. 공식 확인: Chapter 1 전반부가 끝나는 12월 23일 05:00 KST에 각 아이템 툴팁상 유효기간이 끝나면 자동 삭제됩니다. NC가 든 예시는 작은/일반 오드 에너지·성흔·콘텐츠 이용 충전권 선택 상자·어비스 하층/중층 균열석·슈고 페스타 보상 열쇠·미지의 틈새/악몽/각성전 도전권·데바의 특별 보급 상자입니다. 목록은 일부이며 같은 이름도 획득 시점에 따라 만료일이 다를 수 있습니다. 공략 영향 해석: /routines/·/ko/routines/에서 한국 이용자가 각 툴팁을 확인하고 실제 해당 만료가 표시된 아이템만 먼저 쓰도록 안내합니다. 소스 대상은 routines.py·data/news.json·data/coverage-audit.json입니다. 직접 검증 대기: 각 인벤토리 툴팁·귀속·변환/사용 자격·실제 삭제·서버/캐릭터 창고·후속 공지 수정 여부입니다. 북미·직업·스킬·eDPS·과거 순위·티어는 바꾸지 않습니다."
+        "en": "P2 correction of a past progression deadline. The December 21 revision removes Bound Stigma from the examples of items expiring at 05:00 KST on December 23. Each item’s tooltip still controls whether it expires; removal from the examples does not exempt every copy. The bilingual /routines/#routine-kr-chapter1-expiry entry (routines.py) now records the past deadline without listing Stigma as an example. Verify remaining items in the KR inventory or storage; the notice does not provide evidence of actual deletion or restoration for individual items.",
+        "ko": "P2: 지난 성장 마감 안내를 정정합니다. 12월 21일 수정 공지는 12월 23일 05:00 KST 만료 예시에서 성흔(각인)을 제외했습니다. 삭제 기준은 개별 툴팁이며, 예시에서 제외됐다고 모든 성흔의 만료가 사라지는 것은 아닙니다. 양 언어 /routines/#routine-kr-chapter1-expiry(routines.py)에 지난 마감으로 표시하고 성흔을 만료 예시에서 뺐습니다. 직접 확인 대기: 한국 인벤토리·창고에 남은 아이템의 툴팁, 개별 실제 삭제·복구 여부."
       },
       "status": "needs-evidence",
       "sources": [
         {
-          "title": "NC · Chapter 1. 전반부 종료 및 아이템 삭제 안내",
+          "title": "NC · Chapter 1 전반부 종료 및 아이템 삭제 안내 (12/21 수정)",
           "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6820bb701661b6444b4d892f",
-          "contentHash": "55ee96986e6984b2dd307eca77e2ac638dd353ef02ecd6b8a40a31dde9cfb125"
+          "contentHash": "1673aacbbcb4a31506be1f851eb9c457b778689f60c44d1c70a90a4129522d5d"
         }
       ]
     },
@@ -854,20 +859,26 @@
     {
       "id": "na-20261216-season2-known-issues",
       "region": "NA",
-      "reviewedAt": "2026-12-16T20:58:17Z",
+      "reviewedAt": "2026-12-24T08:55:11Z",
       "title": {
-        "en": "December 16 NA · Season 2 known issues",
-        "ko": "12월 16일 북미 · 시즌 2 알려진 문제"
+        "en": "December 23 NA · Season 2 progression issues marked resolved",
+        "ko": "12월 23일 북미 · 시즌 2 성장 관련 오류 해결"
       },
       "finding": {
-        "en": "P1 progression and P2 convenience issue. Official facts: Fire Temple (Conquest) Normal currently requires both 80,000 Combat Power and item level 2,100; Outer Reshanta Commands do not count toward the Season Mission weekly Abyss-command objective; Arcana transmutation fails while holding more than 500 Arcana and works after reducing the held amount. Closet presets 4–6, an Afflicted Bakarma gear material, some material icons and Hidden Cube wing trading also have listed issues. Guide-impact interpretation: do not replace permanent dungeon gates or weekly rules with these temporary faults. Exact public targets after client verification are /dungeons/, /routines/, /endgame/ and their Korean counterparts; source targets are fieldnotes.py, routines.py, poststory.py and data/coverage-audit.json. Direct checks: NA region and Normal difficulty, displayed/unblocked Fire Temple prerequisites and entry result; mission counter before/after each command and reset; Arcana quantity boundary, type, cost and output; listed preset, gear, icon and Market behavior. No boss pattern, class coefficient, DPS input or final tier change is announced.",
-        "ko": "P1 성장 진행 및 P2 편의 문제입니다. 공식 확인: 불의 신전(정복) 보통은 현재 전투력 80,000과 아이템 레벨 2,100을 모두 요구합니다. 외곽 어비스 사명은 시즌 미션 주간의 어비스 사명 완료 목표에 집계되지 않고, 아르카나를 500개 초과 보유하면 변환할 수 없으며 보유량을 줄인 뒤 다시 시도하는 우회법이 안내됐습니다. 옷장 프리셋 4~6, 공허의 요람 바카르마 장비 재료, 일부 재료 아이콘, 히든 큐브 날개 거래 문제도 열거됐습니다. 공략 영향 해석: 이 임시 문제를 상시 던전 입장 컷이나 주간 규칙으로 교체하지 않습니다. 클라이언트 확인 뒤의 정확한 공개 대상은 /dungeons/·/routines/·/endgame/ 및 한국어 대응 페이지이고 소스 대상은 fieldnotes.py·routines.py·poststory.py·data/coverage-audit.json입니다. 직접 검증: 북미 지역·보통 난도, 표시/실제 불의 신전 조건과 입장 결과, 사명별 전후 카운터와 초기화, 아르카나 수량 경계·종류·비용·결과, 열거된 프리셋·장비·아이콘·거래소 동작입니다. 보스 패턴·직업 계수·DPS 입력·최종 티어 변경은 발표되지 않았습니다."
+        "en": "P1 progression recovery; P2 display and trading. Official facts: the December 23 revision (December 24 UTC) moves the temporary Fire Temple (Conquest) Normal entry bug, the Outer Reshanta weekly counter, the above-500 Arcana transmutation issue, the Afflicted Bakarma gear material issue, Closet presets 4–6, mislabelled material icons and Hidden Cube wing listing to Resolved Issues. The combination of 80,000 Combat Power and item level 2,100 was a historical workaround only. The December 23 patch specifically names Rare Chaotic Outer Reshanta commands. Guide impact: /guides/dungeon-rewards/#dungeon-fire-temple and /routines/#routine-na-outer in both languages now distinguish the resolution from permanent requirements. Verify Fire Temple Normal entry conditions, Rare command progress and reset, Arcana holdings/cost/output, compatible Bakarma gear, presets, and the ability to list eligible wings in NA; no new boss or skill values were published.",
+        "ko": "P1 성장 진행 복구, P2 표시·거래 수정입니다. 공식 확인: 12월 23일 수정 공지(UTC 12월 24일)는 불의 신전(정복) 보통의 임시 입장 오류, 외곽 레샤타 주간 사명 집계, 아르카나 500개 초과 보유 시 변환 오류, 바카르마 장비 재료 사용, 옷장 프리셋 4~6, 재료 아이콘, 히든 큐브 날개 등록 문제를 해결 목록에 올렸습니다. 전투력 80,000과 아이템 레벨 2,100을 함께 맞추던 조건은 당시 임시 안내입니다. 12월 23일 패치는 희귀 혼돈의 외곽 레샤타 사명을 명시했습니다. 공략 영향: 양 언어 /guides/dungeon-rewards/#dungeon-fire-temple·/routines/#routine-na-outer에 해결 상태와 상시 규칙을 구분했습니다. 직접 검증 대기: 북미 보통 실제 입장 조건, 희귀 사명 전후 집계·초기화, 아르카나 보유량·비용·결과, 바카르마 대상 장비, 프리셋·날개 거래소 등록입니다. 새 보스·스킬 수치는 없습니다."
       },
       "status": "needs-evidence",
       "sources": [
         {
-          "title": "NC · Season 2 Known Issues [Updated Dec 16, 5:30 PST]",
-          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2163b3aed1d8f879da6f46"
+          "title": "NC · Season 2 Known Issues [Updated Dec 23]",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2163b3aed1d8f879da6f46",
+          "contentHash": "c82b73c2773a4dcbbeae7d61c2ee1209d348f0234a8d65041d7275069e73a263"
+        },
+        {
+          "title": "NC · December 23 NA patch",
+          "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b2b7f80792f576aeb6565a1",
+          "contentHash": "40d9c62d25d48a6be5b6e6492408301a8e22ab02542b6ce3044146b33b8a10aa"
         }
       ]
     },
@@ -999,6 +1010,27 @@
           "title": "NC · PC방 프리미엄 혜택 안내",
           "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b2ba08c792f576aeb6565c6",
           "contentHash": "29f3d21623882db1e56853a82b528b092a5e748c1d0fff5c076e18af44418cbf"
+        }
+      ]
+    },
+    {
+      "id": "na-20261223-purple-voice-launch-error",
+      "region": "NA",
+      "reviewedAt": "2026-12-24T08:55:11Z",
+      "title": {
+        "en": "December 23 NA · PURPLE launch error after changing voice language",
+        "ko": "12월 23일 북미 · PURPLE 음성 언어 변경 후 실행 오류"
+      },
+      "finding": {
+        "en": "P0 for affected players: the game cannot launch. Official facts: the December 23 known-issues notice identifies a file-error launch failure after the user changes voice language in the PURPLE launcher. NC recommends restoring the previous voice language and updating the game, followed by reinstalling only if the problem persists. NC plans the fix for December 30; delivery is not yet confirmed. The bilingual /start/#na-purple-launch notice in onboarding.py carries the workaround. Verify the affected client, language-change trigger, whether restoring the language and updating restores launch, and whether the December 30 fix actually ships. This is not a new class or gameplay rule.",
+        "ko": "해당 이용자에게 P0: 게임을 시작할 수 없습니다. 공식 확인: 12월 23일 알려진 문제 공지는 PURPLE 런처에서 음성 언어를 바꾼 뒤 파일 오류로 실행이 막힐 수 있다고 밝혔습니다. NC는 이전 음성 언어로 복귀한 후 게임을 업데이트하고, 계속 실패할 때만 재설치를 안내합니다. 12월 30일 수정 예정이며 완료는 아직 미확인입니다. onboarding.py에서 양 언어 /start/#na-purple-launch에 안내합니다. 직접 검증 대기: 대상 클라이언트, 언어 변경 재현, 이전 언어 복귀·업데이트 후 실행, 12월 30일 실제 수정 여부. 직업·전투 규칙 변경은 아닙니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · Season 2 Known Issues [Updated Dec 23]",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2163b3aed1d8f879da6f46",
+          "contentHash": "c82b73c2773a4dcbbeae7d61c2ee1209d348f0234a8d65041d7275069e73a263"
         }
       ]
     }

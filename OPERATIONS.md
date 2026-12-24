@@ -171,6 +171,7 @@ Portrait attribution is in `assets/classes/credits.json` and on detail pages.
 
 ### 2026-10-14 patch summaries and notice states
 
+- The collector reads the latest 24 metadata entries per board so older cached or cited notices in that window can receive title and date corrections. Only the first six entries and previously tracked or cited items are processed; ordinary notice bodies are not downloaded by scheduled collection.
 - Headline-only news uses `reviewState: official`; it links to NC and does not enter the hash-bound patch review queue. Static cards and the five-minute refresh script both use this rule, including older cached feeds.
 - Unreviewed patches say “Summary not added”, and revised sources say “summary needs updating”. These labels do not imply an active background editorial job. Hourly collection still only collects official notices; source-bound summaries are separate authored content.
 - `detail.coverage: highlights` can publish reviewed class changes and selected system highlights without claiming the complete event/product tables were reproduced. Complete reviews retain their existing full-list label.

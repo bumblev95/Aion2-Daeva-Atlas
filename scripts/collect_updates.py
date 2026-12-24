@@ -72,16 +72,23 @@ def retain_reviewed_history(items, limit=24, protected_ids=frozenset()):
              and item['id'] not in kept_ids]
     return kept
 
+HEADLINE_BATCH = 6
+REVISION_WINDOW = 24
+
 def collect_source(source, previous, reviews, now, fetcher=fetch, protected_ids=frozenset()):
     prior = previous.get(source['id'], {})
     try:
-        response = fetcher(source['base']+'board/'+source['alias']+'/article?moreSize=6')
+        response = fetcher(source['base']+'board/'+source['alias'] + f'/article?moreSize={REVISION_WINDOW}')
         contents = response.get('contentList')
         if not isinstance(contents, list) or not contents:
             raise ValueError('empty or invalid source list')
         old = {x['id']: x for x in prior.get('items', [])}
         items = []
-        for meta in contents[:6]:
+        # A correction may keep the original post's position on the board.
+        # Refresh cards we already track without backfilling the entire list.
+        for position, meta in enumerate(contents[:REVISION_WINDOW]):
+            if position >= HEADLINE_BATCH and meta.get('id') not in old and meta.get('id') not in protected_ids:
+                continue
             if not isinstance(meta.get('id'), str) or not meta.get('title'):
                 raise ValueError('invalid article metadata')
             dates = meta.get('timestamps', {})

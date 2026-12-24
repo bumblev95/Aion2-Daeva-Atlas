@@ -14,6 +14,22 @@ SOURCES = {
  'embed':('Map embed documentation','https://www.th.gl/developers'),
 }
 def tr(v,lang):return v[lang=='ko']
+NA_KNOWN_ISSUES = 'https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2163b3aed1d8f879da6f46'
+
+
+def na_launch_notice(lang):
+    t = lambda en, ko: ko if lang == 'ko' else en
+    title = t('NA · PURPLE launch error after changing voice language', '북미 · PURPLE에서 음성 언어 변경 후 실행 오류')
+    workaround = t(
+        'If the launcher reports a game-file error after you changed the voice language, switch PURPLE back to the previous voice language and update the game. NC recommends reinstalling only if the error persists.',
+        '음성 언어를 바꾼 뒤 게임 파일 오류가 나오면 PURPLE에서 이전 음성 언어로 되돌리고 게임을 업데이트하세요. NC는 오류가 계속될 때 재설치를 안내합니다.')
+    status = t(
+        'NC listed this issue on December 23 and plans a fix for December 30. This applies to affected PURPLE users in the NA guide; the fix is not confirmed yet.',
+        'NC는 12월 23일에 이 오류를 공지했으며 12월 30일 수정을 예고했습니다. 북미 안내의 해당 PURPLE 이용자 대상이며 수정 완료는 아직 확인되지 않았습니다.')
+    source = t('NC · Season 2 known issues', 'NC · 시즌 2 알려진 문제')
+    return f'<aside id="na-purple-launch" class="start-topic"><h3>{e(title)}</h3><p>{e(workaround)}</p><p>{e(status)}</p><a href="{NA_KNOWN_ISSUES}" target="_blank" rel="noopener noreferrer">{e(source)} ↗</a></aside>'
+
+
 def root(base,lang):return base+('ko/' if lang=='ko' else '')
 def evidence(lang,*keys):
     t=lambda a,b:b if lang=='ko' else a
@@ -59,7 +75,7 @@ def beginner(lang,base):
            ('settings','field-tips',t('Useful settings','편의 설정'),t('Settings and party terms','설정·파티 용어')),
            ('growth','growth',t('What to do next','성장 순서'),t('Priorities for your current stage','현재 단계별 우선순위'))]
     tabs=''.join(f'<a href="#{anchor}" data-guide-tab="{key}" id="guide-tab-{key}"><span class="guide-tab-number">0{i+1}</span><span><strong>{title}</strong><small>{desc}</small></span></a>' for i,(key,anchor,title,desc) in enumerate(views))
-    return f'''<div class="beginner-hub" data-guide-hub data-practical-guide><div class="guide-intro"><div class="breadcrumbs"><a href="{r}">{t('Home','홈')}</a><span>/</span><span>{t('Early-game guide','초반 공략')}</span></div><h1>{t('Early-game guide.','초반 공략.')}</h1><p>{t('Quest progression, skill investment, equipment choices and useful settings for your first character.','첫 캐릭터의 육성 동선, 스킬 투자, 장비 선택과 필요한 설정을 정리했습니다.')}</p></div><nav class="stage-switch" aria-label="{t('Guide stage','공략 단계')}"><span aria-current="page">{t('Early game','초반 공략')}</span><a href="{r}endgame/">{t('Endgame','엔드게임 공략')} →</a></nav>{post_story_teaser(lang,base)}<nav class="guide-tabs" data-guide-tabs aria-label="{t('Early-game guide sections','초반 공략 주제')}">{tabs}</nav><div class="guide-views"><section id="basics" data-guide-view="basics" aria-labelledby="guide-tab-basics">{overview(lang,base)}{evidence(lang,'start','unlocks')}</section><section id="settings" data-guide-view="settings" aria-labelledby="guide-tab-settings">{field_tips(lang,base)}</section><section id="growth" data-guide-view="growth" aria-labelledby="guide-tab-growth">{journey(lang,base)}<a class="endgame-gateway" href="{r}endgame/#after-story"><strong>{t('After clearing the story','메인 스토리 완료 이후')}</strong><span>{t('Field rewards, point investment and dungeon farming','필드 보상·포인트 투자·던전 파밍 순서')} →</span></a>{evidence(lang,'start','unlocks')}</section></div><nav class="guide-next-links" aria-label="{t('Next guides','이어서 볼 공략')}"><span>{t('Next, explore','이어서 알아보기')}</span><a href="{r}skills/">{t('My skills & build','내 직업 스킬·빌드')} →</a><a href="{r}maps/">{t('Find a destination','지도에서 위치 찾기')} →</a><a href="{r}gear/">{t('Read my equipment','장비·능력치 읽기')} →</a></nav></div>'''
+    return f'''<div class="beginner-hub" data-guide-hub data-practical-guide><div class="guide-intro"><div class="breadcrumbs"><a href="{r}">{t('Home','홈')}</a><span>/</span><span>{t('Early-game guide','초반 공략')}</span></div><h1>{t('Early-game guide.','초반 공략.')}</h1><p>{t('Quest progression, skill investment, equipment choices and useful settings for your first character.','첫 캐릭터의 육성 동선, 스킬 투자, 장비 선택과 필요한 설정을 정리했습니다.')}</p></div>{na_launch_notice(lang)}<nav class="stage-switch" aria-label="{t('Guide stage','공략 단계')}"><span aria-current="page">{t('Early game','초반 공략')}</span><a href="{r}endgame/">{t('Endgame','엔드게임 공략')} →</a></nav>{post_story_teaser(lang,base)}<nav class="guide-tabs" data-guide-tabs aria-label="{t('Early-game guide sections','초반 공략 주제')}">{tabs}</nav><div class="guide-views"><section id="basics" data-guide-view="basics" aria-labelledby="guide-tab-basics">{overview(lang,base)}{evidence(lang,'start','unlocks')}</section><section id="settings" data-guide-view="settings" aria-labelledby="guide-tab-settings">{field_tips(lang,base)}</section><section id="growth" data-guide-view="growth" aria-labelledby="guide-tab-growth">{journey(lang,base)}<a class="endgame-gateway" href="{r}endgame/#after-story"><strong>{t('After clearing the story','메인 스토리 완료 이후')}</strong><span>{t('Field rewards, point investment and dungeon farming','필드 보상·포인트 투자·던전 파밍 순서')} →</span></a>{evidence(lang,'start','unlocks')}</section></div><nav class="guide-next-links" aria-label="{t('Next guides','이어서 볼 공략')}"><span>{t('Next, explore','이어서 알아보기')}</span><a href="{r}skills/">{t('My skills & build','내 직업 스킬·빌드')} →</a><a href="{r}maps/">{t('Find a destination','지도에서 위치 찾기')} →</a><a href="{r}gear/">{t('Read my equipment','장비·능력치 읽기')} →</a></nav></div>'''
 
 STATS=[
  ('might','Might','위력','⚔',('Attack','공격력'),('Helps attacks hit harder.','공격력을 높이는 기본 능력치입니다.')),
