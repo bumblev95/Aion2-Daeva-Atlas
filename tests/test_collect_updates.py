@@ -82,6 +82,27 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(other['kind'],'news')
         self.assertEqual(other['reviewState'],'official')
 
+    def test_revised_retained_notice_refreshes_outside_front_page(self):
+        source = SOURCES[3]
+        prior = collect_source(source, {}, {}, self.now, self.response)
+        older = {'id': 'untracked', 'title': 'Untracked past notice'}
+        self.meta['title'] = 'Update (corrected)'
+        self.meta['timestamps']['updatedAt'] = '2026-10-09T00:00:00Z'
+        leading = [{'id': str(i), 'title': f'Recent {i}'} for i in range(6)]
+
+        def fetcher(url):
+            self.assertTrue(url.endswith('moreSize=24'))
+            return {'contentList': leading + [older, self.meta]}
+
+        current = collect_source(source, {source['id']: prior}, {}, self.now, fetcher)
+        rows = {item['id']: item for item in current['items']}
+        self.assertNotIn('untracked', rows)
+        self.assertEqual(rows['abc']['title'], 'Update (corrected)')
+        self.assertEqual(rows['abc']['publishedAt'], '2026-10-07T00:00:00Z')
+        self.assertEqual(rows['abc']['sourceUpdatedAt'], '2026-10-09T00:00:00Z')
+        self.assertEqual(rows['abc']['reviewState'], 'official')
+        self.assertIsNone(rows['abc']['reviewedAt'])
+
     def test_reviewed_patch_survives_headline_limit(self):
         items=[{'id':f'news-{i}','reviewState':'official'} for i in range(25)]
         reviewed_patch={'id':'reviewed-hotfix','reviewState':'reviewed'}

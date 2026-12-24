@@ -21,5 +21,6 @@ class NaDecember16Tests(unittest.TestCase):
   item=next(x for x in audit['items'] if x['id']=='na-20261216-season2-known-issues')
   self.assertEqual('needs-evidence',item['status'])
   self.assertIn('80,000 Combat Power and item level 2,100',item['finding']['en'])
-  self.assertIn('/dungeons/',item['finding']['en'])
+  self.assertIn('/guides/dungeon-rewards/#dungeon-fire-temple',item['finding']['en'])
+  self.assertIn('historical workaround only',item['finding']['en'])
 if __name__=='__main__': unittest.main()

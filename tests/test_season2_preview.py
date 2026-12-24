@@ -31,7 +31,8 @@ class Season2PreviewTest(unittest.TestCase):
         audit = json.loads((ROOT / 'data/coverage-audit.json').read_text())
         item = next(x for x in audit['items'] if x['id'] == 'na-20261216-season2-brawler-202701-housing')
         self.assertEqual(item['status'], 'needs-evidence')
-        self.assertEqual(item['sources'][-1]['contentHash'], IMAGE_HASH)
+        self.assertIn(IMAGE_HASH, {s['contentHash'] for s in item['sources']})
+        self.assertIn('the four-minute timer is for Hard, not Normal', item['finding']['en'])
         for token in ('P1', '180,000', '100-player', '1,000,000 Bound Kina'):
             self.assertIn(token, item['finding']['en'])
         self.assertIn('계획값', item['finding']['ko'])

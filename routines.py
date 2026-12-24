@@ -69,14 +69,18 @@ SOURCES = {
                 'https://aion2.plaync.com/en-us/board/update/view?articleId=6aead0e86cfe4756db5b913f',
                 ('Official NA patch; Ludra, Chaotic Outer Reshanta, schedules and Exploration rewards.',
                  '북미 공식 패치 · 루드라·혼돈의 외곽 레시온·일정·탐험 보상.')),
+    'na-season2-issues': (('NC · NA Season 2 known issues', 'NC · 북미 시즌 2 알려진 문제'),
+                           'https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2163b3aed1d8f879da6f46',
+                           ('December 23 revision: weekly Outer Reshanta counting issue is listed as resolved.',
+                            '12월 23일 수정: 외곽 레샤타 주간 집계 오류가 해결 목록으로 이동했습니다.')),
     'na-dec8': (('NC · NA December 8/9 patch', 'NC · 북미 12월 8/9일 패치'),
                 'https://aion2.plaync.com/en-us/board/update/view?articleId=6b18b3763a907c0a3cccdf15',
                 ('Official NA patch; temporary Odyle Energy-to-bound-Kina recipes through Dec 15 23:00 PST / Dec 16 08:00 CET.',
                  '북미 공식 패치 · 12월 15일 23:00 PST / 16일 08:00 CET까지 오드 에너지→귀속 키나 기간 레시피.')),
     'kr-dec16-expiry': (('NC · KR Chapter 1 first-half item expiry', 'NC · 한국 Chapter 1 전반부 아이템 만료'),
                         'https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6820bb701661b6444b4d892f',
-                        ('Official KR notice, Dec 16, 2026; the tooltip expiry on each item is authoritative.',
-                         '한국 공식 공지 · 2026.12.16. 각 아이템 툴팁의 유효기간이 최종 기준.')),
+                        ('Official KR notice revised Dec 21, 2026: Bound Stigma was removed from the examples; each item tooltip determines expiry.',
+                         '한국 공식 공지 · 2026.12.21 수정: 성흔(각인)은 예시에서 제외됐으며 개별 아이템 툴팁의 유효기간이 기준입니다.')),
 }
 
 
@@ -176,10 +180,10 @@ ACTIVITIES = [
              ('Convert only the bound energy you will not need for reward claims before the recipe is removed.', '레시피 삭제 전 보상 수령에 쓰지 않을 각인 오드만 변환'),
              ('NA only and temporary. Verify the item binding, output preview, available quantity and removal countdown before confirming.', '북미 전용 기간 레시피입니다. 확정 전 아이템 귀속·결과 미리보기·변환 가능 수량·삭제 시각을 확인하세요.'),
              ['na-dec8']),
-    activity('kr-chapter1-expiry', 'optional', ('KR · use expiring Chapter 1 items', '한국 · Chapter 1 만료 아이템 사용'),
-             ('Before Dec 23 05:00 KST when the individual tooltip expires', '개별 툴팁 만료 시각인 12월 23일 05:00 KST 전'),
-             ('Examples include Odyle Energy, Stigma, content tickets, Rift Stones, Festival keys and challenge tickets.', '예시: 오드 에너지·성흔·콘텐츠 이용권·균열석·페스타 열쇠·도전권'),
-             ('Spend or convert items that actually show this expiry before the Chapter 1 first-half close.', 'Chapter 1 전반부 종료 전에 실제로 해당 유효기간이 표시된 아이템을 사용하거나 변환'),
+    activity('kr-chapter1-expiry', 'optional', ('KR · Chapter 1 first-half expiry reference', '한국 · Chapter 1 전반부 만료 참고'),
+             ('Past checkpoint: Dec 23 at 05:00 KST, for items with that expiry', '지난 기준 시각: 12월 23일 05:00 KST, 해당 유효기간이 표시된 아이템만'),
+             ('Examples include Odyle Energy, content tickets, Rift Stones, Festival keys and challenge tickets. NC removed Bound Stigma from the examples on Dec 21.', '예시: 오드 에너지·콘텐츠 이용권·균열석·페스타 열쇠·도전권. NC는 12월 21일 성흔(각인)을 예시에서 제외했습니다.'),
+             ('Check the tooltip on items you still hold; this is not a new spending deadline.', '지금 보유한 아이템은 툴팁을 확인하세요. 새 사용 마감일이 아닙니다.'),
              ('KR only. The published list is partial and same-named items can have different expiry dates; check every item tooltip instead of deleting or spending by name alone.', '한국 전용입니다. 공개 목록은 일부 예시이며 같은 이름도 획득 시점에 따라 만료일이 다를 수 있습니다. 이름만 보고 처분하지 말고 각 아이템 툴팁을 확인하세요.'),
              ['kr-dec16-expiry']),
     activity('shop', 'weekly', ('Weekly shop stock', '주간 상점 재고'),
@@ -210,8 +214,8 @@ ACTIVITIES = [
              ('Level 45 · 3 hours / week, extend with Outer Entry Stones', '45레벨 · 기본 주 3시간, 외곽 입장석으로 연장'),
              ('Bound Kinah, AP, gear, Rift Stones and materials.', '귀속 키나·어비스 포인트·장비·외곽 균열석·재료'),
              ('Use the standardized-stat mode for its own rewards; PvP AP earned there is reduced by 50%.', '표준화 능력치 콘텐츠의 전용 보상을 노리며 PvP 획득 AP는 50% 감소합니다.'),
-             ('NA only. Skill/Stigma levels are standardized; verify matchmaking, stone extension and reset in the client.', '북미 전용입니다. 스킬·스티그마 레벨이 표준화되며 매칭·입장석 연장·초기화는 게임에서 확인하세요.'),
-             ['na-nov4'], 'guides/pvp-context/'),
+             ('NA only. Skill/Stigma levels are standardized. NC lists the weekly Abyss-command counting bug as resolved; check that the Rare Chaotic Outer Reshanta command advances your mission counter.', '북미 전용입니다. 스킬·스티그마 레벨이 표준화됩니다. NC는 어비스 사명 주간 집계 오류를 해결로 표시했습니다. 희귀 혼돈의 외곽 레샤타 사명 완료 뒤 카운터가 오르는지 확인하세요.'),
+             ['na-nov4', 'na-season2-issues'], 'guides/pvp-context/'),
     activity('na-artifact', 'optional', ('NA · Artifact Siege and bosses', '북미 · 아티팩트 공성·보스'),
              ('Thursday / Saturday · siege 21:00, bosses 21:30', '목·토 · 공성 21:00, 보스 21:30'),
              ('Abyss Points; corridor AP per run increased by 50%.', '어비스 포인트 · 회랑 1회 획득 AP 50% 증가'),
@@ -330,5 +334,5 @@ def guide(lang, base):
 {sections[3]}
 <section class="routine-section" id="reward-uses" aria-labelledby="routine-rewards-heading"><header><span class="section-kicker">{t('AFTER THE RUN', '던전 이후')}</span><h2 id="routine-rewards-heading">{t('Turn the reward into character growth', '받은 보상, 이렇게 성장에 쓰세요')}</h2></header><div class="routine-table routine-use-table"><table><thead><tr><th>{t('Reward', '보상')}</th><th>{t('Next use', '다음에 할 일')}</th></tr></thead><tbody>{''.join(reward_rows)}</tbody></table></div><div class="reference-links"><a href="{r}endgame/#after-story">{t('Post-story growth route', '스토리 이후 내실 순서')} →</a><a href="{r}tools/planner/">{t('Save a personal task', '나의 할 일 적기')} →</a></div></section>
 {growth_gateway(lang,base)}
-<details class="routine-source-list" id="routine-sources"><summary>{t('Original guides and database references · 14 sources', '원문 공략·데이터 참고 · 출처 14개')}</summary><p>{t('Priorities are our editorial synthesis. Source-based counters and reward types are attributed above; no gameplay completion times or guaranteed drops are assumed.', '우선순위는 자료를 종합한 편집상 제안입니다. 횟수·보상 종류는 각 출처로 연결했습니다. 실제 플레이 시간이나 확정 드롭을 가정하지 않습니다.')}</p><ul>{source_items}</ul></details>
+<details class="routine-source-list" id="routine-sources"><summary>{t(f'Original guides and database references · {len(SOURCES)} sources', f'원문 공략·데이터 참고 · 출처 {len(SOURCES)}개')}</summary><p>{t('Priorities are our editorial synthesis. Source-based counters and reward types are attributed above; no gameplay completion times or guaranteed drops are assumed.', '우선순위는 자료를 종합한 편집상 제안입니다. 횟수·보상 종류는 각 출처로 연결했습니다. 실제 플레이 시간이나 확정 드롭을 가정하지 않습니다.')}</p><ul>{source_items}</ul></details>
 </div>'''
