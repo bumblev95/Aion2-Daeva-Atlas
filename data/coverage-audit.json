@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-24T08:55:11Z",
+  "reviewedAt": "2026-12-25T08:53:19Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -1031,6 +1031,32 @@
           "title": "NC · Season 2 Known Issues [Updated Dec 23]",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2163b3aed1d8f879da6f46",
           "contentHash": "c82b73c2773a4dcbbeae7d61c2ee1209d348f0234a8d65041d7275069e73a263"
+        }
+      ]
+    },
+    {
+      "id": "na-20261224-rmt-enforcement-followup",
+      "region": "NA",
+      "reviewedAt": "2026-12-25T08:53:19Z",
+      "title": {
+        "en": "December 24 NA · Season 1 reward exclusion confirmed; access restriction still planned",
+        "ko": "12월 24일 북미 · 시즌 1 보상 제외 확인, 입장 제한은 개발 중"
+      },
+      "finding": {
+        "en": "P1 system for affected accounts. Official facts: the December 24 PST follow-up confirms Season 1 ranking rewards were withheld from accounts with negative Kina, announces more frequent deduction waves, and clarifies that clearing a balance leaves RMT history and any separate suspension or ban intact. Abyss and Arena entry restrictions until the balance is cleared are still in development; no start date was provided. The separate sanctions notice reports balance adjustments for 1,231 accounts, not an entry-block rollout. Guide impact: /guides/kinah-farming/#kinah-na-update and /ko/guides/kinah-farming/#kinah-na-update (progression.py) distinguish a confirmed Season 1 outcome from a future access rule. No reason to reroute current Abyss, Arena or weekly activities on this source alone. Direct checks pending: account-specific reward and balance notices, rollout date, exact modes, account scope, queue/error message and restoration after the balance is cleared if the feature ships. No skill, combat, historical DPS or tier update.",
+        "ko": "P1 시스템(대상 계정의 보상·향후 입장에 영향)입니다. 공식 확인: 12월 24일 PST 후속 공지는 마이너스 키나 계정의 시즌 1 순위 보상이 지급되지 않았음을 명시합니다. 키나 차감 조치는 더 자주 시행되며, 잔액 해소 뒤에도 현금거래 이력과 별도 이용정지·영구 이용제한은 남습니다. 잔액 해소 전까지 어비스·투기장 입장을 막는 기능은 개발 중이며 시행일은 공개되지 않았습니다. 별도 제재 공지의 1,231개 계정 조치는 키나 잔액 조정입니다. 공략 영향: /guides/kinah-farming/#kinah-na-update 및 /ko/guides/kinah-farming/#kinah-na-update(progression.py)에서 시즌 1 적용 결과와 향후 입장 규칙을 구분했습니다. 현행 어비스·투기장과 주간 동선은 이 공지만으로 바꾸지 않습니다. 직접 검증 대기: 계정별 보상·잔액 안내, 기능 출시 시 실제 시행일·모드·계정 범위·오류 표시·잔액 해소 이후 입장 복구입니다. 스킬·전투·과거 DPS·티어는 변경하지 않았습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC · Update on Strengthened RMT Enforcement | December 24 (PST)",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2db2005afb139813518479",
+          "contentHash": "6f446d374917b5758a8b0b4716bf6a22311817ef2fa11017c1437cee3b109602"
+        },
+        {
+          "title": "NC · Account Sanctions | December 24 (PST)",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2db369e8880d69a93240e6",
+          "contentHash": "7e758d9b75f14c92968e3c914c87b5f73816ef1bd71a0644385eaf495de948fd"
         }
       ]
     }

@@ -33,23 +33,25 @@ class KinahGuideRegressionTest(unittest.TestCase):
                 self.assertIn(token, html)
             self.assertIn(progression.KINAH_KR_RECOVERY_NOTICE, html)
 
-    def test_na_rmt_notice_separates_live_reward_rule_from_planned_access_block(self):
+    def test_na_rmt_notice_separates_applied_reward_exclusion_from_planned_access_block(self):
         news = json.loads((ROOT / 'data/news.json').read_text())
-        item = next(i for source in news['sources'] for i in source['items']
-                    if i['id'] == progression.KINAH_NA_RMT_NOTICE_ID)
-        self.assertEqual(item['reviewState'], 'official')
-        self.assertIsNone(item['contentHash'])
+        items = {i['id']: i for source in news['sources'] for i in source['items']}
+        for notice_id in (progression.KINAH_NA_RMT_NOTICE_ID, progression.KINAH_NA_RMT_FOLLOWUP_ID):
+            self.assertEqual(items[notice_id]['reviewState'], 'official')
+            self.assertIsNone(items[notice_id]['contentHash'])
+            self.assertIsNone(items[notice_id]['reviewedAt'])
         cases = {
-            'en': ('will not receive Season 1 Ranking rewards',
-                   'not implemented yet', 'Do not treat the planned'),
-            'ko': ('시즌 1 순위 보상을 받지 못합니다',
-                   '아직 적용되지 않았다고', '계획 중인'),
+            'en': ('were excluded from Season 1 ranking rewards',
+                   'still in development', 'does not erase past RMT activity'),
+            'ko': ('시즌 1 순위 보상에서 제외됐다고',
+                   '입장 제한 · 개발 중', '현금거래 이력이 지워지거나'),
         }
         for lang, tokens in cases.items():
             html = progression.render('kinah-farming', lang, BASE)
             for token in tokens:
                 self.assertIn(token, html)
             self.assertIn(progression.KINAH_NA_RMT_NOTICE, html)
+            self.assertIn(progression.KINAH_NA_RMT_FOLLOWUP, html)
 
     def test_patch_claims_match_reviewed_na_source(self):
         review = json.loads((ROOT / 'data/patch-reviews.json').read_text())[progression.KINAH_PATCH_ID]
@@ -116,8 +118,8 @@ class KinahGuideRegressionTest(unittest.TestCase):
             self.assertIn(progression.KINAH_NA_RMT_NOTICE, html)
             self.assertIn(progression.KINAH_KR_RECOVERY_NOTICE, html)
             self.assertIn('id="growth-source-kinah-kr-recovery"', html)
-            self.assertIn('"dateModified": "2026-12-11"', html)
-            self.assertEqual(dates['https://bumblev95.github.io/Aion2-Daeva-Atlas/'+prefix+'guides/kinah-farming/'], '2026-12-11')
+            self.assertIn('"dateModified": "2026-12-25"', html)
+            self.assertEqual(dates['https://bumblev95.github.io/Aion2-Daeva-Atlas/'+prefix+'guides/kinah-farming/'], '2026-12-25')
         for slug in ('pet-growth', 'gear-targets', 'dungeon-rewards'):
             self.assertEqual(progression.reviewed_on(slug), '2026-10-12')
 
