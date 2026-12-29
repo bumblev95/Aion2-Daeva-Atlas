@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-25T08:53:19Z",
+  "reviewedAt": "2026-12-29T20:54:17Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -1057,6 +1057,32 @@
           "title": "NC · Account Sanctions | December 24 (PST)",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2db369e8880d69a93240e6",
           "contentHash": "7e758d9b75f14c92968e3c914c87b5f73816ef1bd71a0644385eaf495de948fd"
+        }
+      ]
+    },
+    {
+      "id": "kr-20261230-outland-armonix-growth-class",
+      "region": "KR",
+      "reviewedAt": "2026-12-29T20:54:17Z",
+      "title": {
+        "en": "December 30 KR · Outland, Armonix, progression and class fixes",
+        "ko": "12월 30일 한국 · 아웃랜드·아르모닉스·성장·직업 수정"
+      },
+      "finding": {
+        "en": "P1: verify Outland opening on stationary/moving characters and effect selection on PC, Armonix projectile triggers/telegraphs and basic resurrection on each difficulty, Nightmare VI mission unlock and credit, and conversion eligibility, cost, binding and backpay. Templar: verify Doom Shield at levels 1–4 and defensive cast timing. Brawler: isolate NPC hit recovery from the removed guaranteed PvP stun and the resistance display fix. P2: confirm housing/party UI, attendance claims and local midnight reset, and terrain-contact gliding. Targets: /guides/abyss-outland/, /dungeons/, /start/, /routines/, /guides/endgame-crafts/, /classes/templar/, /classes/, /skills/doom-shield/, /skills/shield-of-protection/ and Korean counterparts. Client verification is pending. No proven coefficient/cooldown/level curve changes, measured DPS, final build or tier update.",
+        "ko": "P1 직접 검증 대기: 아웃랜드 정지·이동 조건 낙하와 PC 효과 선택, 아르모닉스 난도별 발사체 발동·전조·대응과 기본 부활, 몽층 Ⅵ 미션 해금·집계, 변환 자격·비용·귀속·소급입니다. 수호성은 파멸의 방패 1~4레벨 효과와 방어기 사용 시점, 권성은 NPC 누락 1타 복구·PvP 확정 기절 제거·저항 표시를 각각 재현해야 합니다. P2: 영지·파티 UI·출석 보상·한국 자정 리셋·지형 충돌 활강을 확인합니다. 공개 대상: /guides/abyss-outland/·/dungeons/·/start/·/routines/·/guides/endgame-crafts/·/classes/templar/·/classes/·/skills/doom-shield/·/skills/shield-of-protection/ 및 한국어 대응 경로입니다. 검증된 계수·쿨타임·레벨별 효과 변경이 없어 계산 입력·과거 실측·최종 빌드·티어는 갱신하지 않습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC KR · December 30 patch notes",
+          "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b340a385afb1398135185a3",
+          "contentHash": "20a57da6a803a1c8bde4d02e73dc6df3d319a6128c319fbb2260eeccaa6ba62a"
+        },
+        {
+          "title": "NC KR · December 30 maintenance",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b3392b0792f576aeb656671",
+          "contentHash": "6208bec193a82d0f07e1ac7b9f67a329c9575222933ca3d973c7765782655cda"
         }
       ]
     }
