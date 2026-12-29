@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T19:15:30Z",
+  "checkedAt": "2026-12-29T20:15:47Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,11 +8,31 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-29T19:15:30Z",
-      "lastSuccessAt": "2026-12-29T19:15:30Z",
+      "checkedAt": "2026-12-29T20:15:47Z",
+      "lastSuccessAt": "2026-12-29T20:15:47Z",
       "error": null,
       "fromCache": false,
       "items": [
+        {
+          "id": "6b340a385afb1398135185a3",
+          "title": "[안내] 12/30(수) 업데이트 노트",
+          "region": "KR",
+          "kind": "patch",
+          "source": "kr-update",
+          "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b340a385afb1398135185a3",
+          "publishedAt": "2026-12-29T19:30:00.590Z",
+          "sourceUpdatedAt": "2026-12-29T19:30:24.557Z",
+          "contentHash": "20a57da6a803a1c8bde4d02e73dc6df3d319a6128c319fbb2260eeccaa6ba62a",
+          "bodyState": "ready",
+          "reviewState": "pending",
+          "summary": {},
+          "changes": [],
+          "classScopeReviewed": false,
+          "reviewedAt": null,
+          "displayTitle": {},
+          "detail": {},
+          "followups": []
+        },
         {
           "id": "6b2acfb8792f576aeb65654b",
           "title": "[안내] 12/23(수) 업데이트 노트 (12/23 10:30 수정)",
@@ -10519,8 +10539,8 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-29T19:15:30Z",
-      "lastSuccessAt": "2026-12-29T19:15:30Z",
+      "checkedAt": "2026-12-29T20:15:47Z",
+      "lastSuccessAt": "2026-12-29T20:15:47Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -11587,8 +11607,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-29T19:15:30Z",
-      "lastSuccessAt": "2026-12-29T19:15:30Z",
+      "checkedAt": "2026-12-29T20:15:47Z",
+      "lastSuccessAt": "2026-12-29T20:15:47Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -14973,8 +14993,8 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-29T19:15:30Z",
-      "lastSuccessAt": "2026-12-29T19:15:30Z",
+      "checkedAt": "2026-12-29T20:15:47Z",
+      "lastSuccessAt": "2026-12-29T20:15:47Z",
       "error": null,
       "fromCache": false,
       "items": [
