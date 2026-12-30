@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T02:20:20Z",
+  "checkedAt": "2026-12-30T03:18:20Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-30T02:20:20Z",
-      "lastSuccessAt": "2026-12-30T02:20:20Z",
+      "checkedAt": "2026-12-30T03:18:20Z",
+      "lastSuccessAt": "2026-12-30T03:18:20Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -10539,8 +10539,8 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-30T02:20:20Z",
-      "lastSuccessAt": "2026-12-30T02:20:20Z",
+      "checkedAt": "2026-12-30T03:18:20Z",
+      "lastSuccessAt": "2026-12-30T03:18:20Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -10566,13 +10566,13 @@
         },
         {
           "id": "6b3457905afb139813518608",
-          "title": "[안내] 12/30(수) AION2 임시점검 안내",
+          "title": "[안내] 12/30(수) AION2 임시점검 안내 (완료)",
           "region": "KR",
           "kind": "news",
           "source": "kr-notice",
           "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b3457905afb139813518608",
           "publishedAt": "2026-12-30T01:06:00.001Z",
-          "sourceUpdatedAt": "2026-12-30T01:07:02.113Z",
+          "sourceUpdatedAt": "2026-12-30T03:00:01.515Z",
           "contentHash": null,
           "bodyState": "not-required",
           "reviewState": "official",
@@ -11607,8 +11607,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-30T02:20:20Z",
-      "lastSuccessAt": "2026-12-30T02:20:20Z",
+      "checkedAt": "2026-12-30T03:18:20Z",
+      "lastSuccessAt": "2026-12-30T03:18:20Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -14993,8 +14993,8 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-30T02:20:20Z",
-      "lastSuccessAt": "2026-12-30T02:20:20Z",
+      "checkedAt": "2026-12-30T03:18:20Z",
+      "lastSuccessAt": "2026-12-30T03:18:20Z",
       "error": null,
       "fromCache": false,
       "items": [
