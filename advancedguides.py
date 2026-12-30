@@ -37,6 +37,7 @@ SOURCES = {
     'movement': ('https://www.inven.co.kr/board/aion2/6444/2338', 'Inven · 깔개수호 · 2026-10-08', 'KR raid strategy'),
     'patch': ('https://aion2.plaync.com/ko-kr/board/update/view?articleId=6ace86b86cfe4756db5b8d81', 'NC · KR · 2026-10-14 (07:02 revision)', 'Official regional patch'),
     'patch-nov4': ('https://aion2.plaync.com/ko-kr/board/update/view?articleId=6aea36386cfe4756db5b9115', 'NC · KR · 2026-11-04', 'Official regional patch'),
+    'patch-dec30-triton': ('https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b3457905afb139813518608', 'NC · KR · 2026-12-30 Triton hotfix', 'NC marked the spawn issue fixed after the temporary maintenance.'),
     'patch-nov4-hotfix': ('https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6aea9be081a1f241964f2d12', 'NC · KR · 2026-11-04 hotfix', 'Official regional maintenance fix; completed 2026-11-04.'),
     'ludra-na': (LUDRA_NOTICE, 'NC · NA · Ludra Awakens on November 4th · 2026-10-23', 'Official NA announcement; rechecked 2026-10-25. Entry and events, not a crafting or loot table.'),
     'ludra-na-event-update': (LUDRA_EVENT_UPDATE, 'NC · NA · Hall of Fame & Ludra Hunt Updates · 2026-11-26', 'Official NA announcement; the Ludra Hunt event is extended through December 15 before maintenance PST, with rankings finalized after RMT review.'),
@@ -242,11 +243,12 @@ def bitan(v):
         ('boss',('October 14 · KR','10월 14일 · 한국'),('NC reduces Deltras’s Ice Wedge HP by 50%. Recheck who can break it; the Oct 8 strategy predates this adjustment.', 'NC는 델트라스 얼음 쐐기 체력을 50% 낮춥니다. 쐐기 담당을 재검토하세요. 10월 8일 이동 공략은 이 조정 이전 자료입니다.')),
         ('shield',('November 4 · KR','11월 4일 · 한국'),('A target caught by Deltras’s Frozen Bind can no longer use Shock Release under the published unintended condition to move or use skills. Do not plan Shock Release as a guaranteed escape; verify immunity and party-rescue interactions in game.', '델트라스의 빙결 포박 대상이 공지된 비정상 조건에서 충격 해제로 이동·스킬을 쓰던 문제가 수정됩니다. 충격 해제를 확정 탈출 수단으로 계획하지 말고 면역·파티 구조 상호작용을 게임에서 확인하세요.')),
         ('check',('November 4 hotfix · KR','11월 4일 임시점검 · 한국'),('A separate intermittent bug caused abnormal damage to a Frozen Bind target. NC marked it fixed after the 13:30–15:00 KR maintenance. No damage value or trigger condition was published, so verify the same Bind sequence before treating the encounter as stable.', '빙결 포박 대상에게 비정상 피해가 적용되는 별도 간헐 오류가 있었고 NC는 한국 13:30~15:00 임시점검 뒤 수정 완료로 안내했습니다. 피해 수치와 발동 조건은 공개되지 않아 같은 포박 구간을 직접 확인해야 합니다.')),
+        ('check',('December 30 hotfix · KR','12월 30일 임시점검 · 한국'),('NC reported that the mid-boss Triton now appears after the 11:00–12:00 KST hotfix. The spawn trigger and affected difficulties still need in-game verification.', 'NC는 11:00~12:00 KST 임시점검으로 중간 보스 트리톤 미출현을 수정했다고 밝혔습니다. 발동 조건과 영향 난도는 인게임 검증이 필요합니다.')),
         ('check',('Before joining','입장 전 파티 합의'),('Agree assignments, the selected movement order and assistance skills. These KR raid lessons do not establish Global availability.', '담당 구역·선택한 이동 순서·보조 스킬을 합의합니다. 이 한국 레이드 공략이 글로벌 콘텐츠 적용을 뜻하지는 않습니다.')),
     ])
     return [(('orbs',('Orb assignments','구슬 역할')),v.section('bitan-orbs',('Keep assignments and rings separate','담당 구역·고리 간격 유지'),orb)),
             (('movement',('Below 50%','체력 50% 이하')),v.section('bitan-movement',('Bring the boss back safely','보스를 안전하게 중앙으로 유도'),movement)),
-            (('patch',('Patch & party','패치·파티 준비')),v.section('bitan-patch',('Use the current raid rules','현재 레이드 규칙으로 준비하기'),patch))],['orbs','movement','patch','patch-nov4','patch-nov4-hotfix']
+            (('patch',('Patch & party','패치·파티 준비')),v.section('bitan-patch',('Use the current raid rules','현재 레이드 규칙으로 준비하기'),patch))],['orbs','movement','patch','patch-nov4','patch-nov4-hotfix','patch-dec30-triton']
 
 
 RENDERERS={'na-ludra':ludra.render,'gear-options':gear,'shugo-festival':festival,'stigma-growth':stigma,'endgame-crafts':crafts,'kr-pendant':pendant,'kr-bitan':bitan}
@@ -268,7 +270,7 @@ def render(slug, lang, base):
     if slug=='endgame-crafts':
         reviewed=v.t('Global references: 2026-10-13 · NA Ludra patch: 2026-11-18 · title distribution: 2026-12-23', '글로벌 참고: 2026-10-13 · 북미 루드라 패치: 2026-11-18 · 칭호 지급: 2026-12-23')
     if slug=='kr-bitan':
-        reviewed=v.t('KR patch review: 2026-11-04', '한국 패치 검토: 2026-11-04')
+        reviewed=v.t('KR patch and hotfix review: 2026-12-30', '한국 패치·임시점검 검토: 2026-12-30')
     lead=f'<div class="ag-scope"><span class="ag-region">{g["region"]}</span><span>{reviewed}</span><p>{scope}</p></div>'
     return '<div class="advanced-guide" data-practical-page="'+slug+'">'+reader(lang,slug,source,panels,tail=['ag-sources'],lead=lead)+'</div>'
 
