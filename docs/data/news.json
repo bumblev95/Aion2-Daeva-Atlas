@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T10:15:51Z",
+  "checkedAt": "2026-12-30T11:14:58Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-30T10:15:51Z",
-      "lastSuccessAt": "2026-12-30T10:15:51Z",
+      "checkedAt": "2026-12-30T11:14:58Z",
+      "lastSuccessAt": "2026-12-30T11:14:58Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -10790,8 +10790,8 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-30T10:15:51Z",
-      "lastSuccessAt": "2026-12-30T10:15:51Z",
+      "checkedAt": "2026-12-30T11:14:58Z",
+      "lastSuccessAt": "2026-12-30T11:14:58Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -11858,8 +11858,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-30T10:15:51Z",
-      "lastSuccessAt": "2026-12-30T10:15:51Z",
+      "checkedAt": "2026-12-30T11:14:58Z",
+      "lastSuccessAt": "2026-12-30T11:14:58Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -15411,8 +15411,8 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-30T10:15:51Z",
-      "lastSuccessAt": "2026-12-30T10:15:51Z",
+      "checkedAt": "2026-12-30T11:14:58Z",
+      "lastSuccessAt": "2026-12-30T11:14:58Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -15758,13 +15758,13 @@
         },
         {
           "id": "6b2163b3aed1d8f879da6f46",
-          "title": "Season 2 Known Issues [Updated Dec 23]",
+          "title": "Season 2 Known Issues [Updated Dec 30]",
           "region": "NA",
           "kind": "news",
           "source": "na-notice",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2163b3aed1d8f879da6f46",
           "publishedAt": "2026-12-16T13:30:00.001Z",
-          "sourceUpdatedAt": "2026-12-24T02:05:22.850Z",
+          "sourceUpdatedAt": "2026-12-30T11:04:09.081Z",
           "contentHash": null,
           "bodyState": "not-required",
           "reviewState": "official",
