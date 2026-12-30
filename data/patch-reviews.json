@@ -14330,8 +14330,8 @@
   "6b34a86c792f576aeb656741": {
     "kind": "patch",
     "source": "NC NA",
-    "contentHash": "c2e928310c23167ebb25df2ebba67fb4d24f7b0a075965fa25221296d3119a7f",
-    "reviewedAt": "2026-12-30T08:54:35Z",
+    "contentHash": "82c1a538ab44bbd005852b6cbfb16b7d652b6be9e241caf1da994654f8bdf6a4",
+    "reviewedAt": "2026-12-30T20:56:42Z",
     "classScopeReviewed": true,
     "sourceUrl": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741",
     "title": {
@@ -14339,8 +14339,8 @@
       "ko": "12월 30일 북미 패치"
     },
     "summary": {
-      "en": "Global launches Abyss Outland and Middle Abyss Reshanta, changes Lower Abyss capacity and boss rules, and adds temporary Abyss and New Year rewards. Brawler’s Revitalization Contract can now stack its resistance effect up to 10 times. No damage coefficient or cooldown is announced. U.S. and Canada use the same NA notes.",
-      "ko": "북미에 어비스 아웃랜드와 중층 어비스 레샨타가 열리고 하층 수용 인원·어비스 보스 규칙이 조정됩니다. 기간 한정 어비스 보상·신년 지원이 추가되며 권성 회생의 계약은 상태이상 저항 효과가 최대 10회까지 중첩되도록 수정됩니다. 피해 계수·쿨타임은 공지되지 않았습니다. 미국·캐나다는 같은 북미 공지를 사용합니다."
+      "en": "Global launches Abyss Outland and Middle Abyss Reshanta, changes Lower Abyss capacity and boss rules, and adds temporary Abyss and New Year rewards. Brawler’s Revitalization Contract can now stack its resistance effect up to 10 times. No damage coefficient or cooldown is announced. U.S. and Canada use the same NA notes. In the revision, NC also confirms the PURPLE launch-file error after changing voice language has been fixed.",
+      "ko": "북미에 어비스 아웃랜드와 중층 어비스 레샨타가 열리고 하층 수용 인원·어비스 보스 규칙이 조정됩니다. 기간 한정 어비스 보상·신년 지원이 추가되며 권성 회생의 계약은 상태이상 저항 효과가 최대 10회까지 중첩되도록 수정됩니다. 피해 계수·쿨타임은 공지되지 않았습니다. 미국·캐나다는 같은 북미 공지를 사용합니다. 정정본은 PURPLE에서 음성 언어 변경 후 발생한 게임 실행 오류가 해결됐다고 추가로 확인했습니다."
     },
     "changes": [
       {
@@ -14446,6 +14446,22 @@
           "en": "Up to 10 stacks",
           "ko": "최대 10회 중첩"
         }
+      },
+      {
+        "classId": "all",
+        "type": "fix",
+        "subject": {
+          "en": "PURPLE launch recovery after a voice language change",
+          "ko": "PURPLE 음성 언어 변경 후 실행 복구"
+        },
+        "description": {
+          "en": "The revised patch adds the fix for affected PURPLE users who could not launch after changing voice language. The updated Known Issues notice also lists it as resolved.",
+          "ko": "정정본은 PURPLE에서 음성 언어 변경 후 게임을 실행하지 못하던 오류의 수정을 추가했습니다. 갱신된 알려진 문제 공지도 해결로 분류합니다."
+        },
+        "impact": {
+          "en": "P0 recovery for affected players. Update the client before using the old workaround; verify normal launch after changing voice language. No class, coefficient or cooldown changes.",
+          "ko": "해당 이용자 P0 복구입니다. 예전 임시 조치보다 클라이언트 업데이트를 먼저 하고 음성 언어를 변경한 뒤 실행되는지 확인하세요. 직업·계수·쿨타임 변경은 없습니다."
+        }
       }
     ],
     "detail": {
@@ -14459,8 +14475,8 @@
           "sourceSection": "NC NA patch and maintenance",
           "notes": [
             {
-              "en": "Published December 29 at 22:45 PST / December 30 at 07:45 CET. No correction was identified at review. NC lists maintenance from 22:30 PST / 07:30 CET for 3 hours 30 minutes; reopening was not yet confirmed at review. The KR patch is separate.",
-              "ko": "12월 29일 22:45 PST / 12월 30일 07:45 CET에 발표됐습니다. 검토 시 정정은 확인되지 않았습니다. 점검은 22:30 PST / 07:30 CET부터 3시간 30분 예정이며 검토 시 재오픈은 확인하지 못했습니다. 한국과 별도입니다."
+              "en": "Published December 29 at 22:45 PST / December 30 at 07:45 CET. The December 30 revision at 03:46 PST / 12:46 CET adds only the PURPLE fix. The maintenance notice still gives the scheduled window; the updated Known Issues notice independently lists the fix as resolved.",
+              "ko": "12월 29일 22:45 PST / 12월 30일 07:45 CET 발표, 12월 30일 03:46 PST / 12:46 CET 정정. 추가된 내용은 PURPLE 오류 수정뿐입니다. 점검 공지는 예정 시간을 표시하며, 갱신된 알려진 문제 공지는 해당 오류를 해결로 분류합니다."
             }
           ],
           "tables": []
@@ -14477,8 +14493,8 @@
               "ko": "영·한 /guides/abyss-outland/를 갱신했습니다. 후속 대상은 /guides/pvp-context/·/maps/·/routines/·/start/·/classes/ 및 한국어 대응입니다. 아웃랜드 원문 시간대는 11:10~13:40·20:10~23:40이며 한국 시간으로 간주하지 않고 클라이언트 기준을 확인해야 합니다. 공지된 지도 좌표·최종 빌드 자료는 없습니다."
             },
             {
-              "en": "No confirmed launch-client test or December 30 confirmation of the previously planned PURPLE launcher fix was found in the patch notes. Event tables and matchup grids are not reproduced. Historical DPS and class tiers remain unchanged.",
-              "ko": "실제 클라이언트 실행 검증은 하지 못했으며 이 패치 노트에는 앞서 예고된 PURPLE 실행 오류 수정의 완료 확인이 없습니다. 이벤트 전체 표·매칭 표는 재작성하지 않았습니다. 과거 DPS와 직업 티어는 유지합니다."
+              "en": "Launch recovery is reflected at /start/#na-purple-launch and /ko/start/#na-purple-launch. No game-client reproduction or separate reopening timestamp is asserted. Event tables and matchup grids are not reproduced. Historical DPS and class tiers remain unchanged.",
+              "ko": "실행 복구는 /start/#na-purple-launch와 /ko/start/#na-purple-launch에 반영했습니다. 인게임 재현이나 별도 점검 종료 시각은 확인하지 못했습니다. 이벤트 전체 표·매칭 표는 재작성하지 않았습니다. 과거 DPS와 직업 티어는 유지합니다."
             }
           ],
           "tables": []

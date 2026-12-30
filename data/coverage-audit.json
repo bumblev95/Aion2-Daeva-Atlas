@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-30T08:54:35Z",
+  "reviewedAt": "2026-12-30T20:56:42Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -1016,21 +1016,26 @@
     {
       "id": "na-20261223-purple-voice-launch-error",
       "region": "NA",
-      "reviewedAt": "2026-12-24T08:55:11Z",
+      "reviewedAt": "2026-12-30T20:56:42Z",
       "title": {
-        "en": "December 23 NA · PURPLE launch error after changing voice language",
-        "ko": "12월 23일 북미 · PURPLE 음성 언어 변경 후 실행 오류"
+        "en": "December 30 NA · PURPLE launch problem resolved",
+        "ko": "12월 30일 북미 · PURPLE 실행 오류 해결"
       },
       "finding": {
-        "en": "P0 for affected players: the game cannot launch. Official facts: the December 23 known-issues notice identifies a file-error launch failure after the user changes voice language in the PURPLE launcher. NC recommends restoring the previous voice language and updating the game, followed by reinstalling only if the problem persists. NC plans the fix for December 30; delivery is not yet confirmed. The bilingual /start/#na-purple-launch notice in onboarding.py carries the workaround. Verify the affected client, language-change trigger, whether restoring the language and updating restores launch, and whether the December 30 fix actually ships. This is not a new class or gameplay rule.",
-        "ko": "해당 이용자에게 P0: 게임을 시작할 수 없습니다. 공식 확인: 12월 23일 알려진 문제 공지는 PURPLE 런처에서 음성 언어를 바꾼 뒤 파일 오류로 실행이 막힐 수 있다고 밝혔습니다. NC는 이전 음성 언어로 복귀한 후 게임을 업데이트하고, 계속 실패할 때만 재설치를 안내합니다. 12월 30일 수정 예정이며 완료는 아직 미확인입니다. onboarding.py에서 양 언어 /start/#na-purple-launch에 안내합니다. 직접 검증 대기: 대상 클라이언트, 언어 변경 재현, 이전 언어 복귀·업데이트 후 실행, 12월 30일 실제 수정 여부. 직업·전투 규칙 변경은 아닙니다."
+        "en": "P0 recovery for affected players. The December 23 notice previously recommended reverting the voice language. The revised December 30 patch and known-issues notice confirm a fix; /start/#na-purple-launch now tells players to update first and use the previous workaround only if needed. Test launching with the changed voice language and the prior file error after applying the update; no client reproduction was performed.",
+        "ko": "영향 이용자의 P0 복구입니다. 12월 23일 공지는 음성 언어 복귀를 임시 조치로 안내했으나, 12월 30일 정정 패치와 알려진 문제에서 해결을 확인했습니다. /ko/start/#na-purple-launch는 먼저 업데이트하고 필요할 때만 과거 임시 조치를 쓰도록 갱신했습니다. 변경한 음성 언어 상태에서 실행과 기존 파일 오류 재현 여부는 직접 검증 대기입니다."
       },
       "status": "needs-evidence",
       "sources": [
         {
-          "title": "NC · Season 2 Known Issues [Updated Dec 23]",
+          "title": "NC NA · December 30 revised patch",
+          "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741",
+          "contentHash": "82c1a538ab44bbd005852b6cbfb16b7d652b6be9e241caf1da994654f8bdf6a4"
+        },
+        {
+          "title": "NC NA · December 30 Known Issues",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2163b3aed1d8f879da6f46",
-          "contentHash": "c82b73c2773a4dcbbeae7d61c2ee1209d348f0234a8d65041d7275069e73a263"
+          "contentHash": "cb6be8caec7a9af8e6b5c86fd8fddcc7299990d543e0232f9bd7481b152fb15b"
         }
       ]
     },
@@ -1089,7 +1094,7 @@
     {
       "id": "na-20261230-outland-middle-abyss-and-growth",
       "region": "NA",
-      "reviewedAt": "2026-12-30T08:54:35Z",
+      "reviewedAt": "2026-12-30T20:56:42Z",
       "title": {
         "en": "December 30 NA · Abyss, growth and defensive fix",
         "ko": "12월 30일 북미 · 어비스·성장·권성 생존기"
@@ -1101,14 +1106,14 @@
       "status": "needs-evidence",
       "sources": [
         {
-          "title": "NC NA · December 30 patch",
+          "title": "NC NA · December 30 revised patch",
           "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741",
-          "contentHash": "c2e928310c23167ebb25df2ebba67fb4d24f7b0a075965fa25221296d3119a7f"
+          "contentHash": "82c1a538ab44bbd005852b6cbfb16b7d652b6be9e241caf1da994654f8bdf6a4"
         },
         {
-          "title": "NC · December 30 matchmaking",
+          "title": "NC · December 30 matchmaking (Asia tables added; NA unchanged)",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b33862e4cf032316f1f153a",
-          "contentHash": "7d9a292609a25f3a0db88db82803c722be1b1ec22d79277890094c8cbaa69fcf"
+          "contentHash": "7b2c28345e4f3ec3223eb6e53edf7ead74d937df469106e7b5e34eda31bd997f"
         }
       ]
     },
@@ -1140,6 +1145,48 @@
           "title": "NC KR · week 5 known issues",
           "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b343b701252642c842df024",
           "contentHash": "30c918b243a3b074c9ed7b36200315cad92c546fa7b83d10da08a83b89d54539"
+        }
+      ]
+    },
+    {
+      "id": "na-20261230-outer-command-merchant",
+      "region": "NA",
+      "reviewedAt": "2026-12-30T20:56:42Z",
+      "title": {
+        "en": "NA · Outer Abyss Command Merchant missing",
+        "ko": "북미 · 외곽 어비스 지령 상인 미출현"
+      },
+      "finding": {
+        "en": "P1 active issue: NC lists the missing Command Merchant without a fix date. This is distinct from the resolved Outer Reshanta weekly-command counting bug. At /routines/#routine-na-outer, check the actual vendor and quest availability before assuming a weekly plan is available. Verify affected servers and locations, spawn, quest access, reset and resolution; no replacement NPC is assumed.",
+        "ko": "P1 미해결: 외곽 어비스 지령 상인이 등장하지 않으며 수정일은 미공개입니다. 해결된 외곽 레샨타 주간 집계 오류와는 별개입니다. /ko/routines/#routine-na-outer에서 주간 계획 전에 상인과 지령 접근을 확인하도록 안내합니다. 영향 서버·위치·스폰·지령 접근·초기화·해결은 검증 대기이며 대체 NPC를 추정하지 않습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC NA · December 30 Known Issues",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2163b3aed1d8f879da6f46",
+          "contentHash": "cb6be8caec7a9af8e6b5c86fd8fddcc7299990d543e0232f9bd7481b152fb15b"
+        }
+      ]
+    },
+    {
+      "id": "na-20261230-ancient-spirit-gear-restoration",
+      "region": "NA",
+      "reviewedAt": "2026-12-30T20:56:42Z",
+      "title": {
+        "en": "NA · manual crafted gear restoration",
+        "ko": "북미 · 제작 장비 수동 복구 신청"
+      },
+      "finding": {
+        "en": "P1 investment choice. NC accepts individual support requests for qualifying crafted Dragon Lord transfers to Ancient Spirit gear made before December 30. Eligible restoration removes the resulting gear and returns both inputs with the original crafted item’s random stats. Only the two Splendent variants are direct inputs for the new transfer recipes. A new note at /guides/endgame-crafts/#craft-na-restoration explains eligibility and tradeoffs. Verify recipe prerequisites, actual returned items, processing and any later confirmation. No automatic refund or cost is assumed.",
+        "ko": "P1 장비 투자 판단. NC는 12월 30일 전에 지정 제작 용제 장비를 고대 정령 장비로 이전한 사례의 고객지원 접수를 받습니다. 승인 시 이전 결과 장비를 회수하고 두 원재료를 반환하며 제작품의 기존 랜덤 옵션을 복원합니다. 신규 이전 제작식에는 빛나는 두 종류만 직접 투입 가능합니다. /ko/guides/endgame-crafts/#craft-na-restoration에 자격과 주의점을 추가했습니다. 실제 반환·처리·제작 선행조건은 확인 대기이며 자동 환급이나 비용은 추정하지 않습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC NA · Crafted Gear Restoration",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b324911331846ee36e489ac",
+          "contentHash": "b0c3f41de08e0ad23fab88491be5287b253994d7804769652d4511dd39d6b070"
         }
       ]
     }

@@ -21,11 +21,11 @@ def na_launch_notice(lang):
     t = lambda en, ko: ko if lang == 'ko' else en
     title = t('NA · PURPLE launch error after changing voice language', '북미 · PURPLE에서 음성 언어 변경 후 실행 오류')
     workaround = t(
-        'If the launcher reports a game-file error after you changed the voice language, switch PURPLE back to the previous voice language and update the game. NC recommends reinstalling only if the error persists.',
-        '음성 언어를 바꾼 뒤 게임 파일 오류가 나오면 PURPLE에서 이전 음성 언어로 되돌리고 게임을 업데이트하세요. NC는 오류가 계속될 때 재설치를 안내합니다.')
+        'Update the game first. If the same file error persists, NC’s earlier workaround was to switch PURPLE to the previous voice language and update again; reinstall only if that does not help.',
+        '먼저 게임을 업데이트하세요. 같은 파일 오류가 계속되면 NC의 기존 임시 조치인 PURPLE 음성 언어 복귀 후 재업데이트를 시도하고, 그래도 계속되면 재설치하세요.')
     status = t(
-        'NC listed this issue on December 23 and plans a fix for December 30. This applies to affected PURPLE users in the NA guide; the fix is not confirmed yet.',
-        'NC는 12월 23일에 이 오류를 공지했으며 12월 30일 수정을 예고했습니다. 북미 안내의 해당 PURPLE 이용자 대상이며 수정 완료는 아직 확인되지 않았습니다.')
+        'NC marked this North American issue resolved in the revised December 30 patch and known-issues notice. We did not reproduce the fix in the game client.',
+        'NC는 북미 12월 30일 정정 패치와 알려진 문제 공지에서 이 오류를 해결로 분류했습니다. 게임 클라이언트에서 직접 재현하지는 않았습니다.')
     source = t('NC · Season 2 known issues', 'NC · 시즌 2 알려진 문제')
     return f'<aside id="na-purple-launch" class="start-topic"><h3>{e(title)}</h3><p>{e(workaround)}</p><p>{e(status)}</p><a href="{NA_KNOWN_ISSUES}" target="_blank" rel="noopener noreferrer">{e(source)} ↗</a></aside>'
 

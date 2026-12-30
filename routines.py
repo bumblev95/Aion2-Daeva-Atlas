@@ -214,7 +214,7 @@ ACTIVITIES = [
              ('Level 45 · 3 hours / week, extend with Outer Entry Stones', '45레벨 · 기본 주 3시간, 외곽 입장석으로 연장'),
              ('Bound Kinah, AP, gear, Rift Stones and materials.', '귀속 키나·어비스 포인트·장비·외곽 균열석·재료'),
              ('Use the standardized-stat mode for its own rewards; PvP AP earned there is reduced by 50%.', '표준화 능력치 콘텐츠의 전용 보상을 노리며 PvP 획득 AP는 50% 감소합니다.'),
-             ('NA only. Skill/Stigma levels are standardized. NC lists the weekly Abyss-command counting bug as resolved; check that the Rare Chaotic Outer Reshanta command advances your mission counter.', '북미 전용입니다. 스킬·스티그마 레벨이 표준화됩니다. NC는 어비스 사명 주간 집계 오류를 해결로 표시했습니다. 희귀 혼돈의 외곽 레샤타 사명 완료 뒤 카운터가 오르는지 확인하세요.'),
+             ('NA only. Skill/Stigma levels are standardized. NC lists the old weekly counting bug as resolved. Separately, on December 30 NC reports an Outer Abyss Command Merchant missing, with no fix date. Check vendor and command availability before planning the weekly.', '북미 전용입니다. 스킬·스티그마 레벨이 표준화됩니다. NC는 기존 주간 집계 오류를 해결로 분류했습니다. 별도로 12월 30일 외곽 어비스 지령 상인 미출현을 확인했으며 수정일은 미공개입니다. 주간 계획 전 상인과 지령 접근을 확인하세요.'),
              ['na-nov4', 'na-season2-issues'], 'guides/pvp-context/'),
     activity('na-artifact', 'optional', ('NA · Artifact Siege and bosses', '북미 · 아티팩트 공성·보스'),
              ('Thursday / Saturday · siege 21:00, bosses 21:30', '목·토 · 공성 21:00, 보스 21:30'),
