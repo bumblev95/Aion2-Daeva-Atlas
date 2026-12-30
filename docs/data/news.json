@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T11:14:58Z",
+  "checkedAt": "2026-12-30T12:20:48Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-30T11:14:58Z",
-      "lastSuccessAt": "2026-12-30T11:14:58Z",
+      "checkedAt": "2026-12-30T12:20:48Z",
+      "lastSuccessAt": "2026-12-30T12:20:48Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -10790,8 +10790,8 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-30T11:14:58Z",
-      "lastSuccessAt": "2026-12-30T11:14:58Z",
+      "checkedAt": "2026-12-30T12:20:48Z",
+      "lastSuccessAt": "2026-12-30T12:20:48Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -11858,8 +11858,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-30T11:14:58Z",
-      "lastSuccessAt": "2026-12-30T11:14:58Z",
+      "checkedAt": "2026-12-30T12:20:48Z",
+      "lastSuccessAt": "2026-12-30T12:20:48Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -11871,163 +11871,16 @@
           "source": "na-update",
           "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741",
           "publishedAt": "2026-12-30T06:45:00.001Z",
-          "sourceUpdatedAt": "2026-12-30T06:45:19.962Z",
-          "contentHash": "c2e928310c23167ebb25df2ebba67fb4d24f7b0a075965fa25221296d3119a7f",
+          "sourceUpdatedAt": "2026-12-30T11:46:55.951Z",
+          "contentHash": "82c1a538ab44bbd005852b6cbfb16b7d652b6be9e241caf1da994654f8bdf6a4",
           "bodyState": "ready",
-          "reviewState": "reviewed",
-          "summary": {
-            "en": "Global launches Abyss Outland and Middle Abyss Reshanta, changes Lower Abyss capacity and boss rules, and adds temporary Abyss and New Year rewards. Brawler’s Revitalization Contract can now stack its resistance effect up to 10 times. No damage coefficient or cooldown is announced. U.S. and Canada use the same NA notes.",
-            "ko": "북미에 어비스 아웃랜드와 중층 어비스 레샨타가 열리고 하층 수용 인원·어비스 보스 규칙이 조정됩니다. 기간 한정 어비스 보상·신년 지원이 추가되며 권성 회생의 계약은 상태이상 저항 효과가 최대 10회까지 중첩되도록 수정됩니다. 피해 계수·쿨타임은 공지되지 않았습니다. 미국·캐나다는 같은 북미 공지를 사용합니다."
-          },
-          "changes": [
-            {
-              "classId": "all",
-              "type": "system",
-              "subject": {
-                "en": "Abyss Outland opens",
-                "ko": "어비스 아웃랜드 출시"
-              },
-              "description": {
-                "en": "Solo survival PvP is accessible from the Abyss menu at character level 45 and item level 1,000. Matches are every 30 minutes within the two local schedule windows. Ranked finishes earn Wanderer’s Coins; the earning cap resets Wednesdays. Stigma Shards start at 20 per character, rise by 20 weekly and reach 60 after the January 13 update.",
-                "ko": "어비스 메뉴로 들어가는 개인 생존 PvP로 캐릭터 45레벨·아이템 레벨 1,000 이상이 필요합니다. 하루 두 시간대에 30분 간격으로 열립니다. 순위에 따라 방랑자의 주화를 받고 획득 한도는 수요일 초기화됩니다. 스티그마 샤드 한도는 캐릭터당 20개에서 매주 20개씩 올라 1월 13일 업데이트 후 60개가 됩니다."
-              },
-              "impact": {
-                "en": "P1: use the NA entry and shop limits, not Korea’s 3,000 gate. Verify server clock, queue, exact weekly reset time, coin cap, prices and unlocks.",
-                "ko": "P1 해석: 한국의 아이템 레벨 3,000 대신 북미 입장·상점 기준을 확인하세요. 서버 시각·매칭·정확한 초기화 시각·주화 한도·가격·해금은 직접 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "system",
-              "subject": {
-                "en": "Middle Abyss Reshanta schedule and entry",
-                "ko": "중층 어비스 레샨타 입장·일정"
-              },
-              "description": {
-                "en": "Weekly access starts at 1 hour and each Rift Stone adds 1 hour. The Wind Breeze Merchant sells up to 6 stones per server weekly; a morph recipe is added. Artifact Siege runs Thu/Sat 21:00; Enraged Guardian Lord Nahma Fri/Sun 21:00; Turncoat Ducal, Executioner Dramos and Ravager Marakha Thu/Sat 21:30 (NC publishes PST/CET).",
-                "ko": "주간 기본 입장은 1시간이고 균열석마다 1시간 늘어납니다. 산들바람 상인 판매 한도는 서버당 주 6개이며 물질 변환식도 추가됩니다. 아티팩트 공성은 목·토 21:00, 격노한 수호신장 나흐마는 금·일 21:00, 듀칼·드라모스·마라카는 목·토 21:30입니다(NC 표기 PST/CET)."
-              },
-              "impact": {
-                "en": "P1: weekly and boss planning changes. Confirm prerequisites, prices, timers, spawn points, triggers, response and rewards in the NA client.",
-                "ko": "P1 해석: 주간 동선과 보스 일정이 바뀝니다. 북미 클라이언트에서 선행조건·비용·타이머·스폰·발동·대응·보상을 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "adjustment",
-              "subject": {
-                "en": "Lower and Outer Abyss tuning",
-                "ko": "하층·외곽 어비스 조정"
-              },
-              "description": {
-                "en": "Lower Abyss gets a lower player cap; its Dimensional Cores gain Damage Tolerance and Nahma loses HP. Dissipation of Power removes more Damage Tolerance 10 minutes after an Abyss boss fight starts. NC does not give a new cap, HP or tolerance figure.",
-                "ko": "하층의 입장 인원은 줄고 차원핵 피해 내성은 오르며 나흐마의 생명력은 줄어듭니다. 어비스 보스 전투 10분 후 적용되는 힘의 소실은 피해 내성을 더 낮춥니다. 인원·생명력·내성의 변경 수치는 미공개입니다."
-              },
-              "impact": {
-                "en": "P1: check zone and boss-specific timing, capacity and tolerance before publishing or simulating a new strategy.",
-                "ko": "P1 해석: 새 공략·시뮬레이션 전에 구역·보스별 시점·수용 인원·내성을 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "system",
-              "subject": {
-                "en": "Abyss rematching and temporary growth support",
-                "ko": "어비스 재매칭·기간 한정 성장 지원"
-              },
-              "description": {
-                "en": "The separate matchup notice publishes distinct NA East and West grids for Abyss and Rifts, including same-faction Abyss pairs. The patch offers boosted Lower/Middle Abyss rewards and two event chests through January 20 maintenance; each chest costs 2,027 Kina, requires level 10 and is limited to one purchase per server. Attendance ends at February 3 maintenance.",
-                "ko": "별도 재매칭 공지는 북미 동부·서부와 어비스·균열을 분리하며, 어비스는 같은 종족끼리도 매칭됩니다. 1월 20일 점검 전까지 하층·중층 보상 증가와 2,027키나 상자 2종(각각 10레벨 이상·서버당 1회)이 적용됩니다. 출석은 2월 3일 점검 전까지입니다."
-              },
-              "impact": {
-                "en": "P1/P2: verify server pairing and reward/eligibility terms before planning; full grids and event tables remain on NC.",
-                "ko": "P1/P2 해석: 일정 계획 전 서버 상대와 보상·구매 자격을 확인하세요. 전체 매칭·이벤트 표는 NC에서 확인하세요."
-              }
-            },
-            {
-              "classId": "all",
-              "type": "fix",
-              "subject": {
-                "en": "Elyos story and achievement recovery",
-                "ko": "천족 스토리·업적 복구"
-              },
-              "description": {
-                "en": "Fast kills no longer block progression in the Elyos Hero Quest Holyaul Rescue Operation. NC also announces retroactive credit for eligible Regional Quest Express Voucher and bound artwork achievements. Six unique expedition artworks can be morphed into a bound Soul Codex.",
-                "ko": "천족 영웅 퀘스트 홀리아울 구출 작전에서 적을 너무 빨리 처치하면 다음 진행이 막히던 문제가 수정됩니다. 지역 퀘스트 즉시 완료권·각인 미술품 업적은 조건에 따라 소급되며 유일 원정 미술품 6종은 각인 영혼 각인서로 변환할 수 있습니다."
-              },
-              "impact": {
-                "en": "P1: this removes a progression blocker. Verify a fast kill on the quest, unlock, retroactive credit and the recipe in NA.",
-                "ko": "P1 해석: 진행을 막던 오류입니다. 북미에서 빠른 처치 후 진행·해금·소급·변환식을 확인해야 합니다."
-              }
-            },
-            {
-              "classId": "brawler",
-              "type": "fix",
-              "subject": {
-                "en": "Revitalization Contract resistance stacking",
-                "ko": "회생의 계약 저항 중첩"
-              },
-              "description": {
-                "en": "Fixed the bug limiting the Status Effect Resist increase to one stack; the stated limit is 10 stacks.",
-                "ko": "상태이상 저항 증가가 1회만 중첩되던 오류를 수정했으며 공지된 한도는 10회입니다."
-              },
-              "impact": {
-                "en": "P1: restores a defensive effect. Verify trigger, per-stack value, duration and reset; there is no damage input and no compatible Brawler DPS skill ID is assumed.",
-                "ko": "P1 해석: 생존 효과 복구입니다. 발동·중첩당 수치·지속·초기화를 확인하며 피해 입력과 미확인 권성 ID는 변경하지 않습니다."
-              },
-              "before": {
-                "en": "1 stack (bug)",
-                "ko": "1회 중첩(오류)"
-              },
-              "after": {
-                "en": "Up to 10 stacks",
-                "ko": "최대 10회 중첩"
-              }
-            }
-          ],
-          "classScopeReviewed": true,
-          "reviewedAt": "2026-12-30T08:54:35Z",
-          "displayTitle": {
-            "en": "December 30 · North America",
-            "ko": "12월 30일 북미 패치"
-          },
-          "detail": {
-            "coverage": "highlights",
-            "sections": [
-              {
-                "title": {
-                  "en": "Publication and scheduled application",
-                  "ko": "발표·적용 일정"
-                },
-                "sourceSection": "NC NA patch and maintenance",
-                "notes": [
-                  {
-                    "en": "Published December 29 at 22:45 PST / December 30 at 07:45 CET. No correction was identified at review. NC lists maintenance from 22:30 PST / 07:30 CET for 3 hours 30 minutes; reopening was not yet confirmed at review. The KR patch is separate.",
-                    "ko": "12월 29일 22:45 PST / 12월 30일 07:45 CET에 발표됐습니다. 검토 시 정정은 확인되지 않았습니다. 점검은 22:30 PST / 07:30 CET부터 3시간 30분 예정이며 검토 시 재오픈은 확인하지 못했습니다. 한국과 별도입니다."
-                  }
-                ],
-                "tables": []
-              },
-              {
-                "title": {
-                  "en": "Guide paths and verification",
-                  "ko": "공략 경로와 직접 검증"
-                },
-                "sourceSection": "Official content and guide impact",
-                "notes": [
-                  {
-                    "en": "Updated /guides/abyss-outland/ in both languages. Follow-up paths: /guides/pvp-context/, /maps/, /routines/, /start/, and /classes/. Outland windows are 11:10–13:40 and 20:10–23:40 as printed; verify the client timezone rather than assuming the Korea schedule. No announced map coordinates or final-endgame data.",
-                    "ko": "영·한 /guides/abyss-outland/를 갱신했습니다. 후속 대상은 /guides/pvp-context/·/maps/·/routines/·/start/·/classes/ 및 한국어 대응입니다. 아웃랜드 원문 시간대는 11:10~13:40·20:10~23:40이며 한국 시간으로 간주하지 않고 클라이언트 기준을 확인해야 합니다. 공지된 지도 좌표·최종 빌드 자료는 없습니다."
-                  },
-                  {
-                    "en": "No confirmed launch-client test or December 30 confirmation of the previously planned PURPLE launcher fix was found in the patch notes. Event tables and matchup grids are not reproduced. Historical DPS and class tiers remain unchanged.",
-                    "ko": "실제 클라이언트 실행 검증은 하지 못했으며 이 패치 노트에는 앞서 예고된 PURPLE 실행 오류 수정의 완료 확인이 없습니다. 이벤트 전체 표·매칭 표는 재작성하지 않았습니다. 과거 DPS와 직업 티어는 유지합니다."
-                  }
-                ],
-                "tables": []
-              }
-            ]
-          },
+          "reviewState": "revised",
+          "summary": {},
+          "changes": [],
+          "classScopeReviewed": false,
+          "reviewedAt": null,
+          "displayTitle": {},
+          "detail": {},
           "followups": []
         },
         {
@@ -15411,8 +15264,8 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-30T11:14:58Z",
-      "lastSuccessAt": "2026-12-30T11:14:58Z",
+      "checkedAt": "2026-12-30T12:20:48Z",
+      "lastSuccessAt": "2026-12-30T12:20:48Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -15464,7 +15317,7 @@
           "source": "na-notice",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b33862e4cf032316f1f153a",
           "publishedAt": "2026-12-30T06:45:00.001Z",
-          "sourceUpdatedAt": "2026-12-30T06:45:23.683Z",
+          "sourceUpdatedAt": "2026-12-30T12:08:14.559Z",
           "contentHash": null,
           "bodyState": "not-required",
           "reviewState": "official",
@@ -15764,7 +15617,7 @@
           "source": "na-notice",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2163b3aed1d8f879da6f46",
           "publishedAt": "2026-12-16T13:30:00.001Z",
-          "sourceUpdatedAt": "2026-12-30T11:04:09.081Z",
+          "sourceUpdatedAt": "2026-12-30T12:00:32.741Z",
           "contentHash": null,
           "bodyState": "not-required",
           "reviewState": "official",
