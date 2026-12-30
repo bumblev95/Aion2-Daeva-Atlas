@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-29T20:54:17Z",
+  "reviewedAt": "2026-12-30T08:54:35Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -1083,6 +1083,63 @@
           "title": "NC KR · December 30 maintenance",
           "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b3392b0792f576aeb656671",
           "contentHash": "6208bec193a82d0f07e1ac7b9f67a329c9575222933ca3d973c7765782655cda"
+        }
+      ]
+    },
+    {
+      "id": "na-20261230-outland-middle-abyss-and-growth",
+      "region": "NA",
+      "reviewedAt": "2026-12-30T08:54:35Z",
+      "title": {
+        "en": "December 30 NA · Abyss, growth and defensive fix",
+        "ko": "12월 30일 북미 · 어비스·성장·권성 생존기"
+      },
+      "finding": {
+        "en": "P1: verify NA Outland entry, actual server clock, weekly resets and shop cap; Middle Abyss unlock, Rift Stone costs and access, map coordinates, boss spawn triggers/telegraphs and rewards; East/West pairings, story unblock and Brawler resistance stacking. P2: attendance and event reward eligibility. /guides/abyss-outland/ updated; /guides/pvp-context/, /maps/, /routines/, /start/ and /classes/ remain source-based follow-ups. No client confirmation or new DPS input.",
+        "ko": "P1 검증 대기: 북미 아웃랜드 입장·서버 시각·주간 초기화·상점 한도, 중층 해금·균열석 비용/시간·좌표·보스 스폰/발동/전조/보상, 동서부 매칭, 스토리 진행 복구, 권성 저항 중첩입니다. P2는 출석·이벤트 보상 자격입니다. /guides/abyss-outland/는 갱신했고 /guides/pvp-context/·/maps/·/routines/·/start/·/classes/는 후속 확인 대상입니다. 인게임 검증·새 DPS 입력은 없습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC NA · December 30 patch",
+          "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741",
+          "contentHash": "c2e928310c23167ebb25df2ebba67fb4d24f7b0a075965fa25221296d3119a7f"
+        },
+        {
+          "title": "NC · December 30 matchmaking",
+          "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b33862e4cf032316f1f153a",
+          "contentHash": "7d9a292609a25f3a0db88db82803c722be1b1ec22d79277890094c8cbaa69fcf"
+        }
+      ]
+    },
+    {
+      "id": "kr-20261230-chanter-icon-triton-hotfix",
+      "region": "KR",
+      "reviewedAt": "2026-12-30T08:54:35Z",
+      "title": {
+        "en": "December 30 KR correction and Triton hotfix",
+        "ko": "12월 30일 한국 정정·트리톤 임시점검"
+      },
+      "finding": {
+        "en": "P1 recovery: NC confirms restoration of Triton’s spawn at 12:00 KST after the Snowfield of Grief progression blocker; updated /guides/kr-bitan/ in both languages. Verify the actual trigger, supported difficulties and follow-on raid progress. P2: Ensnaring Mark icon text corrected; existing Stamina effect text is already negative. Known issue: candidate equipment tickets may appear in the material list although they cannot be selected. Confirm selection and exchange in the KR client before advising investment.",
+        "ko": "P1 복구: 비탄의 설원 진행을 막던 트리톤 미출현은 12:00 KST 임시점검 완료로 NC가 해결을 확인했습니다. 영·한 /guides/kr-bitan/에 반영했습니다. 실제 발동·난도·후속 진행은 재현 대기입니다. P2: 결박의 낙인 아이콘 문구 정정이며 기존 행동력 효과 설명은 이미 감소로 표기돼 있습니다. 알려진 오류: 선택할 수 없는 장비 변경권이 변환 후보에 보일 수 있어 투자 안내 전 한국 클라이언트에서 선택·변환을 확인해야 합니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC KR · revised December 30 patch",
+          "url": "https://aion2.plaync.com/ko-kr/board/update/view?articleId=6b340a385afb1398135185a3",
+          "contentHash": "d26926f7f87c82b32ba80e30445c5dc5f68ccecf34bed6777848d9f69b6775f5"
+        },
+        {
+          "title": "NC KR · temporary maintenance complete",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b3457905afb139813518608",
+          "contentHash": "2f1f8ed55a2d0ae4497c4fc3c7d70ecac981e2a683cba45b83e8a13c80239f34"
+        },
+        {
+          "title": "NC KR · week 5 known issues",
+          "url": "https://aion2.plaync.com/ko-kr/board/notice/view?articleId=6b343b701252642c842df024",
+          "contentHash": "30c918b243a3b074c9ed7b36200315cad92c546fa7b83d10da08a83b89d54539"
         }
       ]
     }
