@@ -67,6 +67,7 @@ async function contained(page, label) {
       await page.locator('#routine-conquest a[href="#routine-source-global"]').click();
       await page.waitForURL('**/#routine-source-global');
       assert.equal(await page.locator('#routine-source-global').isVisible(), true);
+      await page.goto(local + 'routines/#routine-na-abyss-boost');
       const abyssBonus = page.locator('#routine-na-abyss-boost');
       const bonusText = await abyssBonus.textContent();
       assert(bonusText.includes(lang === 'ko' ? '1월 19일 PST' : 'January 19, 2027 before maintenance (PST)'));
