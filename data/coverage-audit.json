@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-30T20:56:42Z",
+  "reviewedAt": "2026-12-31T08:55:55Z",
   "items": [
     {
       "id": "kr-20261127-negative-kina-recovery-enforcement",
@@ -1187,6 +1187,32 @@
           "title": "NC NA · Crafted Gear Restoration",
           "url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b324911331846ee36e489ac",
           "contentHash": "b0c3f41de08e0ad23fab88491be5287b253994d7804769652d4511dd39d6b070"
+        }
+      ]
+    },
+    {
+      "id": "na-20261230-abyss-boost-pst-deadline",
+      "region": "NA",
+      "reviewedAt": "2026-12-31T08:55:55Z",
+      "title": {
+        "en": "NA · Lower/Middle Abyss event deadline in PST",
+        "ko": "북미 · 하층·중층 어비스 보상 종료일"
+      },
+      "finding": {
+        "en": "P2: NC’s December 30 official event notice defines the actual schedule reference as Jan 19, 2027 before maintenance (PST) / Jan 20 (CET). The unchanged patch notes group it under Jan 20 PST/CET. Only bound Kina and Abyss Points in Lower and Middle Abyss are listed. Corrected the NA patch highlights and /routines/#routine-na-abyss-boost (both languages); verify the NA client countdown, qualifying activities, and normal rewards after maintenance. No new skills, coordinates or encounter rules.",
+        "ko": "P2: NC 12월 30일 별도 이벤트 공지는 2027년 1월 19일 PST(1월 20일 CET) 점검 전을 마감으로 안내합니다. 패치 원문은 변경되지 않았고 1월 20일 PST/CET로 묶여 있습니다. 공지된 대상은 하층·중층 어비스의 귀속 키나·어비스 포인트입니다. 북미 패치 요약과 양언어 /routines/#routine-na-abyss-boost를 갱신했습니다. 북미 인게임 남은 시간·적용 활동·점검 후 정상 보상 복귀는 확인 대기입니다. 신규 스킬·좌표·전투 규칙은 없습니다."
+      },
+      "status": "needs-evidence",
+      "sources": [
+        {
+          "title": "NC on Steam · December 30 Abyss Boosting Event",
+          "url": "https://steamcommunity.com/games/3393110/announcements/detail/478108116433505891",
+          "contentHash": "dee6528f4adb969c58e96a4d4423ce390c6bade7d90c55cb0b7e259df1876ba4"
+        },
+        {
+          "title": "NC NA · December 30 revised patch",
+          "url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741",
+          "contentHash": "82c1a538ab44bbd005852b6cbfb16b7d652b6be9e241caf1da994654f8bdf6a4"
         }
       ]
     }
