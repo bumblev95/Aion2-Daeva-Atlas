@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T02:20:16Z",
+  "checkedAt": "2026-12-31T03:18:35Z",
   "pollMinutes": 60,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "region": "KR",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-31T02:20:16Z",
-      "lastSuccessAt": "2026-12-31T02:20:16Z",
+      "checkedAt": "2026-12-31T03:18:35Z",
+      "lastSuccessAt": "2026-12-31T03:18:35Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -10790,8 +10790,8 @@
       "region": "KR",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-31T02:20:16Z",
-      "lastSuccessAt": "2026-12-31T02:20:16Z",
+      "checkedAt": "2026-12-31T03:18:35Z",
+      "lastSuccessAt": "2026-12-31T03:18:35Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -11858,8 +11858,8 @@
       "region": "NA",
       "kind": "patch",
       "status": "ready",
-      "checkedAt": "2026-12-31T02:20:16Z",
-      "lastSuccessAt": "2026-12-31T02:20:16Z",
+      "checkedAt": "2026-12-31T03:18:35Z",
+      "lastSuccessAt": "2026-12-31T03:18:35Z",
       "error": null,
       "fromCache": false,
       "items": [
@@ -15427,8 +15427,8 @@
       "region": "NA",
       "kind": "news",
       "status": "ready",
-      "checkedAt": "2026-12-31T02:20:16Z",
-      "lastSuccessAt": "2026-12-31T02:20:16Z",
+      "checkedAt": "2026-12-31T03:18:35Z",
+      "lastSuccessAt": "2026-12-31T03:18:35Z",
       "error": null,
       "fromCache": false,
       "items": [
