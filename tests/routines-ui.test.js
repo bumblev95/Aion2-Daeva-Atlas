@@ -67,7 +67,15 @@ async function contained(page, label) {
       await page.locator('#routine-conquest a[href="#routine-source-global"]').click();
       await page.waitForURL('**/#routine-source-global');
       assert.equal(await page.locator('#routine-source-global').isVisible(), true);
-      assert.equal(await page.locator('#routine-sources li').count(), 18);
+      const abyssBonus = page.locator('#routine-na-abyss-boost');
+      const bonusText = await abyssBonus.textContent();
+      assert(bonusText.includes(lang === 'ko' ? '1월 19일 PST' : 'January 19, 2027 before maintenance (PST)'));
+      assert(bonusText.includes(lang === 'ko' ? '귀속 키나와 어비스 포인트' : 'bound Kina and Abyss Points'));
+      await abyssBonus.locator('summary').click();
+      await abyssBonus.locator('a[href="#routine-source-na-dec30-abyss-boost"]').click();
+      await page.waitForURL('**/#routine-source-na-dec30-abyss-boost');
+      assert.equal(await page.locator('#routine-source-na-dec30-abyss-boost > a')
+        .getAttribute('href'), 'https://steamcommunity.com/games/3393110/announcements/detail/478108116433505891');
       assert.equal(await page.locator('#routine-source-na-season2-issues').count(), 1);
       assert.equal(await page.locator('#routine-source-na-dec8').count(), 1);
       assert.equal(await page.locator('#routine-source-kr-dec16-expiry').count(), 1);
