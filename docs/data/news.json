@@ -11936,12 +11936,12 @@
                 "ko": "어비스 재매칭·기간 한정 성장 지원"
               },
               "description": {
-                "en": "The separate matchup notice publishes distinct NA East and West grids for Abyss and Rifts, including same-faction Abyss pairs. The patch offers boosted Lower/Middle Abyss rewards and two event chests through January 20 maintenance; each chest costs 2,027 Kina, requires level 10 and is limited to one purchase per server. Attendance ends at February 3 maintenance.",
-                "ko": "별도 재매칭 공지는 북미 동부·서부와 어비스·균열을 분리하며, 어비스는 같은 종족끼리도 매칭됩니다. 1월 20일 점검 전까지 하층·중층 보상 증가와 2,027키나 상자 2종(각각 10레벨 이상·서버당 1회)이 적용됩니다. 출석은 2월 3일 점검 전까지입니다."
+                "en": "Abyss and Rift pairings differ between NA East and West; Abyss includes same-faction pairs. Lower and Middle Abyss grant extra bound Kina and Abyss Points from December 30 maintenance until the January 19 (2027) PST maintenance, per NC’s separate event notice (January 20 CET). The patch groups this with the January 20 date used by the two 2,027 Kina support chests (level 10+, each once per server). Attendance ends before February 3 maintenance.",
+                "ko": "북미 동부·서부의 어비스·균열 매칭은 서로 다르며 어비스에는 같은 종족 매칭도 있습니다. 하층·중층의 귀속 키나와 어비스 포인트 증가는 12월 30일 점검 후부터 2027년 1월 19일 PST 점검 전까지입니다(별도 NC 이벤트 공지, CET는 1월 20일). 패치노트에는 보상 증가와 신년 상자 2종의 종료일이 모두 1월 20일로 적혀 있습니다. 신년 상자는 각각 2,027키나, 10레벨 이상·서버당 1회이며, 출석은 2월 3일 점검 전까지입니다."
               },
               "impact": {
-                "en": "P1/P2: verify server pairing and reward/eligibility terms before planning; full grids and event tables remain on NC.",
-                "ko": "P1/P2 해석: 일정 계획 전 서버 상대와 보상·구매 자격을 확인하세요. 전체 매칭·이벤트 표는 NC에서 확인하세요."
+                "en": "P2 for the deadline: schedule the boosted runs before the NA maintenance, and confirm the server countdown and UI rewards. The event does not include Outer Abyss or Abyss Outland.",
+                "ko": "마감일은 P2입니다. 북미 점검 전까지 보상 증가를 활용하고, 서버의 남은 시간과 실제 보상을 확인하세요. 외곽 어비스와 어비스 아웃랜드는 공지된 대상이 아닙니다."
               }
             },
             {
@@ -12002,7 +12002,7 @@
             }
           ],
           "classScopeReviewed": true,
-          "reviewedAt": "2026-12-30T20:56:42Z",
+          "reviewedAt": "2026-12-31T08:55:55Z",
           "displayTitle": {
             "en": "December 30 · North America",
             "ko": "12월 30일 북미 패치"
@@ -12020,6 +12020,10 @@
                   {
                     "en": "Published December 29 at 22:45 PST / December 30 at 07:45 CET. The December 30 revision at 03:46 PST / 12:46 CET adds only the PURPLE fix. The maintenance notice still gives the scheduled window; the updated Known Issues notice independently lists the fix as resolved.",
                     "ko": "12월 29일 22:45 PST / 12월 30일 07:45 CET 발표, 12월 30일 03:46 PST / 12:46 CET 정정. 추가된 내용은 PURPLE 오류 수정뿐입니다. 점검 공지는 예정 시간을 표시하며, 갱신된 알려진 문제 공지는 해당 오류를 해결로 분류합니다."
+                  },
+                  {
+                    "en": "The patch text was not revised for the event deadline. NC’s separate December 30 Abyss Boosting Event announcement on Steam distinguishes January 19 PST from January 20 CET; see the Daily & weekly guide’s NA Abyss bonus row for the event source.",
+                    "ko": "이벤트 마감과 관련해 패치 원문은 수정되지 않았습니다. NC의 12월 30일 Steam 이벤트 공지는 1월 19일 PST와 1월 20일 CET를 구분합니다. 출처는 일일·주간 가이드의 북미 어비스 보상 증가 항목에서 확인할 수 있습니다."
                   }
                 ],
                 "tables": []
